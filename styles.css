@@ -521,6 +521,39 @@ input:disabled {
   opacity: 0.72;
 }
 
+.settings-members-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-hairline);
+}
+
+.settings-members-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.settings-member-name {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-primary);
+}
+
+.settings-member-name .inline-name-iframe {
+  width: 140px;
+  height: 18px;
+}
+
 .settings-footer {
   display: flex;
   justify-content: flex-end;
@@ -1304,6 +1337,23 @@ body[data-display-mode="MINIMIZED"] .minimized-bar {
 }
 
 .turn-btn[aria-pressed="true"] {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+.manage-cohosts-btn {
+  background: var(--bg-fill);
+  color: var(--text-primary);
+  font-weight: 500;
+  padding: 4px 10px;
+}
+
+.manage-cohosts-btn:hover:not(:disabled) {
+  background: var(--bg-fill-hover);
+}
+
+.manage-cohosts-btn[aria-pressed="true"] {
   background: var(--accent-soft);
   color: var(--accent-text);
   font-weight: 600;

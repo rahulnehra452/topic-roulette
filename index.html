@@ -116,6 +116,10 @@
             <span class="switch-track" aria-hidden="true"></span>
           </label>
         </div>
+        <div id="settings-members-section" class="settings-members-section" hidden>
+          <span class="popover-label">Assign Co-hosts</span>
+          <div id="settings-members-list" class="settings-members-list"></div>
+        </div>
         <div class="settings-footer">
           <button id="settings-enable-all-btn" class="secondary-btn settings-reset-btn" type="button">Enable All</button>
         </div>
@@ -215,7 +219,7 @@
             <button id="skip-speaker-btn" class="turn-btn" type="button" title="Skip to next participant">Skip</button>
             <button id="random-speaker-btn" class="turn-btn" type="button" title="Pick a random speaker">Random</button>
           </div>
-          <button id="manage-cohosts-btn" class="turn-btn" type="button" aria-pressed="false" title="Assign or remove co-hosts" hidden>Roles</button>
+          <button id="manage-cohosts-btn" class="turn-btn manage-cohosts-btn" type="button" aria-pressed="false" title="Assign or remove co-hosts" hidden>Co-hosts</button>
         </div>
       </div>
       <div id="participants-strip" class="participants-strip"></div>
