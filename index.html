@@ -13,14 +13,15 @@
   <!-- Minimized Compact Player Bar -->
   <aside id="minimized-bar" class="minimized-bar" aria-label="Compact topic bar">
     <div class="min-left">
-      <div class="brand-mark" aria-hidden="true">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="12" cy="12" r="9"></circle>
-          <circle cx="12" cy="12" r="2.2" fill="currentColor"></circle>
-          <path d="M12 3v4M12 17v4M3 12h4M17 12h4"></path>
-        </svg>
-      </div>
-      <span id="min-topic-text" class="min-topic">Topic Roulette — Ready to spin</span>
+      <svg class="brand-mark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="9.25"></circle>
+        <circle cx="12" cy="12" r="1.75" fill="currentColor" stroke="none"></circle>
+        <line x1="12" y1="2.75" x2="12" y2="6.25"></line>
+        <line x1="12" y1="17.75" x2="12" y2="21.25"></line>
+        <line x1="2.75" y1="12" x2="6.25" y2="12"></line>
+        <line x1="17.75" y1="12" x2="21.25" y2="12"></line>
+      </svg>
+      <span id="min-topic-text" class="min-topic">Topic Roulette: Ready to spin</span>
     </div>
     <div class="min-right">
       <span id="min-timer" class="timer-pill" hidden>00:00</span>
@@ -33,20 +34,21 @@
   <main class="app-shell">
     <header class="top-bar">
       <div class="brand-group">
-        <div class="brand-mark" aria-hidden="true">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="9"></circle>
-            <circle cx="12" cy="12" r="2.2" fill="currentColor"></circle>
-            <path d="M12 3v4M12 17v4M3 12h4M17 12h4"></path>
-          </svg>
-        </div>
+        <svg class="brand-mark" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9.25"></circle>
+          <circle cx="12" cy="12" r="1.75" fill="currentColor" stroke="none"></circle>
+          <line x1="12" y1="2.75" x2="12" y2="6.25"></line>
+          <line x1="12" y1="17.75" x2="12" y2="21.25"></line>
+          <line x1="2.75" y1="12" x2="6.25" y2="12"></line>
+          <line x1="17.75" y1="12" x2="21.25" y2="12"></line>
+        </svg>
         <h1 class="brand-title">Topic Roulette</h1>
       </div>
 
       <div class="top-actions">
         <span id="role-badge" class="role-badge" data-role="GUEST">Guest</span>
         <button id="participants-toggle-btn" class="icon-btn" type="button" aria-pressed="true" aria-label="Hide participants" title="Toggle participants">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
             <circle cx="9" cy="7" r="4"></circle>
             <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
@@ -54,18 +56,27 @@
           </svg>
         </button>
         <button id="settings-btn" class="icon-btn" type="button" aria-expanded="false" aria-controls="settings-panel" aria-label="Co-host control settings" title="Co-host settings" hidden>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="3"></circle>
             <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
           </svg>
         </button>
+        <button id="theme-btn" class="icon-btn" type="button" aria-label="Switch to dark appearance" title="Toggle appearance">
+          <svg id="theme-moon-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="theme-sun-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
         <button id="mute-btn" class="icon-btn" type="button" aria-pressed="false" aria-label="Mute sound" title="Toggle sound">
-          <svg id="sound-on-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg id="sound-on-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
           </svg>
-          <svg id="sound-off-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden>
+          <svg id="sound-off-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
             <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
             <line x1="23" y1="9" x2="17" y2="15"></line>
             <line x1="17" y1="9" x2="23" y2="15"></line>
@@ -85,7 +96,7 @@
             <span class="switch-track" aria-hidden="true"></span>
           </label>
           <label class="settings-row">
-            <span class="settings-label">Category &amp; Mood</span>
+            <span class="settings-label">Category, Mood &amp; Level</span>
             <input type="checkbox" class="settings-checkbox" data-perm="topics" checked>
             <span class="switch-track" aria-hidden="true"></span>
           </label>
@@ -112,7 +123,7 @@
     </header>
 
     <section class="controls-bar" aria-label="Round settings">
-      <div id="category-control" class="segmented-control category-scroll" role="group" aria-label="Topic category"></div>
+      <div id="category-control" class="category-strip" role="group" aria-label="Topic category"></div>
 
       <div class="controls-subrow">
         <div id="mood-control" class="segmented-control" role="group" aria-label="Question mood">
@@ -120,6 +131,13 @@
           <button class="segmented-btn" type="button" aria-pressed="false" data-mood="fun">Fun</button>
           <button class="segmented-btn" type="button" aria-pressed="false" data-mood="chill">Chill</button>
           <button class="segmented-btn" type="button" aria-pressed="false" data-mood="deep">Deep</button>
+        </div>
+
+        <div id="level-control" class="segmented-control level-control" role="group" aria-label="Difficulty level">
+          <button class="segmented-btn is-active" type="button" aria-pressed="true" data-level="all">All Levels</button>
+          <button class="segmented-btn" type="button" aria-pressed="false" data-level="beginner">Beginner</button>
+          <button class="segmented-btn" type="button" aria-pressed="false" data-level="intermediate">Intermediate</button>
+          <button class="segmented-btn" type="button" aria-pressed="false" data-level="advanced">Advanced</button>
         </div>
 
         <div id="timer-control" class="segmented-control timer-control" role="group" aria-label="Speaking timer">
@@ -139,8 +157,8 @@
       <!-- Wheel View -->
       <div id="wheel-view" class="stage-view">
         <div class="wheel-wrap">
-          <svg class="wheel-pointer" viewBox="0 0 18 20" fill="currentColor" aria-hidden="true">
-            <path d="M9 19L1.5 4.5C0.8 3.1 1.8 1.5 3.4 1.5H14.6C16.2 1.5 17.2 3.1 16.5 4.5L9 19Z"></path>
+          <svg class="wheel-pointer" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true">
+            <path d="M7 13L1.5 2.5C1.15 1.85 1.62 1 2.38 1H11.62C12.38 1 12.85 1.85 12.5 2.5L7 13Z"></path>
           </svg>
           <svg id="wheel-svg" class="wheel-svg" viewBox="0 0 240 240" aria-hidden="true"></svg>
           <button id="spin-btn" class="wheel-hub-btn" type="button">
@@ -154,13 +172,18 @@
       <div id="topic-view" class="stage-view topic-view is-hidden">
         <div class="topic-meta">
           <span id="topic-category-pill" class="topic-category-pill">Warm-Up</span>
+          <span class="meta-sep" aria-hidden="true"></span>
           <span id="topic-mood-pill" class="topic-mood-pill">Chill</span>
+          <span class="meta-sep" aria-hidden="true"></span>
+          <span id="topic-level-pill" class="topic-level-pill">Intermediate</span>
+          <span class="meta-sep" aria-hidden="true"></span>
           <span id="topic-remaining" class="topic-remaining">100 left</span>
         </div>
         <p id="topic-prompt" class="topic-prompt" aria-live="polite"></p>
         <div class="topic-footer">
           <span id="topic-timer" class="timer-pill" hidden>01:30</span>
           <button id="next-spin-btn" class="primary-btn" type="button" hidden>Next Spin</button>
+          <button id="pass-turn-btn" class="secondary-btn" type="button" hidden>Pass Turn</button>
           <button id="show-wheel-btn" class="secondary-btn" type="button">Show Wheel</button>
         </div>
       </div>
@@ -168,8 +191,14 @@
 
     <section id="participants-section" class="participants-section" aria-label="Room participants">
       <div class="section-header">
-        <span class="section-title">Participants</span>
-        <span id="participants-hint" class="section-hint"></span>
+        <div class="section-header-left">
+          <span class="section-title">Participants</span>
+          <span id="participants-hint" class="section-hint"></span>
+        </div>
+        <div id="turn-actions" class="turn-actions" hidden>
+          <button id="skip-speaker-btn" class="turn-btn" type="button" title="Skip to next participant">Skip</button>
+          <button id="random-speaker-btn" class="turn-btn" type="button" title="Pick a random speaker">Random</button>
+        </div>
       </div>
       <div id="participants-strip" class="participants-strip"></div>
     </section>

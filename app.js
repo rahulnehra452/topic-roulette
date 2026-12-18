@@ -15,6 +15,7 @@
     window.TopicBank.CATEGORIES.map(function (c) { return c.id; })
   );
   const ALLOWED_MOODS = new Set(['all', 'fun', 'chill', 'deep']);
+  const ALLOWED_LEVELS = new Set(['all', 'beginner', 'intermediate', 'advanced']);
   const ALLOWED_TIMERS = new Set([0, 60, 90, 120]);
   const TOPIC_BY_ID = new Map(
     window.TopicBank.TOPICS.map(function (t) {
@@ -60,8 +61,52 @@
   let prefersReducedMotion = Boolean(reducedMotionMq && reducedMotionMq.matches);
   let lastRenderedColorScheme = null;
 
+  const colorSchemeMq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+  function loadThemePreference() {
+    try {
+      const saved = window.localStorage.getItem('tr_theme');
+      return saved === 'light' || saved === 'dark' ? saved : null;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function saveThemePreference(val) {
+    try {
+      if (val === 'light' || val === 'dark') {
+        window.localStorage.setItem('tr_theme', val);
+      } else {
+        window.localStorage.removeItem('tr_theme');
+      }
+    } catch (_) {}
+  }
+
+  let themeOverride = loadThemePreference();
+
   function getColorScheme() {
-    return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+    if (themeOverride === 'light' || themeOverride === 'dark') {
+      return themeOverride;
+    }
+    return (colorSchemeMq && colorSchemeMq.matches) ? 'dark' : 'light';
+  }
+
+  function applyTheme() {
+    if (themeOverride === 'light' || themeOverride === 'dark') {
+      document.documentElement.dataset.theme = themeOverride;
+    } else {
+      delete document.documentElement.dataset.theme;
+    }
+    if (el.themeBtn) {
+      const isDark = getColorScheme() === 'dark';
+      el.themeMoonIcon.hidden = isDark;
+      el.themeSunIcon.hidden = !isDark;
+      el.themeBtn.setAttribute(
+        'aria-label',
+        isDark ? 'Switch to light appearance' : 'Switch to dark appearance'
+      );
+      el.themeBtn.title = isDark ? 'Switch to light appearance' : 'Switch to dark appearance';
+    }
   }
 
   function loadParticipantsVisible() {
@@ -93,6 +138,7 @@
     displayMode: 'NORMAL',
     category: 'all',
     mood: 'all',
+    level: 'all',
     timerSec: 90,
     usedTopicIds: createEmptyUsedMap(),
     currentTopic: null,
@@ -118,11 +164,15 @@
     settingsBtn: document.getElementById('settings-btn'),
     settingsPanel: document.getElementById('settings-panel'),
     settingsEnableAllBtn: document.getElementById('settings-enable-all-btn'),
+    themeBtn: document.getElementById('theme-btn'),
+    themeMoonIcon: document.getElementById('theme-moon-icon'),
+    themeSunIcon: document.getElementById('theme-sun-icon'),
     muteBtn: document.getElementById('mute-btn'),
     soundOnIcon: document.getElementById('sound-on-icon'),
     soundOffIcon: document.getElementById('sound-off-icon'),
     categoryControl: document.getElementById('category-control'),
     moodControl: document.getElementById('mood-control'),
+    levelControl: document.getElementById('level-control'),
     timerControl: document.getElementById('timer-control'),
     wheelView: document.getElementById('wheel-view'),
     topicView: document.getElementById('topic-view'),
@@ -132,11 +182,16 @@
     wheelCaption: document.getElementById('wheel-caption'),
     topicCategoryPill: document.getElementById('topic-category-pill'),
     topicMoodPill: document.getElementById('topic-mood-pill'),
+    topicLevelPill: document.getElementById('topic-level-pill'),
     topicRemaining: document.getElementById('topic-remaining'),
     topicPrompt: document.getElementById('topic-prompt'),
     topicTimer: document.getElementById('topic-timer'),
     nextSpinBtn: document.getElementById('next-spin-btn'),
+    passTurnBtn: document.getElementById('pass-turn-btn'),
     showWheelBtn: document.getElementById('show-wheel-btn'),
+    turnActions: document.getElementById('turn-actions'),
+    skipSpeakerBtn: document.getElementById('skip-speaker-btn'),
+    randomSpeakerBtn: document.getElementById('random-speaker-btn'),
     participantsStrip: document.getElementById('participants-strip'),
     participantsHint: document.getElementById('participants-hint'),
     reactionsBar: document.getElementById('reactions-bar'),
@@ -339,8 +394,8 @@
     if (isEmbedded && isValidId(senderId)) {
       const isDark = getColorScheme() === 'dark';
       const color = mutedColor
-        ? (isDark ? '#94a3b8' : '#5a5a5f')
-        : (isDark ? '#f1f5f9' : '#1d1d1f');
+        ? (isDark ? '#98989d' : '#515154')
+        : (isDark ? '#f5f5f7' : '#1d1d1f');
       const iframe = document.createElement('iframe');
       iframe.className = 'inline-name-iframe';
       iframe.src =
@@ -483,9 +538,14 @@
     if (!ALLOWED_CATEGORIES.has(cat) || cat === state.category) return;
     state.category = cat;
     let resetMood = false;
-    if (state.mood !== 'all' && countTopicsForCategoryAndMood(cat, state.mood) === 0) {
+    let resetLevel = false;
+    if (state.mood !== 'all' && countTopicsForFilters(cat, state.mood, 'all') === 0) {
       state.mood = 'all';
       resetMood = true;
+    }
+    if (state.level !== 'all' && countTopicsForFilters(cat, state.mood, state.level) === 0) {
+      state.level = 'all';
+      resetLevel = true;
     }
     renderControls();
     renderStage();
@@ -493,15 +553,35 @@
     if (resetMood) {
       sendRoomMessage('TCP', { type: 'SET_MOOD', mood: 'all' });
     }
+    if (resetLevel) {
+      sendRoomMessage('TCP', { type: 'SET_LEVEL', level: 'all' });
+    }
   }
 
   function applyMoodChange(mood) {
     if (!ALLOWED_MOODS.has(mood) || mood === state.mood) return;
-    if (mood !== 'all' && countTopicsForCategoryAndMood(state.category, mood) === 0) return;
+    if (mood !== 'all' && countTopicsForFilters(state.category, mood, 'all') === 0) return;
     state.mood = mood;
+    let resetLevel = false;
+    if (state.level !== 'all' && countTopicsForFilters(state.category, mood, state.level) === 0) {
+      state.level = 'all';
+      resetLevel = true;
+    }
     renderControls();
     renderStage();
     sendRoomMessage('TCP', { type: 'SET_MOOD', mood: mood });
+    if (resetLevel) {
+      sendRoomMessage('TCP', { type: 'SET_LEVEL', level: 'all' });
+    }
+  }
+
+  function applyLevelChange(level) {
+    if (!ALLOWED_LEVELS.has(level) || level === state.level) return;
+    if (level !== 'all' && countTopicsForFilters(state.category, state.mood, level) === 0) return;
+    state.level = level;
+    renderControls();
+    renderStage();
+    sendRoomMessage('TCP', { type: 'SET_LEVEL', level: level });
   }
 
   function applyTimerChange(sec) {
@@ -610,13 +690,13 @@
     return sampleY(u);
   }
 
-  // Build SVG Roulette Wheel
+  // Build SVG Roulette Wheel (precision dial geometry)
   function buildWheelSvg() {
     const ns = 'http://www.w3.org/2000/svg';
     const cx = 120;
     const cy = 120;
-    const outerR = 116;
-    const innerR = 36;
+    const outerR = 118;
+    const innerR = 40;
     el.wheelSvg.innerHTML = '';
 
     const group = document.createElementNS(ns, 'g');
@@ -643,32 +723,63 @@
       path.setAttribute('d', d);
       path.setAttribute('fill', i % 2 === 0 ? 'var(--wheel-wedge-a)' : 'var(--wheel-wedge-b)');
       path.setAttribute('stroke', 'var(--wheel-stroke)');
-      path.setAttribute('stroke-width', '1');
+      path.setAttribute('stroke-width', '0.75');
       group.appendChild(path);
 
-      // Subtle outer tick mark at wedge center
+      // Major index tick at wedge center
       const midRad = (((startDeg + endDeg) * 0.5) * Math.PI) / 180;
-      const tx1 = cx + (outerR - 10) * Math.cos(midRad);
-      const ty1 = cy + (outerR - 10) * Math.sin(midRad);
-      const tx2 = cx + (outerR - 4) * Math.cos(midRad);
-      const ty2 = cy + (outerR - 4) * Math.sin(midRad);
+      const isCardinal = i % 3 === 0;
+      const tickLen = isCardinal ? 11 : 7;
+      const tx1 = cx + (outerR - 3 - tickLen) * Math.cos(midRad);
+      const ty1 = cy + (outerR - 3 - tickLen) * Math.sin(midRad);
+      const tx2 = cx + (outerR - 3) * Math.cos(midRad);
+      const ty2 = cy + (outerR - 3) * Math.sin(midRad);
 
       const tick = document.createElementNS(ns, 'line');
       tick.setAttribute('x1', tx1.toFixed(2));
       tick.setAttribute('y1', ty1.toFixed(2));
       tick.setAttribute('x2', tx2.toFixed(2));
       tick.setAttribute('y2', ty2.toFixed(2));
-      tick.setAttribute('stroke', i % 3 === 0 ? 'var(--accent)' : 'var(--wheel-tick)');
-      tick.setAttribute('stroke-width', i % 3 === 0 ? '2' : '1.4');
+      tick.setAttribute('stroke', isCardinal ? 'var(--accent-text)' : 'var(--wheel-tick)');
+      tick.setAttribute('stroke-width', isCardinal ? '1.8' : '1.2');
       tick.setAttribute('stroke-linecap', 'round');
       group.appendChild(tick);
     }
+
+    // Subtle minor chapter-ring ticks on wedge boundaries
+    for (let i = 0; i < WEDGE_COUNT; i += 1) {
+      const boundRad = ((i * WEDGE_ANGLE - 90) * Math.PI) / 180;
+      const mx1 = cx + (outerR - 6.5) * Math.cos(boundRad);
+      const my1 = cy + (outerR - 6.5) * Math.sin(boundRad);
+      const mx2 = cx + (outerR - 3) * Math.cos(boundRad);
+      const my2 = cy + (outerR - 3) * Math.sin(boundRad);
+
+      const mTick = document.createElementNS(ns, 'line');
+      mTick.setAttribute('x1', mx1.toFixed(2));
+      mTick.setAttribute('y1', my1.toFixed(2));
+      mTick.setAttribute('x2', mx2.toFixed(2));
+      mTick.setAttribute('y2', my2.toFixed(2));
+      mTick.setAttribute('stroke', 'var(--wheel-tick-minor)');
+      mTick.setAttribute('stroke-width', '0.9');
+      mTick.setAttribute('stroke-linecap', 'round');
+      group.appendChild(mTick);
+    }
+
+    // Outer hairline bezel ring
+    const outerRing = document.createElementNS(ns, 'circle');
+    outerRing.setAttribute('cx', String(cx));
+    outerRing.setAttribute('cy', String(cy));
+    outerRing.setAttribute('r', String(outerR - 0.5));
+    outerRing.setAttribute('fill', 'none');
+    outerRing.setAttribute('stroke', 'var(--wheel-bezel)');
+    outerRing.setAttribute('stroke-width', '1');
+    group.appendChild(outerRing);
 
     // Inner hairline ring
     const ring = document.createElementNS(ns, 'circle');
     ring.setAttribute('cx', String(cx));
     ring.setAttribute('cy', String(cy));
-    ring.setAttribute('r', String(innerR + 6));
+    ring.setAttribute('r', String(innerR + 5));
     ring.setAttribute('fill', 'none');
     ring.setAttribute('stroke', 'var(--wheel-stroke)');
     ring.setAttribute('stroke-width', '1');
@@ -677,8 +788,8 @@
     el.wheelSvg.appendChild(group);
   }
 
-  // Topic Bank Selection (no repeats until category/mood pool exhausted)
-  function countTopicsForCategoryAndMood(category, mood) {
+  // Topic Bank Selection (no repeats until category/mood/level pool exhausted)
+  function countTopicsForFilters(category, mood, level) {
     const bank = window.TopicBank.TOPICS;
     const filterCat = category === 'all' ? null : category;
     let count = 0;
@@ -686,26 +797,32 @@
       const t = bank[i];
       if (filterCat && t.category !== filterCat) continue;
       if (mood !== 'all' && t.mood !== mood) continue;
+      if (level !== 'all' && t.level !== level) continue;
       count += 1;
     }
     return count;
   }
 
-  function getTopicsForSelection(category, mood) {
+  function getTopicsForSelection(category, mood, level) {
     const bank = window.TopicBank.TOPICS;
     const cats = category === 'all' ? TOPIC_CATEGORIES : [category];
     const inCat = bank.filter(function (t) {
       return cats.indexOf(t.category) !== -1;
     });
-    if (mood === 'all') return inCat;
-    const inMood = inCat.filter(function (t) {
-      return t.mood === mood;
-    });
-    return inMood.length > 0 ? inMood : inCat;
+    let pool = inCat;
+    if (mood !== 'all') {
+      const inMood = pool.filter(function (t) { return t.mood === mood; });
+      if (inMood.length > 0) pool = inMood;
+    }
+    if (level && level !== 'all') {
+      const inLevel = pool.filter(function (t) { return t.level === level; });
+      if (inLevel.length > 0) pool = inLevel;
+    }
+    return pool;
   }
 
-  function getAvailableTopics(category, mood) {
-    const pool = getTopicsForSelection(category, mood);
+  function getAvailableTopics(category, mood, level) {
+    const pool = getTopicsForSelection(category, mood, level);
     let unused = pool.filter(function (t) {
       const used = state.usedTopicIds[t.category] || [];
       return used.indexOf(t.id) === -1;
@@ -726,8 +843,8 @@
     return unused;
   }
 
-  function pickNextTopic(category, mood) {
-    const pool = getAvailableTopics(category, mood);
+  function pickNextTopic(category, mood, level) {
+    const pool = getAvailableTopics(category, mood, level);
     const chosen = pool[Math.floor(Math.random() * pool.length)];
     if (chosen) {
       const cat = chosen.category;
@@ -741,8 +858,8 @@
     return chosen;
   }
 
-  function getRemainingCount(category, mood) {
-    const pool = getTopicsForSelection(category, mood);
+  function getRemainingCount(category, mood, level) {
+    const pool = getTopicsForSelection(category, mood, level);
     let remaining = 0;
     pool.forEach(function (t) {
       const used = state.usedTopicIds[t.category] || [];
@@ -760,6 +877,16 @@
     });
     const nextIdx = idx === -1 ? 0 : (idx + 1) % state.participants.length;
     return state.participants[nextIdx].id;
+  }
+
+  function pickRandomSpeakerId() {
+    if (!state.participants.length) return state.me.id;
+    if (state.participants.length === 1) return state.participants[0].id;
+    const candidates = state.participants.filter(function (p) {
+      return p.id !== state.activeSpeakerId;
+    });
+    const pool = candidates.length ? candidates : state.participants;
+    return pool[Math.floor(Math.random() * pool.length)].id;
   }
 
   // Spin Animation
@@ -840,7 +967,7 @@
   function hostTriggerSpin(advanceSpeaker) {
     if (!isOwner() || state.isSpinning) return;
 
-    const topic = pickNextTopic(state.category, state.mood);
+    const topic = pickNextTopic(state.category, state.mood, state.level);
     if (!topic) return;
 
     const nextSpeakerId = advanceSpeaker ? pickNextSpeakerId() : state.activeSpeakerId;
@@ -855,6 +982,7 @@
       type: 'SPIN_START',
       category: state.category,
       mood: state.mood,
+      level: state.level,
       timerSec: state.timerSec,
       topic: topic,
       activeSpeakerId: nextSpeakerId,
@@ -876,6 +1004,9 @@
     }
     if (payload.mood && ALLOWED_MOODS.has(payload.mood)) {
       state.mood = payload.mood;
+    }
+    if (payload.level && ALLOWED_LEVELS.has(payload.level)) {
+      state.level = payload.level;
     }
     if (typeof payload.timerSec === 'number' && ALLOWED_TIMERS.has(payload.timerSec)) {
       state.timerSec = payload.timerSec;
@@ -912,6 +1043,7 @@
       type: 'SYNC_STATE',
       category: state.category,
       mood: state.mood,
+      level: state.level,
       timerSec: state.timerSec,
       currentTopic: state.currentTopic,
       activeSpeakerId: state.activeSpeakerId,
@@ -1016,6 +1148,7 @@
     const canTimer = hasPerm('timer');
     el.categoryControl.classList.toggle('is-readonly', !canTopics);
     el.moodControl.classList.toggle('is-readonly', !canTopics);
+    if (el.levelControl) el.levelControl.classList.toggle('is-readonly', !canTopics);
     el.timerControl.classList.toggle('is-readonly', !canTimer);
 
     el.categoryControl.querySelectorAll('.segmented-btn').forEach(function (btn) {
@@ -1028,13 +1161,26 @@
     el.moodControl.querySelectorAll('.segmented-btn').forEach(function (btn) {
       const mood = btn.dataset.mood;
       const active = mood === state.mood;
-      const available = mood === 'all' || countTopicsForCategoryAndMood(state.category, mood) > 0;
+      const available = mood === 'all' || countTopicsForFilters(state.category, mood, 'all') > 0;
       btn.classList.toggle('is-active', active);
       btn.classList.toggle('is-unavailable', !available);
       btn.setAttribute('aria-pressed', String(active));
       btn.disabled = !canTopics || !available;
       btn.title = available ? '' : 'No prompts in this mood for the selected category';
     });
+
+    if (el.levelControl) {
+      el.levelControl.querySelectorAll('.segmented-btn').forEach(function (btn) {
+        const level = btn.dataset.level;
+        const active = level === state.level;
+        const available = level === 'all' || countTopicsForFilters(state.category, state.mood, level) > 0;
+        btn.classList.toggle('is-active', active);
+        btn.classList.toggle('is-unavailable', !available);
+        btn.setAttribute('aria-pressed', String(active));
+        btn.disabled = !canTopics || !available;
+        btn.title = available ? '' : 'No prompts at this level for the selected filters';
+      });
+    }
 
     el.timerControl.querySelectorAll('.segmented-btn').forEach(function (btn) {
       const active = Number(btn.dataset.timer) === state.timerSec;
@@ -1068,9 +1214,11 @@
     if (state.currentTopic) {
       const catLabel = window.TopicBank.CATEGORY_MAP[state.currentTopic.category] || 'Topic';
       const moodLabel = (window.TopicBank.MOOD_MAP && window.TopicBank.MOOD_MAP[state.currentTopic.mood]) || 'Chill';
+      const levelLabel = (window.TopicBank.LEVEL_MAP && window.TopicBank.LEVEL_MAP[state.currentTopic.level]) || 'Intermediate';
       el.topicCategoryPill.textContent = catLabel;
       el.topicMoodPill.textContent = moodLabel;
-      const rem = getRemainingCount(state.category, state.mood);
+      if (el.topicLevelPill) el.topicLevelPill.textContent = levelLabel;
+      const rem = getRemainingCount(state.category, state.mood, state.level);
       el.topicRemaining.textContent = rem + ' left';
       el.topicPrompt.textContent = state.currentTopic.text;
     }
@@ -1078,6 +1226,11 @@
     const canNext = canTriggerNextSpin() && !state.isSpinning;
     el.nextSpinBtn.hidden = !canNext;
     el.nextSpinBtn.disabled = !canNext || isNextSpinCoolingDown();
+    if (el.passTurnBtn) {
+      const canPass = isActiveSpeaker() && state.participants.length > 1 && !state.isSpinning;
+      el.passTurnBtn.hidden = !canPass;
+      el.passTurnBtn.disabled = !canPass || isNextSpinCoolingDown();
+    }
     el.showWheelBtn.hidden = !state.currentTopic;
 
     updateTimerDisplay();
@@ -1157,7 +1310,7 @@
 
     if (isEmbedded) {
       const isDark = getColorScheme() === 'dark';
-      const nameColor = isDark ? '#f1f5f9' : '#1d1d1f';
+      const nameColor = isDark ? '#f5f5f7' : '#1d1d1f';
 
       const avatarIframe = document.createElement('iframe');
       avatarIframe.className = 'avatar-iframe';
@@ -1231,6 +1384,12 @@
     return pill;
   }
 
+  function syncParticipantsScrollFade() {
+    if (!el.participantsStrip) return;
+    const isScrollable = el.participantsStrip.scrollWidth > el.participantsStrip.clientWidth + 1;
+    el.participantsStrip.classList.toggle('is-scrollable', isScrollable);
+  }
+
   function renderParticipants() {
     el.participantsSection.hidden = !state.participantsVisible;
     el.participantsToggleBtn.setAttribute('aria-pressed', String(state.participantsVisible));
@@ -1289,6 +1448,13 @@
       });
     }
 
+    if (el.turnActions) {
+      const showTurnActions = hasPerm('speaker') && state.participants.length > 1;
+      el.turnActions.hidden = !showTurnActions;
+      if (el.skipSpeakerBtn) el.skipSpeakerBtn.disabled = !showTurnActions || state.isSpinning;
+      if (el.randomSpeakerBtn) el.randomSpeakerBtn.disabled = !showTurnActions || state.isSpinning;
+    }
+
     if (isOwner()) {
       el.participantsHint.textContent = 'Tap to assign turn · Use + Co-host to share controls';
     } else if (isCoHost()) {
@@ -1302,6 +1468,7 @@
     } else {
       el.participantsHint.textContent = state.activeSpeakerId ? 'Active speaker highlighted' : '';
     }
+    syncParticipantsScrollFade();
   }
 
   function renderMinimizedBar() {
@@ -1310,7 +1477,7 @@
     } else {
       el.minTopicText.textContent = state.currentTopic
         ? state.currentTopic.text
-        : 'Topic Roulette — Ready to spin';
+        : 'Topic Roulette: Ready to spin';
     }
     const canNext = canTriggerNextSpin() && !state.isSpinning;
     el.minNextBtn.hidden = !canNext;
@@ -1337,7 +1504,7 @@
     const toast = document.createElement('div');
     toast.className = 'reaction-toast';
     toast.appendChild(createInlineNameElement(senderId, false, isSelf));
-    toast.appendChild(document.createTextNode('— ' + label));
+    toast.appendChild(document.createTextNode(': ' + label));
     el.reactionToastList.appendChild(toast);
 
     while (el.reactionToastList.children.length > 3) {
@@ -1387,6 +1554,21 @@
       return;
     }
 
+    if (data.type === 'REQUEST_PASS_TURN') {
+      const now = Date.now();
+      if (
+        isOwner() &&
+        senderId === state.activeSpeakerId &&
+        state.participants.length > 1 &&
+        !state.isSpinning &&
+        now - lastNextSpinRequestAt >= NEXT_SPIN_COOLDOWN_MS
+      ) {
+        lastNextSpinRequestAt = now;
+        applyAssignSpeaker(pickNextSpeakerId());
+      }
+      return;
+    }
+
     // Delegated Co-Host requests (validated against host settings and re-broadcast by OWNER)
     if (isOwner() && isCoHostId(senderId)) {
       if (data.type === 'REQUEST_SPIN') {
@@ -1403,6 +1585,10 @@
       }
       if (data.type === 'REQUEST_SET_MOOD' && canCoHostIdUse(senderId, 'topics') && !state.isSpinning && ALLOWED_MOODS.has(data.mood)) {
         applyMoodChange(data.mood);
+        return;
+      }
+      if (data.type === 'REQUEST_SET_LEVEL' && canCoHostIdUse(senderId, 'topics') && !state.isSpinning && ALLOWED_LEVELS.has(data.level)) {
+        applyLevelChange(data.level);
         return;
       }
       if (data.type === 'REQUEST_SET_TIMER' && canCoHostIdUse(senderId, 'timer') && !state.isSpinning && ALLOWED_TIMERS.has(data.timerSec)) {
@@ -1436,6 +1622,7 @@
       clearNextSpinCooldown();
       if (ALLOWED_CATEGORIES.has(data.category)) state.category = data.category;
       if (ALLOWED_MOODS.has(data.mood)) state.mood = data.mood;
+      if (ALLOWED_LEVELS.has(data.level)) state.level = data.level;
       if (ALLOWED_TIMERS.has(data.timerSec)) state.timerSec = data.timerSec;
       state.currentTopic = resolveTopic(data.currentTopic);
       state.activeSpeakerId = isParticipantInRoom(data.activeSpeakerId) ? data.activeSpeakerId : null;
@@ -1458,14 +1645,26 @@
       renderAll();
     } else if (data.type === 'SET_CATEGORY' && ALLOWED_CATEGORIES.has(data.category)) {
       state.category = data.category;
-      if (state.mood !== 'all' && countTopicsForCategoryAndMood(state.category, state.mood) === 0) {
+      if (state.mood !== 'all' && countTopicsForFilters(state.category, state.mood, 'all') === 0) {
         state.mood = 'all';
+      }
+      if (state.level !== 'all' && countTopicsForFilters(state.category, state.mood, state.level) === 0) {
+        state.level = 'all';
       }
       renderControls();
       renderStage();
     } else if (data.type === 'SET_MOOD' && ALLOWED_MOODS.has(data.mood)) {
-      state.mood = data.mood === 'all' || countTopicsForCategoryAndMood(state.category, data.mood) > 0
+      state.mood = data.mood === 'all' || countTopicsForFilters(state.category, data.mood, 'all') > 0
         ? data.mood
+        : 'all';
+      if (state.level !== 'all' && countTopicsForFilters(state.category, state.mood, state.level) === 0) {
+        state.level = 'all';
+      }
+      renderControls();
+      renderStage();
+    } else if (data.type === 'SET_LEVEL' && ALLOWED_LEVELS.has(data.level)) {
+      state.level = data.level === 'all' || countTopicsForFilters(state.category, state.mood, data.level) > 0
+        ? data.level
         : 'all';
       renderControls();
       renderStage();
@@ -1671,6 +1870,14 @@
     }
   });
 
+  el.themeBtn.addEventListener('click', function () {
+    const next = getColorScheme() === 'dark' ? 'light' : 'dark';
+    themeOverride = next;
+    saveThemePreference(next);
+    applyTheme();
+    renderParticipants();
+  });
+
   el.muteBtn.addEventListener('click', function () {
     state.userMuted = !state.userMuted;
     audio.syncUserMute();
@@ -1696,7 +1903,7 @@
     if (!btn || !hasPerm('topics') || state.isSpinning) return;
     const mood = btn.dataset.mood;
     if (!ALLOWED_MOODS.has(mood) || mood === state.mood) return;
-    if (mood !== 'all' && countTopicsForCategoryAndMood(state.category, mood) === 0) return;
+    if (mood !== 'all' && countTopicsForFilters(state.category, mood, 'all') === 0) return;
     if (isOwner()) {
       applyMoodChange(mood);
     } else {
@@ -1705,6 +1912,66 @@
       sendRoomMessage('TCP', { type: 'REQUEST_SET_MOOD', mood: mood }, [primaryOwnerId]);
     }
   });
+
+  if (el.levelControl) {
+    el.levelControl.addEventListener('click', function (e) {
+      const btn = e.target.closest('.segmented-btn');
+      if (!btn || !hasPerm('topics') || state.isSpinning) return;
+      const level = btn.dataset.level;
+      if (!ALLOWED_LEVELS.has(level) || level === state.level) return;
+      if (level !== 'all' && countTopicsForFilters(state.category, state.mood, level) === 0) return;
+      if (isOwner()) {
+        applyLevelChange(level);
+      } else {
+        const primaryOwnerId = getPrimaryOwnerId();
+        if (!primaryOwnerId) return;
+        sendRoomMessage('TCP', { type: 'REQUEST_SET_LEVEL', level: level }, [primaryOwnerId]);
+      }
+    });
+  }
+
+  function assignTurnByOwnerOrCoHost(nextSpeakerId) {
+    if (!hasPerm('speaker') || state.isSpinning || !nextSpeakerId) return;
+    if (isOwner()) {
+      applyAssignSpeaker(nextSpeakerId);
+    } else {
+      const primaryOwnerId = getPrimaryOwnerId();
+      if (!primaryOwnerId) return;
+      sendRoomMessage('TCP', {
+        type: 'REQUEST_ASSIGN_SPEAKER',
+        activeSpeakerId: nextSpeakerId
+      }, [primaryOwnerId]);
+    }
+  }
+
+  if (el.skipSpeakerBtn) {
+    el.skipSpeakerBtn.addEventListener('click', function () {
+      if (state.participants.length < 2) return;
+      assignTurnByOwnerOrCoHost(pickNextSpeakerId());
+    });
+  }
+
+  if (el.randomSpeakerBtn) {
+    el.randomSpeakerBtn.addEventListener('click', function () {
+      if (state.participants.length < 2) return;
+      assignTurnByOwnerOrCoHost(pickRandomSpeakerId());
+    });
+  }
+
+  if (el.passTurnBtn) {
+    el.passTurnBtn.addEventListener('click', function () {
+      if (!isActiveSpeaker() || state.participants.length < 2 || state.isSpinning) return;
+      if (isOwner()) {
+        applyAssignSpeaker(pickNextSpeakerId());
+      } else {
+        if (Date.now() - lastLocalNextSpinAt < NEXT_SPIN_COOLDOWN_MS) return;
+        const primaryOwnerId = getPrimaryOwnerId();
+        if (!primaryOwnerId) return;
+        startLocalSpinCooldown();
+        sendRoomMessage('TCP', { type: 'REQUEST_PASS_TURN' }, [primaryOwnerId]);
+      }
+    });
+  }
 
   el.timerControl.addEventListener('click', function (e) {
     const btn = e.target.closest('.segmented-btn');
@@ -1766,17 +2033,19 @@
 
   // Boot sequence: register listener first, build wheel, render, then send READY once
   window.addEventListener('message', onParentMessage);
-  if (window.matchMedia) {
-    const colorSchemeMq = window.matchMedia('(prefers-color-scheme: dark)');
-    if (colorSchemeMq.addEventListener) {
-      colorSchemeMq.addEventListener('change', renderParticipants);
-    }
+  if (colorSchemeMq && colorSchemeMq.addEventListener) {
+    colorSchemeMq.addEventListener('change', function () {
+      applyTheme();
+      renderParticipants();
+    });
   }
   if (reducedMotionMq && reducedMotionMq.addEventListener) {
     reducedMotionMq.addEventListener('change', function (e) {
       prefersReducedMotion = e.matches;
     });
   }
+  window.addEventListener('resize', syncParticipantsScrollFade);
+  applyTheme();
   buildCategoryControls();
   buildWheelSvg();
   renderAll();
