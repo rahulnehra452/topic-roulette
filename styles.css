@@ -200,7 +200,8 @@ button:disabled {
   color: var(--text-secondary);
 }
 
-.role-badge[data-role="OWNER"] {
+.role-badge[data-role="OWNER"],
+.role-badge[data-role="COHOST"] {
   background: var(--accent-soft);
   color: var(--accent-text);
   border-color: transparent;
@@ -673,8 +674,8 @@ button:disabled {
 .participant-pill {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 4px 10px 4px 5px;
+  gap: 5px;
+  padding: 3px 6px 3px 4px;
   border-radius: var(--radius-pill);
   background: var(--bg-elevated);
   border: 1px solid var(--border-hairline);
@@ -691,6 +692,56 @@ button:disabled {
   background: var(--accent-soft);
   border-color: var(--accent-hover);
   box-shadow: 0 0 0 2px var(--accent-ring);
+}
+
+.participant-select-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 1px 4px 1px 1px;
+  border-radius: var(--radius-pill);
+  color: inherit;
+}
+
+.participant-select-btn:disabled {
+  cursor: default;
+}
+
+.cohost-toggle-btn,
+.cohost-tag {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  padding: 4px 7px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.cohost-toggle-btn {
+  background: var(--bg-pill);
+  border: 1px solid var(--border-hairline);
+  color: var(--text-tertiary);
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.cohost-toggle-btn:hover {
+  background: var(--bg-pill-hover);
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+}
+
+.cohost-toggle-btn.is-active,
+.cohost-tag {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  border: 1px solid transparent;
+}
+
+.cohost-toggle-btn.is-active:hover {
+  background: var(--accent);
+  color: #ffffff;
 }
 
 .avatar-frame-wrap {

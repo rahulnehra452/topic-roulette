@@ -33,6 +33,7 @@
   const REACTION_COOLDOWN_MS = 850;
   const NEXT_SPIN_COOLDOWN_MS = 1500;
   const MAX_PARTICIPANTS = 100;
+  const MAX_COHOSTS = 20;
   const MAX_PENDING_MESSAGES = 20;
   const MAX_ID_LEN = 128;
 
@@ -85,6 +86,7 @@
     usedTopicIds: createEmptyUsedMap(),
     currentTopic: null,
     activeSpeakerId: null,
+    coHostIds: [],
     participantsVisible: loadParticipantsVisible(),
     timerEndsAt: null,
     timerEndedChimePlayed: false,
@@ -361,12 +363,25 @@
     return state.me && state.me.role === 'OWNER';
   }
 
+  function isCoHostId(participantId) {
+    if (!isValidId(participantId)) return false;
+    return state.coHostIds.indexOf(participantId) !== -1;
+  }
+
+  function isCoHost() {
+    return Boolean(state.me && state.me.id && !isOwner() && isCoHostId(state.me.id));
+  }
+
+  function hasControls() {
+    return isOwner() || isCoHost();
+  }
+
   function isActiveSpeaker() {
     return Boolean(state.me && state.me.id && state.me.id === state.activeSpeakerId);
   }
 
   function canTriggerNextSpin() {
-    return isOwner() || isActiveSpeaker();
+    return hasControls() || isActiveSpeaker();
   }
 
   function isOwnerId(participantId) {
@@ -375,6 +390,107 @@
       return item.id === participantId;
     });
     return Boolean(p && p.role === 'OWNER');
+  }
+
+  function sanitizeCoHostIds(raw) {
+    if (!Array.isArray(raw)) return [];
+    const seen = new Set();
+    const clean = [];
+    for (let i = 0; i < raw.length && clean.length < MAX_COHOSTS; i += 1) {
+      const id = raw[i];
+      if (!isValidId(id) || seen.has(id)) continue;
+      if (!isParticipantInRoom(id) || isOwnerId(id)) continue;
+      seen.add(id);
+      clean.push(id);
+    }
+    return clean;
+  }
+
+  function startLocalSpinCooldown() {
+    lastLocalNextSpinAt = Date.now();
+    renderStage();
+    renderMinimizedBar();
+    if (nextSpinCooldownTimer) clearTimeout(nextSpinCooldownTimer);
+    nextSpinCooldownTimer = setTimeout(function () {
+      nextSpinCooldownTimer = null;
+      renderStage();
+      renderMinimizedBar();
+    }, NEXT_SPIN_COOLDOWN_MS);
+  }
+
+  function applyCategoryChange(cat) {
+    if (!ALLOWED_CATEGORIES.has(cat) || cat === state.category) return;
+    state.category = cat;
+    let resetMood = false;
+    if (state.mood !== 'all' && countTopicsForCategoryAndMood(cat, state.mood) === 0) {
+      state.mood = 'all';
+      resetMood = true;
+    }
+    renderControls();
+    renderStage();
+    sendRoomMessage('TCP', { type: 'SET_CATEGORY', category: cat });
+    if (resetMood) {
+      sendRoomMessage('TCP', { type: 'SET_MOOD', mood: 'all' });
+    }
+  }
+
+  function applyMoodChange(mood) {
+    if (!ALLOWED_MOODS.has(mood) || mood === state.mood) return;
+    if (mood !== 'all' && countTopicsForCategoryAndMood(state.category, mood) === 0) return;
+    state.mood = mood;
+    renderControls();
+    renderStage();
+    sendRoomMessage('TCP', { type: 'SET_MOOD', mood: mood });
+  }
+
+  function applyTimerChange(sec) {
+    if (!ALLOWED_TIMERS.has(sec) || sec === state.timerSec) return;
+    state.timerSec = sec;
+    let remainingMs = null;
+    if (sec === 0) {
+      state.timerEndsAt = null;
+      state.timerEndedChimePlayed = false;
+    } else if (state.currentTopic) {
+      remainingMs = sec * 1000;
+      state.timerEndsAt = Date.now() + remainingMs;
+      state.timerEndedChimePlayed = false;
+    }
+    renderControls();
+    updateTimerDisplay();
+    sendRoomMessage('TCP', {
+      type: 'SET_TIMER',
+      timerSec: sec,
+      timerEndsAt: state.timerEndsAt,
+      remainingMs: remainingMs
+    });
+  }
+
+  function applyAssignSpeaker(participantId) {
+    const nextId = participantId === null
+      ? null
+      : (isParticipantInRoom(participantId) ? participantId : null);
+    state.activeSpeakerId = nextId;
+    renderParticipants();
+    renderStage();
+    renderMinimizedBar();
+    sendRoomMessage('TCP', {
+      type: 'ASSIGN_SPEAKER',
+      activeSpeakerId: state.activeSpeakerId
+    });
+  }
+
+  function toggleCoHost(participantId) {
+    if (!isOwner() || !isParticipantInRoom(participantId) || isOwnerId(participantId)) return;
+    if (isCoHostId(participantId)) {
+      state.coHostIds = state.coHostIds.filter(function (id) { return id !== participantId; });
+    } else if (state.coHostIds.length < MAX_COHOSTS) {
+      state.coHostIds = state.coHostIds.concat([participantId]);
+    }
+    renderParticipants();
+    sendRoomMessage('TCP', {
+      type: 'SET_COHOSTS',
+      coHostIds: state.coHostIds
+    });
   }
 
   function postToParent(payload) {
@@ -738,6 +854,7 @@
       timerSec: state.timerSec,
       currentTopic: state.currentTopic,
       activeSpeakerId: state.activeSpeakerId,
+      coHostIds: state.coHostIds,
       timerEndsAt: state.timerEndsAt,
       remainingMs: remainingMs,
       usedTopicIds: state.usedTopicIds,
@@ -784,9 +901,17 @@
 
   // Render Functions
   function renderRoleAndMute() {
-    const role = state.me.role === 'OWNER' ? 'OWNER' : 'GUEST';
+    let role = 'GUEST';
+    let label = 'Guest';
+    if (isOwner()) {
+      role = 'OWNER';
+      label = 'Host';
+    } else if (isCoHost()) {
+      role = 'COHOST';
+      label = 'Co-Host';
+    }
     el.roleBadge.dataset.role = role;
-    el.roleBadge.textContent = role === 'OWNER' ? 'Host' : 'Guest';
+    el.roleBadge.textContent = label;
 
     el.muteBtn.setAttribute('aria-pressed', String(state.userMuted));
     el.muteBtn.setAttribute('aria-label', state.userMuted ? 'Unmute sound' : 'Mute sound');
@@ -807,16 +932,16 @@
   }
 
   function renderControls() {
-    const owner = isOwner();
-    el.categoryControl.classList.toggle('is-readonly', !owner);
-    el.moodControl.classList.toggle('is-readonly', !owner);
-    el.timerControl.classList.toggle('is-readonly', !owner);
+    const canControl = hasControls();
+    el.categoryControl.classList.toggle('is-readonly', !canControl);
+    el.moodControl.classList.toggle('is-readonly', !canControl);
+    el.timerControl.classList.toggle('is-readonly', !canControl);
 
     el.categoryControl.querySelectorAll('.segmented-btn').forEach(function (btn) {
       const active = btn.dataset.category === state.category;
       btn.classList.toggle('is-active', active);
       btn.setAttribute('aria-pressed', String(active));
-      btn.disabled = !owner;
+      btn.disabled = !canControl;
     });
 
     el.moodControl.querySelectorAll('.segmented-btn').forEach(function (btn) {
@@ -826,7 +951,7 @@
       btn.classList.toggle('is-active', active);
       btn.classList.toggle('is-unavailable', !available);
       btn.setAttribute('aria-pressed', String(active));
-      btn.disabled = !owner || !available;
+      btn.disabled = !canControl || !available;
       btn.title = available ? '' : 'No prompts in this mood for the selected category';
     });
 
@@ -834,7 +959,7 @@
       const active = Number(btn.dataset.timer) === state.timerSec;
       btn.classList.toggle('is-active', active);
       btn.setAttribute('aria-pressed', String(active));
-      btn.disabled = !owner;
+      btn.disabled = !canControl;
     });
   }
 
@@ -843,12 +968,14 @@
     el.wheelView.classList.toggle('is-hidden', showTopic);
     el.topicView.classList.toggle('is-hidden', !showTopic);
 
+    const canControl = hasControls();
+    const coolingDown = isNextSpinCoolingDown();
     // Wheel state
-    el.spinBtn.disabled = !isOwner() || state.isSpinning;
+    el.spinBtn.disabled = !canControl || state.isSpinning || coolingDown;
     if (state.isSpinning) {
       el.spinBtnLabel.textContent = '...';
       el.wheelCaption.textContent = 'Drawing next prompt...';
-    } else if (isOwner()) {
+    } else if (canControl) {
       el.spinBtnLabel.textContent = 'Spin';
       el.wheelCaption.textContent = 'Tap Spin to draw a conversation prompt';
     } else {
@@ -877,26 +1004,69 @@
 
   function updateParticipantPillState(pill, participant) {
     const isSpeaking = participant.id === state.activeSpeakerId;
+    const canControl = hasControls();
     const owner = isOwner();
+    const isTargetOwner = participant.role === 'OWNER';
+    const isTargetCoHost = !isTargetOwner && isCoHostId(participant.id);
+
     pill.classList.toggle('is-speaking', isSpeaking);
-    pill.classList.toggle('is-clickable', owner);
-    pill.disabled = !owner;
-    pill.setAttribute('aria-pressed', String(isSpeaking));
-    pill.title = owner ? 'Assign speaking turn' : '';
-    const baseLabel = getParticipantLabel(participant.id);
-    if (isEmbedded) {
-      pill.setAttribute('aria-label', isSpeaking ? baseLabel + ' (active speaker)' : baseLabel);
+    pill.classList.toggle('is-clickable', canControl);
+
+    const selectBtn = pill.querySelector('.participant-select-btn');
+    if (selectBtn) {
+      selectBtn.disabled = !canControl;
+      selectBtn.setAttribute('aria-pressed', String(isSpeaking));
+      selectBtn.title = canControl ? 'Assign speaking turn' : '';
+      const baseLabel = getParticipantLabel(participant.id);
+      if (isEmbedded) {
+        selectBtn.setAttribute('aria-label', isSpeaking ? baseLabel + ' (active speaker)' : baseLabel);
+      } else {
+        selectBtn.removeAttribute('aria-label');
+      }
+    }
+
+    let toggleBtn = pill.querySelector('.cohost-toggle-btn');
+    let badgeTag = pill.querySelector('.cohost-tag');
+
+    if (owner && !isTargetOwner) {
+      if (badgeTag) badgeTag.remove();
+      if (!toggleBtn) {
+        toggleBtn = document.createElement('button');
+        toggleBtn.type = 'button';
+        toggleBtn.className = 'cohost-toggle-btn';
+        toggleBtn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          toggleCoHost(participant.id);
+        });
+        pill.appendChild(toggleBtn);
+      }
+      toggleBtn.classList.toggle('is-active', isTargetCoHost);
+      toggleBtn.setAttribute('aria-pressed', String(isTargetCoHost));
+      toggleBtn.textContent = isTargetCoHost ? 'Co-host' : '+ Co-host';
+      toggleBtn.title = isTargetCoHost ? 'Remove co-host controls' : 'Give controls (make co-host)';
     } else {
-      pill.removeAttribute('aria-label');
+      if (toggleBtn) toggleBtn.remove();
+      if (isTargetCoHost) {
+        if (!badgeTag) {
+          badgeTag = document.createElement('span');
+          badgeTag.className = 'cohost-tag';
+          badgeTag.textContent = 'Co-host';
+          pill.appendChild(badgeTag);
+        }
+      } else if (badgeTag) {
+        badgeTag.remove();
+      }
     }
   }
 
   function createParticipantPill(participant) {
-    const pill = document.createElement('button');
-    pill.type = 'button';
+    const pill = document.createElement('div');
     pill.className = 'participant-pill';
     pill.dataset.participantId = participant.id;
-    updateParticipantPillState(pill, participant);
+
+    const selectBtn = document.createElement('button');
+    selectBtn.type = 'button';
+    selectBtn.className = 'participant-select-btn';
 
     const avatarWrap = document.createElement('span');
     avatarWrap.className = 'avatar-frame-wrap';
@@ -955,20 +1125,27 @@
     dot.className = 'speaker-dot';
     dot.setAttribute('aria-hidden', 'true');
 
-    pill.appendChild(avatarWrap);
-    pill.appendChild(nameWrap);
-    pill.appendChild(dot);
+    selectBtn.appendChild(avatarWrap);
+    selectBtn.appendChild(nameWrap);
+    selectBtn.appendChild(dot);
 
-    pill.addEventListener('click', function () {
-      if (!isOwner() || state.isSpinning) return;
-      state.activeSpeakerId = state.activeSpeakerId === participant.id ? null : participant.id;
-      renderParticipants();
-      renderStage();
-      sendRoomMessage('TCP', {
-        type: 'ASSIGN_SPEAKER',
-        activeSpeakerId: state.activeSpeakerId
-      });
+    selectBtn.addEventListener('click', function () {
+      if (!hasControls() || state.isSpinning) return;
+      const nextId = state.activeSpeakerId === participant.id ? null : participant.id;
+      if (isOwner()) {
+        applyAssignSpeaker(nextId);
+      } else {
+        const primaryOwnerId = getPrimaryOwnerId();
+        if (!primaryOwnerId) return;
+        sendRoomMessage('TCP', {
+          type: 'REQUEST_ASSIGN_SPEAKER',
+          activeSpeakerId: nextId
+        }, [primaryOwnerId]);
+      }
     });
+
+    pill.appendChild(selectBtn);
+    updateParticipantPillState(pill, participant);
 
     return pill;
   }
@@ -1031,9 +1208,13 @@
       });
     }
 
-    el.participantsHint.textContent = isOwner()
-      ? 'Tap a participant to assign turn'
-      : (state.activeSpeakerId ? 'Active speaker highlighted' : '');
+    if (isOwner()) {
+      el.participantsHint.textContent = 'Tap to assign turn · Use + Co-host to share controls';
+    } else if (isCoHost()) {
+      el.participantsHint.textContent = 'Co-host controls active · Tap to assign turn';
+    } else {
+      el.participantsHint.textContent = state.activeSpeakerId ? 'Active speaker highlighted' : '';
+    }
   }
 
   function renderMinimizedBar() {
@@ -1082,25 +1263,16 @@
     }, 2650);
   }
 
-  // Handle Next Spin (Host or Active Speaker)
+  // Handle Next Spin (Host, Co-Host, or Active Speaker)
   function triggerNextSpin() {
     if (state.isSpinning) return;
     if (isOwner()) {
       hostTriggerSpin(true);
-    } else if (isActiveSpeaker()) {
-      const now = Date.now();
-      if (now - lastLocalNextSpinAt < NEXT_SPIN_COOLDOWN_MS) return;
+    } else if (isCoHost() || isActiveSpeaker()) {
+      if (Date.now() - lastLocalNextSpinAt < NEXT_SPIN_COOLDOWN_MS) return;
       const primaryOwnerId = getPrimaryOwnerId();
       if (!primaryOwnerId) return;
-      lastLocalNextSpinAt = now;
-      renderStage();
-      renderMinimizedBar();
-      if (nextSpinCooldownTimer) clearTimeout(nextSpinCooldownTimer);
-      nextSpinCooldownTimer = setTimeout(function () {
-        nextSpinCooldownTimer = null;
-        renderStage();
-        renderMinimizedBar();
-      }, NEXT_SPIN_COOLDOWN_MS);
+      startLocalSpinCooldown();
       sendRoomMessage('TCP', { type: 'REQUEST_NEXT_SPIN' }, [primaryOwnerId]);
     }
   }
@@ -1119,11 +1291,49 @@
 
     if (data.type === 'REQUEST_NEXT_SPIN') {
       const now = Date.now();
-      if (isOwner() && senderId === state.activeSpeakerId && !state.isSpinning && now - lastNextSpinRequestAt >= NEXT_SPIN_COOLDOWN_MS) {
+      const allowed = isCoHostId(senderId) || senderId === state.activeSpeakerId;
+      if (isOwner() && allowed && !state.isSpinning && now - lastNextSpinRequestAt >= NEXT_SPIN_COOLDOWN_MS) {
         lastNextSpinRequestAt = now;
         hostTriggerSpin(true);
       }
       return;
+    }
+
+    // Delegated Co-Host requests (validated and re-broadcast by OWNER)
+    if (isOwner() && isCoHostId(senderId)) {
+      if (data.type === 'REQUEST_SPIN') {
+        const now = Date.now();
+        if (!state.isSpinning && now - lastNextSpinRequestAt >= NEXT_SPIN_COOLDOWN_MS) {
+          lastNextSpinRequestAt = now;
+          hostTriggerSpin(Boolean(data.advanceSpeaker));
+        }
+        return;
+      }
+      if (data.type === 'REQUEST_SET_CATEGORY' && !state.isSpinning && ALLOWED_CATEGORIES.has(data.category)) {
+        applyCategoryChange(data.category);
+        return;
+      }
+      if (data.type === 'REQUEST_SET_MOOD' && !state.isSpinning && ALLOWED_MOODS.has(data.mood)) {
+        applyMoodChange(data.mood);
+        return;
+      }
+      if (data.type === 'REQUEST_SET_TIMER' && !state.isSpinning && ALLOWED_TIMERS.has(data.timerSec)) {
+        applyTimerChange(data.timerSec);
+        return;
+      }
+      if (data.type === 'REQUEST_SET_VIEW_MODE' && !state.isSpinning && (data.viewMode === 'wheel' || data.viewMode === 'topic')) {
+        state.viewMode = data.viewMode === 'topic' && state.currentTopic ? 'topic' : 'wheel';
+        renderStage();
+        renderMinimizedBar();
+        sendRoomMessage('TCP', { type: 'SET_VIEW_MODE', viewMode: state.viewMode });
+        return;
+      }
+      if (data.type === 'REQUEST_ASSIGN_SPEAKER' && !state.isSpinning) {
+        if (data.activeSpeakerId === null || isParticipantInRoom(data.activeSpeakerId)) {
+          applyAssignSpeaker(data.activeSpeakerId);
+        }
+        return;
+      }
     }
 
     // Host-authoritative state updates
@@ -1141,6 +1351,7 @@
       if (ALLOWED_TIMERS.has(data.timerSec)) state.timerSec = data.timerSec;
       state.currentTopic = resolveTopic(data.currentTopic);
       state.activeSpeakerId = isParticipantInRoom(data.activeSpeakerId) ? data.activeSpeakerId : null;
+      state.coHostIds = sanitizeCoHostIds(data.coHostIds);
       state.timerEndsAt = state.timerSec > 0 ? resolveTimerEndsAt(data, SPIN_DURATION_MS) : null;
       state.timerEndedChimePlayed = !state.timerEndsAt || state.timerEndsAt <= Date.now();
       if (data.usedTopicIds) state.usedTopicIds = sanitizeUsedTopicIds(data.usedTopicIds);
@@ -1190,6 +1401,9 @@
       renderParticipants();
       renderStage();
       renderMinimizedBar();
+    } else if (data.type === 'SET_COHOSTS') {
+      state.coHostIds = sanitizeCoHostIds(data.coHostIds);
+      renderAll();
     }
   }
 
@@ -1252,9 +1466,17 @@
           if (state.activeSpeakerId && !isParticipantInRoom(state.activeSpeakerId)) {
             state.activeSpeakerId = null;
           }
+          const prevCoHostLen = state.coHostIds.length;
+          state.coHostIds = sanitizeCoHostIds(state.coHostIds);
+          const coHostsChanged = state.coHostIds.length !== prevCoHostLen;
+          renderRoleAndMute();
+          renderControls();
           renderParticipants();
           renderStage();
           renderMinimizedBar();
+          if (coHostsChanged && isOwner()) {
+            sendRoomMessage('TCP', { type: 'SET_COHOSTS', coHostIds: state.coHostIds });
+          }
 
           if (pendingMessages.length && state.participants.length) {
             const queued = pendingMessages.splice(0, pendingMessages.length);
@@ -1330,63 +1552,59 @@
 
   el.categoryControl.addEventListener('click', function (e) {
     const btn = e.target.closest('.segmented-btn');
-    if (!btn || !isOwner() || state.isSpinning) return;
+    if (!btn || !hasControls() || state.isSpinning) return;
     const cat = btn.dataset.category;
     if (!ALLOWED_CATEGORIES.has(cat) || cat === state.category) return;
-    state.category = cat;
-    let resetMood = false;
-    if (state.mood !== 'all' && countTopicsForCategoryAndMood(cat, state.mood) === 0) {
-      state.mood = 'all';
-      resetMood = true;
-    }
-    renderControls();
-    renderStage();
-    sendRoomMessage('TCP', { type: 'SET_CATEGORY', category: cat });
-    if (resetMood) {
-      sendRoomMessage('TCP', { type: 'SET_MOOD', mood: 'all' });
+    if (isOwner()) {
+      applyCategoryChange(cat);
+    } else {
+      const primaryOwnerId = getPrimaryOwnerId();
+      if (!primaryOwnerId) return;
+      sendRoomMessage('TCP', { type: 'REQUEST_SET_CATEGORY', category: cat }, [primaryOwnerId]);
     }
   });
 
   el.moodControl.addEventListener('click', function (e) {
     const btn = e.target.closest('.segmented-btn');
-    if (!btn || !isOwner() || state.isSpinning) return;
+    if (!btn || !hasControls() || state.isSpinning) return;
     const mood = btn.dataset.mood;
     if (!ALLOWED_MOODS.has(mood) || mood === state.mood) return;
     if (mood !== 'all' && countTopicsForCategoryAndMood(state.category, mood) === 0) return;
-    state.mood = mood;
-    renderControls();
-    renderStage();
-    sendRoomMessage('TCP', { type: 'SET_MOOD', mood: mood });
+    if (isOwner()) {
+      applyMoodChange(mood);
+    } else {
+      const primaryOwnerId = getPrimaryOwnerId();
+      if (!primaryOwnerId) return;
+      sendRoomMessage('TCP', { type: 'REQUEST_SET_MOOD', mood: mood }, [primaryOwnerId]);
+    }
   });
 
   el.timerControl.addEventListener('click', function (e) {
     const btn = e.target.closest('.segmented-btn');
-    if (!btn || !isOwner() || state.isSpinning) return;
+    if (!btn || !hasControls() || state.isSpinning) return;
     const sec = Number(btn.dataset.timer);
     if (!ALLOWED_TIMERS.has(sec) || sec === state.timerSec) return;
-    state.timerSec = sec;
-    let remainingMs = null;
-    if (sec === 0) {
-      state.timerEndsAt = null;
-      state.timerEndedChimePlayed = false;
-    } else if (state.currentTopic) {
-      remainingMs = sec * 1000;
-      state.timerEndsAt = Date.now() + remainingMs;
-      state.timerEndedChimePlayed = false;
+    if (isOwner()) {
+      applyTimerChange(sec);
+    } else {
+      const primaryOwnerId = getPrimaryOwnerId();
+      if (!primaryOwnerId) return;
+      sendRoomMessage('TCP', { type: 'REQUEST_SET_TIMER', timerSec: sec }, [primaryOwnerId]);
     }
-    renderControls();
-    updateTimerDisplay();
-    sendRoomMessage('TCP', {
-      type: 'SET_TIMER',
-      timerSec: sec,
-      timerEndsAt: state.timerEndsAt,
-      remainingMs: remainingMs
-    });
   });
 
   el.spinBtn.addEventListener('click', function () {
+    if (!hasControls() || state.isSpinning) return;
     const shouldAdvance = Boolean(state.currentTopic || !state.activeSpeakerId);
-    hostTriggerSpin(shouldAdvance);
+    if (isOwner()) {
+      hostTriggerSpin(shouldAdvance);
+    } else {
+      if (Date.now() - lastLocalNextSpinAt < NEXT_SPIN_COOLDOWN_MS) return;
+      const primaryOwnerId = getPrimaryOwnerId();
+      if (!primaryOwnerId) return;
+      startLocalSpinCooldown();
+      sendRoomMessage('TCP', { type: 'REQUEST_SPIN', advanceSpeaker: shouldAdvance }, [primaryOwnerId]);
+    }
   });
 
   el.nextSpinBtn.addEventListener('click', triggerNextSpin);
@@ -1396,8 +1614,14 @@
     if (state.isSpinning) return;
     state.viewMode = 'wheel';
     renderStage();
+    renderMinimizedBar();
     if (isOwner()) {
       sendRoomMessage('TCP', { type: 'SET_VIEW_MODE', viewMode: 'wheel' });
+    } else if (isCoHost()) {
+      const primaryOwnerId = getPrimaryOwnerId();
+      if (primaryOwnerId) {
+        sendRoomMessage('TCP', { type: 'REQUEST_SET_VIEW_MODE', viewMode: 'wheel' }, [primaryOwnerId]);
+      }
     }
   });
 
