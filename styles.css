@@ -521,6 +521,14 @@ input:disabled {
   opacity: 0.72;
 }
 
+.settings-section-divider {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-hairline);
+}
+
 .settings-members-section {
   display: flex;
   flex-direction: column;

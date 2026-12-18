@@ -84,37 +84,47 @@
         </button>
       </div>
 
-      <div id="settings-panel" class="popover-panel settings-panel" role="dialog" aria-label="Co-host control settings" hidden>
+      <div id="settings-panel" class="popover-panel settings-panel" role="dialog" aria-label="Room and co-host settings" hidden>
         <div class="settings-header">
-          <span class="settings-title">Co-host Controls</span>
+          <span class="settings-title">Room Controls</span>
           <span class="settings-subtitle">Choose what co-hosts can control</span>
         </div>
         <div class="settings-list">
           <label class="settings-row">
-            <span class="settings-label">Spin &amp; Next</span>
-            <input type="checkbox" class="settings-checkbox" data-perm="spin" checked>
+            <span class="settings-label">Guests can spin &amp; move</span>
+            <input id="guest-spin-checkbox" type="checkbox" class="settings-checkbox guest-spin-checkbox">
             <span class="switch-track" aria-hidden="true"></span>
           </label>
-          <label class="settings-row">
-            <span class="settings-label">Category, Mood &amp; Level</span>
-            <input type="checkbox" class="settings-checkbox" data-perm="topics" checked>
-            <span class="switch-track" aria-hidden="true"></span>
-          </label>
-          <label class="settings-row">
-            <span class="settings-label">Speaking Timer</span>
-            <input type="checkbox" class="settings-checkbox" data-perm="timer" checked>
-            <span class="switch-track" aria-hidden="true"></span>
-          </label>
-          <label class="settings-row">
-            <span class="settings-label">Assign Speaker</span>
-            <input type="checkbox" class="settings-checkbox" data-perm="speaker" checked>
-            <span class="switch-track" aria-hidden="true"></span>
-          </label>
-          <label class="settings-row">
-            <span class="settings-label">Show Wheel</span>
-            <input type="checkbox" class="settings-checkbox" data-perm="view" checked>
-            <span class="switch-track" aria-hidden="true"></span>
-          </label>
+        </div>
+        <div class="settings-section-divider">
+          <span class="popover-label">Co-host Permissions</span>
+          <div class="settings-list">
+            <label class="settings-row">
+              <span class="settings-label">Spin &amp; Next</span>
+              <input type="checkbox" class="settings-checkbox" data-perm="spin" checked>
+              <span class="switch-track" aria-hidden="true"></span>
+            </label>
+            <label class="settings-row">
+              <span class="settings-label">Category, Mood &amp; Level</span>
+              <input type="checkbox" class="settings-checkbox" data-perm="topics" checked>
+              <span class="switch-track" aria-hidden="true"></span>
+            </label>
+            <label class="settings-row">
+              <span class="settings-label">Speaking Timer</span>
+              <input type="checkbox" class="settings-checkbox" data-perm="timer" checked>
+              <span class="switch-track" aria-hidden="true"></span>
+            </label>
+            <label class="settings-row">
+              <span class="settings-label">Assign Speaker</span>
+              <input type="checkbox" class="settings-checkbox" data-perm="speaker" checked>
+              <span class="switch-track" aria-hidden="true"></span>
+            </label>
+            <label class="settings-row">
+              <span class="settings-label">Show Wheel &amp; Prompt</span>
+              <input type="checkbox" class="settings-checkbox" data-perm="view" checked>
+              <span class="switch-track" aria-hidden="true"></span>
+            </label>
+          </div>
         </div>
         <div id="settings-members-section" class="settings-members-section" hidden>
           <span class="popover-label">Assign Co-hosts</span>
@@ -204,7 +214,6 @@
         <div class="topic-footer">
           <span id="topic-timer" class="timer-pill" hidden>01:30</span>
           <button id="next-spin-btn" class="primary-btn" type="button" hidden>Next Spin</button>
-          <button id="pass-turn-btn" class="secondary-btn" type="button" hidden>Pass Turn</button>
           <button id="show-wheel-btn" class="secondary-btn" type="button">Show Wheel</button>
         </div>
       </div>

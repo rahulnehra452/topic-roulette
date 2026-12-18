@@ -53,7 +53,6 @@
   const pendingMessages = [];
   let lastLocalReactionAt = 0;
   let lastSpinRequestAt = 0;
-  let lastPassTurnRequestAt = 0;
   let lastLocalNextSpinAt = 0;
   let nextSpinCooldownTimer = null;
 
@@ -147,6 +146,7 @@
     activeSpeakerId: null,
     coHostIds: [],
     coHostPermissions: createDefaultCoHostPermissions(),
+    allowGuestSpin: false,
     knownOwnerId: null,
     hasSyncedFromHost: false,
     settingsOpen: false,
@@ -173,6 +173,7 @@
     manageCoHostsBtn: document.getElementById('manage-cohosts-btn'),
     settingsBtn: document.getElementById('settings-btn'),
     settingsPanel: document.getElementById('settings-panel'),
+    guestSpinCheckbox: document.getElementById('guest-spin-checkbox'),
     settingsMembersSection: document.getElementById('settings-members-section'),
     settingsMembersList: document.getElementById('settings-members-list'),
     settingsEnableAllBtn: document.getElementById('settings-enable-all-btn'),
@@ -199,7 +200,6 @@
     topicPrompt: document.getElementById('topic-prompt'),
     topicTimer: document.getElementById('topic-timer'),
     nextSpinBtn: document.getElementById('next-spin-btn'),
-    passTurnBtn: document.getElementById('pass-turn-btn'),
     showWheelBtn: document.getElementById('show-wheel-btn'),
     showTopicBtn: document.getElementById('show-topic-btn'),
     turnActions: document.getElementById('turn-actions'),
@@ -612,8 +612,27 @@
     return Boolean(state.me && state.me.id && state.me.id === state.activeSpeakerId);
   }
 
+  function canSpinWheel() {
+    return hasPerm('spin') || Boolean(state.allowGuestSpin);
+  }
+
+  function canControlRoomView() {
+    return hasPerm('view') || Boolean(state.allowGuestSpin);
+  }
+
   function canTriggerNextSpin() {
-    return hasPerm('spin') || isActiveSpeaker();
+    return hasPerm('spin') || Boolean(state.allowGuestSpin) || isActiveSpeaker();
+  }
+
+  function updateGuestSpin(allowed) {
+    if (!isOwner()) return;
+    state.allowGuestSpin = Boolean(allowed);
+    renderAll();
+    showStatusToast(state.allowGuestSpin ? 'Guests can now spin anytime' : 'Only host & co-hosts can spin');
+    sendRoomMessage('TCP', {
+      type: 'SET_GUEST_SPIN',
+      allowGuestSpin: state.allowGuestSpin
+    });
   }
 
   function isOwnerId(participantId) {
@@ -1256,6 +1275,7 @@
       activeSpeakerId: state.activeSpeakerId,
       coHostIds: state.coHostIds,
       coHostPermissions: state.coHostPermissions,
+      allowGuestSpin: Boolean(state.allowGuestSpin),
       timerEndsAt: state.timerEndsAt,
       remainingMs: remainingMs,
       usedTopicIds: state.usedTopicIds,
@@ -1343,12 +1363,17 @@
     el.settingsPanel.hidden = !canViewPanel || !state.settingsOpen;
     el.settingsPanel.classList.toggle('is-readonly', !owner);
     el.settingsBtn.setAttribute('aria-expanded', String(canViewPanel && state.settingsOpen));
-    el.settingsBtn.setAttribute('aria-label', owner ? 'Co-host control settings' : 'Your co-host access');
-    el.settingsBtn.title = owner ? 'Co-host settings' : 'Your co-host access';
+    el.settingsBtn.setAttribute('aria-label', owner ? 'Room and co-host settings' : 'Your co-host access');
+    el.settingsBtn.title = owner ? 'Room settings' : 'Your co-host access';
 
     const titleEl = el.settingsPanel.querySelector('.settings-title');
     if (titleEl) {
-      titleEl.textContent = owner ? 'Co-host Controls' : 'Your Co-host Access';
+      titleEl.textContent = owner ? 'Room Controls' : 'Your Co-host Access';
+    }
+
+    if (el.guestSpinCheckbox) {
+      el.guestSpinCheckbox.checked = Boolean(state.allowGuestSpin);
+      el.guestSpinCheckbox.disabled = !owner;
     }
 
     el.settingsPanel.querySelectorAll('.settings-checkbox').forEach(function (input) {
@@ -1462,7 +1487,7 @@
     el.wheelView.classList.toggle('is-hidden', showTopic);
     el.topicView.classList.toggle('is-hidden', !showTopic);
 
-    const canSpin = hasPerm('spin');
+    const canSpin = canSpinWheel();
     const coolingDown = isNextSpinCoolingDown();
     // Wheel state
     el.spinBtn.disabled = !canSpin || state.isSpinning || coolingDown;
@@ -1503,11 +1528,6 @@
     const canNext = canTriggerNextSpin() && !state.isSpinning;
     el.nextSpinBtn.hidden = !canNext;
     el.nextSpinBtn.disabled = !canNext || isNextSpinCoolingDown();
-    if (el.passTurnBtn) {
-      const canPass = isActiveSpeaker() && state.participants.length > 1 && !state.isSpinning;
-      el.passTurnBtn.hidden = !canPass;
-      el.passTurnBtn.disabled = !canPass || isNextSpinCoolingDown();
-    }
     el.showWheelBtn.hidden = !state.currentTopic;
     if (el.showTopicBtn) {
       el.showTopicBtn.hidden = !(state.currentTopic && !state.isSpinning && !showTopic);
@@ -1821,7 +1841,7 @@
     if (state.isSpinning) return;
     if (isOwner()) {
       hostTriggerSpin(true);
-    } else if ((isCoHost() && state.coHostPermissions.spin) || isActiveSpeaker()) {
+    } else if (hasPerm('spin') || state.allowGuestSpin || isActiveSpeaker()) {
       if (Date.now() - lastLocalNextSpinAt < NEXT_SPIN_COOLDOWN_MS) return;
       const primaryOwnerId = getPrimaryOwnerId();
       if (!primaryOwnerId) return;
@@ -1851,7 +1871,7 @@
 
     if (data.type === 'REQUEST_NEXT_SPIN') {
       const now = Date.now();
-      const allowed = canCoHostIdUse(senderId, 'spin') || senderId === state.activeSpeakerId;
+      const allowed = canCoHostIdUse(senderId, 'spin') || Boolean(state.allowGuestSpin) || senderId === state.activeSpeakerId;
       if (isOwner() && allowed && !state.isSpinning && now - lastSpinRequestAt >= NEXT_SPIN_COOLDOWN_MS) {
         lastSpinRequestAt = now;
         hostTriggerSpin(true);
@@ -1859,31 +1879,29 @@
       return;
     }
 
-    if (data.type === 'REQUEST_PASS_TURN') {
+    if (data.type === 'REQUEST_SPIN') {
       const now = Date.now();
-      if (
-        isOwner() &&
-        senderId === state.activeSpeakerId &&
-        state.participants.length > 1 &&
-        !state.isSpinning &&
-        now - lastPassTurnRequestAt >= NEXT_SPIN_COOLDOWN_MS
-      ) {
-        lastPassTurnRequestAt = now;
-        applyAssignSpeaker(pickNextSpeakerId());
+      const allowed = canCoHostIdUse(senderId, 'spin') || Boolean(state.allowGuestSpin);
+      if (isOwner() && allowed && !state.isSpinning && now - lastSpinRequestAt >= NEXT_SPIN_COOLDOWN_MS) {
+        lastSpinRequestAt = now;
+        hostTriggerSpin(Boolean(data.advanceSpeaker));
+      }
+      return;
+    }
+
+    if (data.type === 'REQUEST_SET_VIEW_MODE' && (data.viewMode === 'wheel' || data.viewMode === 'topic')) {
+      const allowed = canCoHostIdUse(senderId, 'view') || Boolean(state.allowGuestSpin);
+      if (isOwner() && allowed && !state.isSpinning) {
+        state.viewMode = data.viewMode === 'topic' && state.currentTopic ? 'topic' : 'wheel';
+        renderStage();
+        renderMinimizedBar();
+        sendRoomMessage('TCP', { type: 'SET_VIEW_MODE', viewMode: state.viewMode });
       }
       return;
     }
 
     // Delegated Co-Host requests (validated against host settings and re-broadcast by OWNER)
     if (isOwner() && isCoHostId(senderId)) {
-      if (data.type === 'REQUEST_SPIN') {
-        const now = Date.now();
-        if (canCoHostIdUse(senderId, 'spin') && !state.isSpinning && now - lastSpinRequestAt >= NEXT_SPIN_COOLDOWN_MS) {
-          lastSpinRequestAt = now;
-          hostTriggerSpin(Boolean(data.advanceSpeaker));
-        }
-        return;
-      }
       if (data.type === 'REQUEST_SET_CATEGORY' && canCoHostIdUse(senderId, 'topics') && !state.isSpinning && ALLOWED_CATEGORIES.has(data.category)) {
         applyCategoryChange(data.category);
         return;
@@ -1898,13 +1916,6 @@
       }
       if (data.type === 'REQUEST_SET_TIMER' && canCoHostIdUse(senderId, 'timer') && !state.isSpinning && ALLOWED_TIMERS.has(data.timerSec)) {
         applyTimerChange(data.timerSec);
-        return;
-      }
-      if (data.type === 'REQUEST_SET_VIEW_MODE' && canCoHostIdUse(senderId, 'view') && !state.isSpinning && (data.viewMode === 'wheel' || data.viewMode === 'topic')) {
-        state.viewMode = data.viewMode === 'topic' && state.currentTopic ? 'topic' : 'wheel';
-        renderStage();
-        renderMinimizedBar();
-        sendRoomMessage('TCP', { type: 'SET_VIEW_MODE', viewMode: state.viewMode });
         return;
       }
       if (data.type === 'REQUEST_ASSIGN_SPEAKER' && canCoHostIdUse(senderId, 'speaker') && !state.isSpinning) {
@@ -1943,6 +1954,9 @@
       state.coHostIds = sanitizeCoHostIds(data.coHostIds, { pruneAbsent: false });
       if (data.coHostPermissions) {
         state.coHostPermissions = sanitizeCoHostPermissions(data.coHostPermissions);
+      }
+      if (typeof data.allowGuestSpin === 'boolean') {
+        state.allowGuestSpin = data.allowGuestSpin;
       }
       state.timerEndsAt = state.timerSec > 0 ? resolveTimerEndsAt(data, SPIN_DURATION_MS) : null;
       state.timerEndedChimePlayed = !state.timerEndsAt || state.timerEndsAt <= Date.now();
@@ -2013,6 +2027,9 @@
       if (data.coHostPermissions) {
         state.coHostPermissions = sanitizeCoHostPermissions(data.coHostPermissions);
       }
+      if (typeof data.allowGuestSpin === 'boolean') {
+        state.allowGuestSpin = data.allowGuestSpin;
+      }
       const nowCoHost = isCoHost();
       renderAll();
       if (!wasCoHost && nowCoHost) {
@@ -2023,6 +2040,13 @@
     } else if (data.type === 'SET_COHOST_PERMISSIONS') {
       state.coHostPermissions = sanitizeCoHostPermissions(data.coHostPermissions);
       renderAll();
+    } else if (data.type === 'SET_GUEST_SPIN' && typeof data.allowGuestSpin === 'boolean') {
+      const prev = state.allowGuestSpin;
+      state.allowGuestSpin = data.allowGuestSpin;
+      renderAll();
+      if (!isOwner() && !isCoHost() && prev !== state.allowGuestSpin) {
+        showStatusToast(state.allowGuestSpin ? 'Host allowed everyone to spin' : 'Only host & co-hosts can spin');
+      }
     }
   }
 
@@ -2245,6 +2269,10 @@
     const input = e.target;
     if (!input || !input.classList || !input.classList.contains('settings-checkbox')) return;
     if (!isOwner()) return;
+    if (input.classList.contains('guest-spin-checkbox')) {
+      updateGuestSpin(Boolean(input.checked));
+      return;
+    }
     if (input.classList.contains('member-cohost-checkbox')) {
       const memberId = normalizeId(input.dataset.memberId);
       if (memberId) toggleCoHost(memberId);
@@ -2374,21 +2402,6 @@
     });
   }
 
-  if (el.passTurnBtn) {
-    el.passTurnBtn.addEventListener('click', function () {
-      if (!isActiveSpeaker() || state.participants.length < 2 || state.isSpinning) return;
-      if (isOwner()) {
-        applyAssignSpeaker(pickNextSpeakerId());
-      } else {
-        if (Date.now() - lastLocalNextSpinAt < NEXT_SPIN_COOLDOWN_MS) return;
-        const primaryOwnerId = getPrimaryOwnerId();
-        if (!primaryOwnerId) return;
-        startLocalSpinCooldown();
-        sendRoomMessage('TCP', { type: 'REQUEST_PASS_TURN' }, [primaryOwnerId]);
-      }
-    });
-  }
-
   el.timerControl.addEventListener('click', function (e) {
     if (!e.target || typeof e.target.closest !== 'function') return;
     const btn = e.target.closest('.segmented-btn');
@@ -2405,7 +2418,7 @@
   });
 
   el.spinBtn.addEventListener('click', function () {
-    if (!hasPerm('spin') || state.isSpinning) return;
+    if (!canSpinWheel() || state.isSpinning) return;
     const shouldAdvance = Boolean(state.currentTopic || !state.activeSpeakerId);
     if (isOwner()) {
       hostTriggerSpin(shouldAdvance);
@@ -2429,7 +2442,7 @@
       renderMinimizedBar();
       if (isOwner()) {
         sendRoomMessage('TCP', { type: 'SET_VIEW_MODE', viewMode: 'topic' });
-      } else if (isCoHost() && state.coHostPermissions.view) {
+      } else if (canControlRoomView()) {
         const primaryOwnerId = getPrimaryOwnerId();
         if (primaryOwnerId) {
           sendRoomMessage('TCP', { type: 'REQUEST_SET_VIEW_MODE', viewMode: 'topic' }, [primaryOwnerId]);
@@ -2445,7 +2458,7 @@
     renderMinimizedBar();
     if (isOwner()) {
       sendRoomMessage('TCP', { type: 'SET_VIEW_MODE', viewMode: 'wheel' });
-    } else if (isCoHost() && state.coHostPermissions.view) {
+    } else if (canControlRoomView()) {
       const primaryOwnerId = getPrimaryOwnerId();
       if (primaryOwnerId) {
         sendRoomMessage('TCP', { type: 'REQUEST_SET_VIEW_MODE', viewMode: 'wheel' }, [primaryOwnerId]);
