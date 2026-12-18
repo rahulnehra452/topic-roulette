@@ -282,21 +282,26 @@ input:disabled {
   font-size: 12px;
   font-weight: 500;
   letter-spacing: -0.01em;
-  color: var(--text-secondary);
-  padding: 4px 10px;
+  color: var(--text-tertiary);
+  padding: 0 4px;
   margin-right: 4px;
-  border-radius: var(--radius-pill);
-  background: var(--bg-fill);
 }
 
-.role-badge[data-role="OWNER"],
-.role-badge[data-role="COHOST"] {
-  background: var(--accent-soft);
+.role-badge[data-role="OWNER"] {
   color: var(--accent-text);
   font-weight: 600;
 }
 
+.role-badge[data-role="COHOST"] {
+  color: var(--accent-text);
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+}
+
 .icon-btn {
+  position: relative;
   width: 32px;
   height: 32px;
   border-radius: 50%;
@@ -317,6 +322,17 @@ input:disabled {
   transform: scale(0.95);
 }
 
+.filter-active-dot {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-text);
+}
+
+#filters-btn[aria-expanded="true"],
 #participants-toggle-btn[aria-pressed="true"],
 #settings-btn[aria-expanded="true"],
 #mute-btn[aria-pressed="true"] {
@@ -324,13 +340,13 @@ input:disabled {
   color: var(--text-primary);
 }
 
-/* Co-host Settings Popover (Glass surface 1 of 2 max) */
-.settings-panel {
+/* Shared Popover Surface (Glass surface 1 of 2 max) */
+.popover-panel {
   position: absolute;
   top: calc(100% + 8px);
   right: 0;
   z-index: 20;
-  width: 260px;
+  width: min(272px, calc(100vw - 24px));
   padding: 14px;
   border-radius: var(--radius-popover);
   background: var(--bg-surface-translucent);
@@ -341,6 +357,34 @@ input:disabled {
   display: flex;
   flex-direction: column;
   gap: 12px;
+}
+
+.filters-panel {
+  gap: 10px;
+}
+
+.popover-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.popover-label {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  padding-left: 2px;
+}
+
+.filters-panel .segmented-control {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.filters-panel .segmented-btn {
+  text-align: center;
+  padding: 5px 6px;
 }
 
 .settings-header {
@@ -434,6 +478,18 @@ input:disabled {
   outline-offset: 2px;
 }
 
+.settings-panel.is-readonly .settings-row {
+  cursor: default;
+}
+
+.settings-panel.is-readonly .settings-row:hover {
+  background: transparent;
+}
+
+.settings-panel.is-readonly .switch-track {
+  opacity: 0.72;
+}
+
 .settings-footer {
   display: flex;
   justify-content: flex-end;
@@ -498,14 +554,6 @@ input:disabled {
   box-shadow: var(--shadow-thumb);
 }
 
-.controls-subrow {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-}
-
 .segmented-control {
   display: inline-flex;
   align-items: center;
@@ -562,10 +610,10 @@ input:disabled {
   position: relative;
   background: var(--bg-surface);
   border: 1px solid var(--border-hairline);
-  border-radius: var(--radius-card);
+  border-radius: 24px;
   box-shadow: var(--shadow-stage);
-  padding: 28px 28px;
-  min-height: 268px;
+  padding: 36px 28px;
+  min-height: 296px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -656,6 +704,21 @@ input:disabled {
   color: var(--text-secondary);
   text-align: center;
   letter-spacing: -0.005em;
+}
+
+.text-link-btn {
+  margin-top: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--accent-text);
+  background: transparent;
+  transition: background-color 0.14s ease;
+}
+
+.text-link-btn:hover {
+  background: var(--accent-soft);
 }
 
 /* Topic Reveal View */
@@ -1169,45 +1232,62 @@ body[data-display-mode="MINIMIZED"] .minimized-bar {
   }
 }
 
-.section-header-left {
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
-  min-width: 0;
-  flex-wrap: wrap;
+.section-header-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
 }
 
 .turn-actions {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 2px;
   flex-shrink: 0;
 }
 
 .turn-btn {
-  font-size: 11px;
-  font-weight: 600;
-  padding: 4px 9px;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 8px;
   border-radius: var(--radius-pill);
-  background: var(--bg-fill);
+  background: transparent;
   color: var(--text-secondary);
-  border: 1px solid var(--border-hairline);
   white-space: nowrap;
-  transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+  transition: background-color 0.14s ease, color 0.14s ease;
 }
 
 .turn-btn:hover:not(:disabled) {
-  background: var(--bg-fill-hover);
+  background: var(--bg-fill);
   color: var(--text-primary);
-  border-color: var(--border-strong);
 }
 
 .turn-btn:active:not(:disabled) {
-  transform: scale(0.96);
+  background: var(--bg-fill-active);
+}
+
+.turn-btn[aria-pressed="true"] {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-weight: 600;
 }
 
 .turn-btn:disabled {
-  opacity: 0.45;
+  opacity: 0.4;
+}
+
+/* Show + Co-host toggle only when Roles editing is on (keep active co-hosts visible) */
+.participants-section:not(.is-editing-roles) .cohost-toggle-btn:not(.is-active) {
+  display: none;
+}
+
+.participants-section:not(.is-editing-roles) .participant-pill {
+  padding-right: 10px;
+}
+
+.participants-section:not(.is-editing-roles) .participant-pill:has(.cohost-toggle-btn.is-active),
+.participants-section:not(.is-editing-roles) .participant-pill:has(.cohost-tag) {
+  padding-right: 5px;
 }
 
 .topic-level-pill {
@@ -1229,7 +1309,7 @@ body {
 }
 
 .settings-panel {
-  width: min(248px, calc(100vw - 20px));
+  width: min(260px, calc(100vw - 24px));
 }
 
 @media (max-width: 640px) {
@@ -1253,35 +1333,35 @@ body {
 
 @media (max-width: 540px) {
   .app-shell {
-    padding: 10px 12px 12px;
-    gap: 10px;
+    padding: 12px 14px 14px;
+    gap: 12px;
+  }
+  .brand-title {
+    font-size: 15.5px;
+  }
+  .top-actions {
+    gap: 2px;
+  }
+  .role-badge {
+    font-size: 11px;
+    margin-right: 2px;
   }
   .icon-btn {
     width: 34px;
     height: 34px;
   }
   .stage-card {
-    padding: 18px 14px;
-    min-height: 224px;
+    padding: 28px 18px;
+    min-height: 256px;
   }
   .wheel-wrap,
   .wheel-svg {
-    width: 172px;
-    height: 172px;
+    width: 184px;
+    height: 184px;
   }
   .wheel-hub-btn {
-    width: 58px;
-    height: 58px;
-  }
-  .controls-subrow {
-    flex-direction: column;
-    align-items: stretch;
-  }
-  .segmented-control {
-    width: 100%;
-    justify-content: flex-start;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
+    width: 62px;
+    height: 62px;
   }
   .segmented-control .segmented-btn,
   .category-strip .segmented-btn,
@@ -1297,7 +1377,7 @@ body {
     justify-content: space-between;
   }
   .topic-prompt {
-    font-size: clamp(16.5px, 4.6vw, 20px);
+    font-size: clamp(17.5px, 4.6vw, 21px);
   }
   .reactions-pills {
     width: 100%;
@@ -1316,31 +1396,31 @@ body {
 
 @media (max-width: 390px) {
   .app-shell {
-    padding: 8px 9px 10px;
-    gap: 8px;
+    padding: 10px 12px 12px;
+    gap: 11px;
   }
   .brand-title {
-    font-size: 14.5px;
+    font-size: 15px;
   }
   .top-actions {
-    gap: 5px;
+    gap: 1px;
   }
   .role-badge {
-    padding: 3px 7px;
-    font-size: 10.5px;
+    padding: 0 2px;
+    font-size: 11px;
   }
   .icon-btn {
-    width: 30px;
-    height: 30px;
+    width: 31px;
+    height: 31px;
   }
   .wheel-wrap,
   .wheel-svg {
-    width: 156px;
-    height: 156px;
+    width: 174px;
+    height: 174px;
   }
   .wheel-hub-btn {
-    width: 52px;
-    height: 52px;
+    width: 58px;
+    height: 58px;
   }
   .topic-meta {
     gap: 5px;

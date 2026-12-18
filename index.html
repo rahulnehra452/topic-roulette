@@ -47,6 +47,14 @@
 
       <div class="top-actions">
         <span id="role-badge" class="role-badge" data-role="GUEST">Guest</span>
+        <button id="filters-btn" class="icon-btn" type="button" aria-expanded="false" aria-controls="filters-panel" aria-label="Round filters and timer" title="Filters and timer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="7" y1="12" x2="17" y2="12"></line>
+            <line x1="10" y1="18" x2="14" y2="18"></line>
+          </svg>
+          <span id="filters-dot" class="filter-active-dot" aria-hidden="true" hidden></span>
+        </button>
         <button id="participants-toggle-btn" class="icon-btn" type="button" aria-pressed="true" aria-label="Hide participants" title="Toggle participants">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
@@ -84,7 +92,37 @@
         </button>
       </div>
 
-      <div id="settings-panel" class="settings-panel" role="dialog" aria-label="Co-host control settings" hidden>
+      <div id="filters-panel" class="popover-panel filters-panel" role="dialog" aria-label="Round filters and timer" hidden>
+        <div class="popover-field">
+          <span class="popover-label">Mood</span>
+          <div id="mood-control" class="segmented-control" role="group" aria-label="Question mood">
+            <button class="segmented-btn is-active" type="button" aria-pressed="true" data-mood="all">All</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-mood="fun">Fun</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-mood="chill">Chill</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-mood="deep">Deep</button>
+          </div>
+        </div>
+        <div class="popover-field">
+          <span class="popover-label">Level</span>
+          <div id="level-control" class="segmented-control level-control" role="group" aria-label="Difficulty level">
+            <button class="segmented-btn is-active" type="button" aria-pressed="true" data-level="all">All</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-level="beginner">Basic</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-level="intermediate">Mid</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-level="advanced">Adv</button>
+          </div>
+        </div>
+        <div class="popover-field">
+          <span class="popover-label">Timer</span>
+          <div id="timer-control" class="segmented-control timer-control" role="group" aria-label="Speaking timer">
+            <button class="segmented-btn" type="button" aria-pressed="false" data-timer="0">Off</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-timer="60">60s</button>
+            <button class="segmented-btn is-active" type="button" aria-pressed="true" data-timer="90">90s</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-timer="120">2m</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="settings-panel" class="popover-panel settings-panel" role="dialog" aria-label="Co-host control settings" hidden>
         <div class="settings-header">
           <span class="settings-title">Co-host Controls</span>
           <span class="settings-subtitle">Choose what co-hosts can control</span>
@@ -122,31 +160,8 @@
       </div>
     </header>
 
-    <section class="controls-bar" aria-label="Round settings">
+    <section class="controls-bar" aria-label="Topic category">
       <div id="category-control" class="category-strip" role="group" aria-label="Topic category"></div>
-
-      <div class="controls-subrow">
-        <div id="mood-control" class="segmented-control" role="group" aria-label="Question mood">
-          <button class="segmented-btn is-active" type="button" aria-pressed="true" data-mood="all">All Moods</button>
-          <button class="segmented-btn" type="button" aria-pressed="false" data-mood="fun">Fun</button>
-          <button class="segmented-btn" type="button" aria-pressed="false" data-mood="chill">Chill</button>
-          <button class="segmented-btn" type="button" aria-pressed="false" data-mood="deep">Deep</button>
-        </div>
-
-        <div id="level-control" class="segmented-control level-control" role="group" aria-label="Difficulty level">
-          <button class="segmented-btn is-active" type="button" aria-pressed="true" data-level="all">All Levels</button>
-          <button class="segmented-btn" type="button" aria-pressed="false" data-level="beginner">Beginner</button>
-          <button class="segmented-btn" type="button" aria-pressed="false" data-level="intermediate">Intermediate</button>
-          <button class="segmented-btn" type="button" aria-pressed="false" data-level="advanced">Advanced</button>
-        </div>
-
-        <div id="timer-control" class="segmented-control timer-control" role="group" aria-label="Speaking timer">
-          <button class="segmented-btn" type="button" aria-pressed="false" data-timer="0">Off</button>
-          <button class="segmented-btn" type="button" aria-pressed="false" data-timer="60">60s</button>
-          <button class="segmented-btn is-active" type="button" aria-pressed="true" data-timer="90">90s</button>
-          <button class="segmented-btn" type="button" aria-pressed="false" data-timer="120">2m</button>
-        </div>
-      </div>
     </section>
 
     <section class="stage-card">
@@ -165,7 +180,8 @@
             <span id="spin-btn-label" class="wheel-hub-label">Spin</span>
           </button>
         </div>
-        <p id="wheel-caption" class="wheel-caption">Tap Spin to draw a conversation prompt</p>
+        <p id="wheel-caption" class="wheel-caption">Tap to spin</p>
+        <button id="show-topic-btn" class="text-link-btn" type="button" hidden>Back to topic</button>
       </div>
 
       <!-- Topic Card View -->
@@ -191,13 +207,14 @@
 
     <section id="participants-section" class="participants-section" aria-label="Room participants">
       <div class="section-header">
-        <div class="section-header-left">
-          <span class="section-title">Participants</span>
-          <span id="participants-hint" class="section-hint"></span>
-        </div>
-        <div id="turn-actions" class="turn-actions" hidden>
-          <button id="skip-speaker-btn" class="turn-btn" type="button" title="Skip to next participant">Skip</button>
-          <button id="random-speaker-btn" class="turn-btn" type="button" title="Pick a random speaker">Random</button>
+        <span class="section-title">Participants</span>
+        <div class="section-header-right">
+          <span id="participants-hint" class="section-hint" hidden></span>
+          <div id="turn-actions" class="turn-actions" hidden>
+            <button id="skip-speaker-btn" class="turn-btn" type="button" title="Skip to next participant">Skip</button>
+            <button id="random-speaker-btn" class="turn-btn" type="button" title="Pick a random speaker">Random</button>
+          </div>
+          <button id="manage-cohosts-btn" class="turn-btn" type="button" aria-pressed="false" title="Assign or remove co-hosts" hidden>Roles</button>
         </div>
       </div>
       <div id="participants-strip" class="participants-strip"></div>
