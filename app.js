@@ -1,0 +1,1430 @@
+(function () {
+  'use strict';
+
+  const PARENT_ORIGIN = 'https://www.free4talk.com';
+  const CLIENT_URL = 'https://www.free4talk.com/external-app-client.html';
+  const WEDGE_COUNT = 12;
+  const WEDGE_ANGLE = 360 / WEDGE_COUNT;
+  const SPIN_DURATION_MS = 3100;
+  const ALLOWED_REACTIONS = new Set(['Great point', 'Tell us more', 'Agree', 'Interesting']);
+  const TOPIC_CATEGORIES = window.TopicBank.CATEGORIES
+    .filter(function (c) { return c.id !== 'all'; })
+    .map(function (c) { return c.id; });
+  const ALLOWED_CATEGORIES = new Set(
+    window.TopicBank.CATEGORIES.map(function (c) { return c.id; })
+  );
+  const ALLOWED_MOODS = new Set(['all', 'fun', 'chill', 'deep']);
+  const ALLOWED_TIMERS = new Set([0, 60, 90, 120]);
+  const TOPIC_BY_ID = new Map(
+    window.TopicBank.TOPICS.map(function (t) {
+      return [t.id, t];
+    })
+  );
+
+  function createEmptyUsedMap() {
+    const map = {};
+    TOPIC_CATEGORIES.forEach(function (cat) {
+      map[cat] = [];
+    });
+    return map;
+  }
+
+  const REACTION_COOLDOWN_MS = 850;
+  const NEXT_SPIN_COOLDOWN_MS = 1500;
+  const MAX_PARTICIPANTS = 100;
+  const MAX_PENDING_MESSAGES = 20;
+  const MAX_ID_LEN = 128;
+
+  const lastReactionBySender = new Map();
+  const pendingMessages = [];
+  let lastLocalReactionAt = 0;
+  let lastNextSpinRequestAt = 0;
+  let lastLocalNextSpinAt = 0;
+  let nextSpinCooldownTimer = null;
+
+  const isEmbedded = window.parent && window.parent !== window;
+  const reducedMotionMq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+  let prefersReducedMotion = Boolean(reducedMotionMq && reducedMotionMq.matches);
+  let lastRenderedColorScheme = null;
+
+  function getColorScheme() {
+    return (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  }
+
+  function loadParticipantsVisible() {
+    try {
+      const saved = window.localStorage.getItem('tr_participants_visible');
+      return saved === null ? true : saved === 'true';
+    } catch (_) {
+      return true;
+    }
+  }
+
+  function saveParticipantsVisible(val) {
+    try {
+      window.localStorage.setItem('tr_participants_visible', String(Boolean(val)));
+    } catch (_) {}
+  }
+
+  const state = {
+    me: { id: isEmbedded ? null : 'demo-you', role: isEmbedded ? 'GUEST' : 'OWNER' },
+    participants: isEmbedded
+      ? []
+      : [
+          { id: 'demo-you', role: 'OWNER', name: 'You' },
+          { id: 'demo-elena', role: 'GUEST', name: 'Elena' },
+          { id: 'demo-kenji', role: 'GUEST', name: 'Kenji' },
+          { id: 'demo-mateo', role: 'GUEST', name: 'Mateo' },
+          { id: 'demo-amara', role: 'GUEST', name: 'Amara' }
+        ],
+    displayMode: 'NORMAL',
+    category: 'all',
+    mood: 'all',
+    timerSec: 90,
+    usedTopicIds: createEmptyUsedMap(),
+    currentTopic: null,
+    activeSpeakerId: null,
+    participantsVisible: loadParticipantsVisible(),
+    timerEndsAt: null,
+    timerEndedChimePlayed: false,
+    isSpinning: false,
+    wheelAngle: 0,
+    pendingWheelAngle: null,
+    viewMode: 'wheel', // 'wheel' | 'topic'
+    userMuted: false
+  };
+
+  // DOM References
+  const el = {
+    roleBadge: document.getElementById('role-badge'),
+    participantsToggleBtn: document.getElementById('participants-toggle-btn'),
+    participantsSection: document.getElementById('participants-section'),
+    muteBtn: document.getElementById('mute-btn'),
+    soundOnIcon: document.getElementById('sound-on-icon'),
+    soundOffIcon: document.getElementById('sound-off-icon'),
+    categoryControl: document.getElementById('category-control'),
+    moodControl: document.getElementById('mood-control'),
+    timerControl: document.getElementById('timer-control'),
+    wheelView: document.getElementById('wheel-view'),
+    topicView: document.getElementById('topic-view'),
+    wheelSvg: document.getElementById('wheel-svg'),
+    spinBtn: document.getElementById('spin-btn'),
+    spinBtnLabel: document.getElementById('spin-btn-label'),
+    wheelCaption: document.getElementById('wheel-caption'),
+    topicCategoryPill: document.getElementById('topic-category-pill'),
+    topicMoodPill: document.getElementById('topic-mood-pill'),
+    topicRemaining: document.getElementById('topic-remaining'),
+    topicPrompt: document.getElementById('topic-prompt'),
+    topicTimer: document.getElementById('topic-timer'),
+    nextSpinBtn: document.getElementById('next-spin-btn'),
+    showWheelBtn: document.getElementById('show-wheel-btn'),
+    participantsStrip: document.getElementById('participants-strip'),
+    participantsHint: document.getElementById('participants-hint'),
+    reactionsBar: document.getElementById('reactions-bar'),
+    reactionToastList: document.getElementById('reaction-toast-list'),
+    activityLine: document.getElementById('activity-line'),
+    minTopicText: document.getElementById('min-topic-text'),
+    minTimer: document.getElementById('min-timer'),
+    minNextBtn: document.getElementById('min-next-btn')
+  };
+
+  // Audio Engine (Web Audio API: tactile mechanical detents + soft harmonic chime)
+  const audio = (function () {
+    let ctx = null;
+    let minimizedMuted = false;
+
+    function isMuted() {
+      return minimizedMuted || state.userMuted;
+    }
+
+    function ensureContext() {
+      if (isMuted()) return null;
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtx) return null;
+      if (!ctx) {
+        ctx = new AudioCtx();
+      }
+      if (ctx.state === 'suspended') {
+        ctx.resume().catch(function () {});
+      }
+      return ctx;
+    }
+
+    function setMinimizedMuted(muted) {
+      minimizedMuted = Boolean(muted);
+      if (minimizedMuted && ctx && ctx.state === 'running') {
+        ctx.suspend().catch(function () {});
+      }
+    }
+
+    function syncUserMute() {
+      if (isMuted() && ctx && ctx.state === 'running') {
+        ctx.suspend().catch(function () {});
+      }
+    }
+
+    function playDetentTick() {
+      if (isMuted()) return;
+      const c = ensureContext();
+      if (!c) return;
+      const now = c.currentTime;
+      const osc = c.createOscillator();
+      const gain = c.createGain();
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(640, now);
+      osc.frequency.exponentialRampToValueAtTime(190, now + 0.022);
+
+      gain.gain.setValueAtTime(0.055, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.024);
+
+      osc.connect(gain);
+      gain.connect(c.destination);
+      osc.start(now);
+      osc.stop(now + 0.026);
+    }
+
+    function playRevealChime() {
+      if (isMuted()) return;
+      const c = ensureContext();
+      if (!c) return;
+      const now = c.currentTime;
+      const notes = [523.25, 659.25]; // C5 -> E5 soft interval
+      notes.forEach(function (freq, idx) {
+        const start = now + idx * 0.075;
+        const osc = c.createOscillator();
+        const gain = c.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, start);
+
+        gain.gain.setValueAtTime(0.0001, start);
+        gain.gain.linearRampToValueAtTime(0.06, start + 0.02);
+        gain.gain.exponentialRampToValueAtTime(0.0008, start + 0.42);
+
+        osc.connect(gain);
+        gain.connect(c.destination);
+        osc.start(start);
+        osc.stop(start + 0.45);
+      });
+    }
+
+    return {
+      setMinimizedMuted: setMinimizedMuted,
+      syncUserMute: syncUserMute,
+      playDetentTick: playDetentTick,
+      playRevealChime: playRevealChime
+    };
+  })();
+
+  // Helpers
+  function isValidId(id) {
+    return typeof id === 'string' && id.length > 0 && id.length <= MAX_ID_LEN;
+  }
+
+  function isParticipantInRoom(id) {
+    if (!isValidId(id)) return false;
+    return state.participants.some(function (p) {
+      return p.id === id;
+    });
+  }
+
+  function resolveTopic(rawTopic) {
+    if (!rawTopic || typeof rawTopic !== 'object' || !isValidId(rawTopic.id)) return null;
+    return TOPIC_BY_ID.get(rawTopic.id) || null;
+  }
+
+  function sanitizeUsedTopicIds(raw) {
+    const clean = createEmptyUsedMap();
+    if (!raw || typeof raw !== 'object') return clean;
+    TOPIC_CATEGORIES.forEach(function (cat) {
+      if (!Object.prototype.hasOwnProperty.call(raw, cat) || !Array.isArray(raw[cat])) return;
+      const seen = new Set();
+      raw[cat].forEach(function (id) {
+        if (seen.size >= 120 || !isValidId(id) || seen.has(id)) return;
+        const topic = TOPIC_BY_ID.get(id);
+        if (topic && topic.category === cat) {
+          seen.add(id);
+          clean[cat].push(id);
+        }
+      });
+    });
+    return clean;
+  }
+
+  function sanitizeTimerEndsAt(raw) {
+    if (typeof raw !== 'number' || !Number.isFinite(raw)) return null;
+    const maxEnd = Date.now() + 120 * 1000 + SPIN_DURATION_MS + 5000;
+    return Math.min(raw, maxEnd);
+  }
+
+  function resolveTimerEndsAt(data, maxExtraMs) {
+    const maxDurationMs = 120 * 1000 + (maxExtraMs || 0) + 5000;
+    if (data && typeof data.remainingMs === 'number' && Number.isFinite(data.remainingMs)) {
+      const clamped = Math.max(0, Math.min(maxDurationMs, data.remainingMs));
+      return Date.now() + clamped;
+    }
+    return data ? sanitizeTimerEndsAt(data.timerEndsAt) : null;
+  }
+
+  function resolveTargetAngle(payload) {
+    if (
+      payload &&
+      typeof payload.targetAngle === 'number' &&
+      Number.isFinite(payload.targetAngle) &&
+      payload.targetAngle >= state.wheelAngle + 360 &&
+      payload.targetAngle <= state.wheelAngle + 360 * 10
+    ) {
+      return payload.targetAngle;
+    }
+    const desiredMod =
+      payload && typeof payload.targetAngle === 'number' && Number.isFinite(payload.targetAngle)
+        ? ((payload.targetAngle % 360) + 360) % 360
+        : (state.wheelAngle + Math.floor(Math.random() * 360)) % 360;
+    const currentMod = ((state.wheelAngle % 360) + 360) % 360;
+    const deltaMod = ((desiredMod - currentMod) + 360) % 360;
+    const turns =
+      payload && typeof payload.spinDelta === 'number' && Number.isFinite(payload.spinDelta)
+        ? Math.max(1, Math.min(8, Math.floor(payload.spinDelta / 360)))
+        : 4;
+    return state.wheelAngle + turns * 360 + deltaMod;
+  }
+
+  function getParticipantLabel(id) {
+    if (!id) return 'Someone';
+    if (state.me && state.me.id === id) return 'You';
+    const found = state.participants.find(function (p) {
+      return p.id === id;
+    });
+    if (found && found.name) return found.name;
+    return 'Guest ' + String(id).slice(0, 4);
+  }
+
+  function createInlineNameElement(senderId, mutedColor, isSelf) {
+    if (isSelf || (senderId && state.me && state.me.id === senderId)) {
+      const span = document.createElement('span');
+      span.textContent = 'You';
+      return span;
+    }
+    if (!senderId) {
+      const span = document.createElement('span');
+      span.textContent = 'Someone';
+      return span;
+    }
+    const found = state.participants.find(function (p) {
+      return p.id === senderId;
+    });
+    if (found && found.name) {
+      const span = document.createElement('span');
+      span.textContent = found.name;
+      return span;
+    }
+    if (isEmbedded && isValidId(senderId)) {
+      const isDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const color = mutedColor
+        ? (isDark ? '#98989d' : '#6e6e73')
+        : (isDark ? '#f5f5f7' : '#1d1d1f');
+      const iframe = document.createElement('iframe');
+      iframe.className = 'inline-name-iframe';
+      iframe.src =
+        CLIENT_URL +
+        '?type=name&id=' + encodeURIComponent(senderId) +
+        '&fontSize=11.5px&fontWeight=500&lineHeight=18px' +
+        '&color=' + encodeURIComponent(color) +
+        '&whiteSpace=nowrap&overflow=hidden&textOverflow=ellipsis';
+      iframe.setAttribute('sandbox', 'allow-scripts allow-same-origin');
+      iframe.setAttribute('loading', 'lazy');
+      iframe.setAttribute('scrolling', 'no');
+      iframe.setAttribute('tabindex', '-1');
+      iframe.title = 'Participant name';
+      return iframe;
+    }
+    const span = document.createElement('span');
+    span.textContent = getParticipantLabel(senderId);
+    return span;
+  }
+
+  function getPrimaryOwnerId() {
+    const owners = state.participants
+      .filter(function (p) {
+        return p.id && p.role === 'OWNER' && p.id !== state.me.id;
+      })
+      .map(function (p) {
+        return p.id;
+      })
+      .sort();
+    return owners.length ? owners[0] : null;
+  }
+
+  function isOwner() {
+    return state.me && state.me.role === 'OWNER';
+  }
+
+  function isActiveSpeaker() {
+    return Boolean(state.me && state.me.id && state.me.id === state.activeSpeakerId);
+  }
+
+  function canTriggerNextSpin() {
+    return isOwner() || isActiveSpeaker();
+  }
+
+  function isOwnerId(participantId) {
+    if (!participantId) return false;
+    const p = state.participants.find(function (item) {
+      return item.id === participantId;
+    });
+    return Boolean(p && p.role === 'OWNER');
+  }
+
+  function postToParent(payload) {
+    if (!isEmbedded) return;
+    window.parent.postMessage(payload, PARENT_ORIGIN);
+  }
+
+  function getOtherParticipantIds() {
+    return state.participants
+      .filter(function (p) {
+        return p.id && p.id !== state.me.id;
+      })
+      .map(function (p) {
+        return p.id;
+      });
+  }
+
+  function sendRoomMessage(protocol, data, targetIds) {
+    if (!isEmbedded) return;
+    const recipients = Array.isArray(targetIds) ? targetIds : getOtherParticipantIds();
+    if (!recipients.length) return;
+    postToParent({
+      cmd: 'MESSAGE',
+      protocol: protocol,
+      to: recipients.join('|'),
+      data: data
+    });
+  }
+
+  // Exact cubic-bezier(0.16, 1, 0.3, 1) solver
+  function cubicBezierY(t) {
+    // Control points: P0(0,0), P1(0.16, 1), P2(0.3, 1), P3(1,1)
+    const p1x = 0.16;
+    const p1y = 1.0;
+    const p2x = 0.3;
+    const p2y = 1.0;
+
+    function sampleX(u) {
+      const inv = 1 - u;
+      return 3 * inv * inv * u * p1x + 3 * inv * u * u * p2x + u * u * u;
+    }
+    function sampleY(u) {
+      const inv = 1 - u;
+      return 3 * inv * inv * u * p1y + 3 * inv * u * u * p2y + u * u * u;
+    }
+
+    let lo = 0;
+    let hi = 1;
+    let u = t;
+    for (let i = 0; i < 12; i += 1) {
+      u = (lo + hi) * 0.5;
+      const x = sampleX(u);
+      if (x < t) lo = u;
+      else hi = u;
+    }
+    return sampleY(u);
+  }
+
+  // Build SVG Roulette Wheel
+  function buildWheelSvg() {
+    const ns = 'http://www.w3.org/2000/svg';
+    const cx = 120;
+    const cy = 120;
+    const outerR = 116;
+    const innerR = 36;
+    el.wheelSvg.innerHTML = '';
+
+    const group = document.createElementNS(ns, 'g');
+
+    for (let i = 0; i < WEDGE_COUNT; i += 1) {
+      const startDeg = i * WEDGE_ANGLE - 90;
+      const endDeg = (i + 1) * WEDGE_ANGLE - 90;
+      const startRad = (startDeg * Math.PI) / 180;
+      const endRad = (endDeg * Math.PI) / 180;
+
+      const x1 = cx + outerR * Math.cos(startRad);
+      const y1 = cy + outerR * Math.sin(startRad);
+      const x2 = cx + outerR * Math.cos(endRad);
+      const y2 = cy + outerR * Math.sin(endRad);
+
+      const path = document.createElementNS(ns, 'path');
+      const d = [
+        'M', cx, cy,
+        'L', x1.toFixed(2), y1.toFixed(2),
+        'A', outerR, outerR, 0, 0, 1, x2.toFixed(2), y2.toFixed(2),
+        'Z'
+      ].join(' ');
+
+      path.setAttribute('d', d);
+      path.setAttribute('fill', i % 2 === 0 ? 'var(--wheel-wedge-a)' : 'var(--wheel-wedge-b)');
+      path.setAttribute('stroke', 'var(--wheel-stroke)');
+      path.setAttribute('stroke-width', '1');
+      group.appendChild(path);
+
+      // Subtle outer tick mark at wedge center
+      const midRad = (((startDeg + endDeg) * 0.5) * Math.PI) / 180;
+      const tx1 = cx + (outerR - 10) * Math.cos(midRad);
+      const ty1 = cy + (outerR - 10) * Math.sin(midRad);
+      const tx2 = cx + (outerR - 4) * Math.cos(midRad);
+      const ty2 = cy + (outerR - 4) * Math.sin(midRad);
+
+      const tick = document.createElementNS(ns, 'line');
+      tick.setAttribute('x1', tx1.toFixed(2));
+      tick.setAttribute('y1', ty1.toFixed(2));
+      tick.setAttribute('x2', tx2.toFixed(2));
+      tick.setAttribute('y2', ty2.toFixed(2));
+      tick.setAttribute('stroke', i % 3 === 0 ? 'var(--accent)' : 'var(--wheel-tick)');
+      tick.setAttribute('stroke-width', i % 3 === 0 ? '2' : '1.4');
+      tick.setAttribute('stroke-linecap', 'round');
+      group.appendChild(tick);
+    }
+
+    // Inner hairline ring
+    const ring = document.createElementNS(ns, 'circle');
+    ring.setAttribute('cx', String(cx));
+    ring.setAttribute('cy', String(cy));
+    ring.setAttribute('r', String(innerR + 6));
+    ring.setAttribute('fill', 'none');
+    ring.setAttribute('stroke', 'var(--wheel-stroke)');
+    ring.setAttribute('stroke-width', '1');
+    group.appendChild(ring);
+
+    el.wheelSvg.appendChild(group);
+  }
+
+  // Topic Bank Selection (no repeats until category/mood pool exhausted)
+  function countTopicsForCategoryAndMood(category, mood) {
+    const bank = window.TopicBank.TOPICS;
+    const filterCat = category === 'all' ? null : category;
+    let count = 0;
+    for (let i = 0; i < bank.length; i += 1) {
+      const t = bank[i];
+      if (filterCat && t.category !== filterCat) continue;
+      if (mood !== 'all' && t.mood !== mood) continue;
+      count += 1;
+    }
+    return count;
+  }
+
+  function getTopicsForSelection(category, mood) {
+    const bank = window.TopicBank.TOPICS;
+    const cats = category === 'all' ? TOPIC_CATEGORIES : [category];
+    const inCat = bank.filter(function (t) {
+      return cats.indexOf(t.category) !== -1;
+    });
+    if (mood === 'all') return inCat;
+    const inMood = inCat.filter(function (t) {
+      return t.mood === mood;
+    });
+    return inMood.length > 0 ? inMood : inCat;
+  }
+
+  function getAvailableTopics(category, mood) {
+    const pool = getTopicsForSelection(category, mood);
+    let unused = pool.filter(function (t) {
+      const used = state.usedTopicIds[t.category] || [];
+      return used.indexOf(t.id) === -1;
+    });
+
+    if (unused.length === 0 && pool.length > 0) {
+      const poolIds = new Set(pool.map(function (t) { return t.id; }));
+      const affectedCats = new Set(pool.map(function (t) { return t.category; }));
+      affectedCats.forEach(function (cat) {
+        const prev = state.usedTopicIds[cat] || [];
+        state.usedTopicIds[cat] = prev.filter(function (id) {
+          return !poolIds.has(id);
+        });
+      });
+      unused = pool;
+    }
+
+    return unused;
+  }
+
+  function pickNextTopic(category, mood) {
+    const pool = getAvailableTopics(category, mood);
+    const chosen = pool[Math.floor(Math.random() * pool.length)];
+    if (chosen) {
+      const cat = chosen.category;
+      if (!state.usedTopicIds[cat]) {
+        state.usedTopicIds[cat] = [];
+      }
+      if (state.usedTopicIds[cat].indexOf(chosen.id) === -1) {
+        state.usedTopicIds[cat].push(chosen.id);
+      }
+    }
+    return chosen;
+  }
+
+  function getRemainingCount(category, mood) {
+    const pool = getTopicsForSelection(category, mood);
+    let remaining = 0;
+    pool.forEach(function (t) {
+      const used = state.usedTopicIds[t.category] || [];
+      if (used.indexOf(t.id) === -1) {
+        remaining += 1;
+      }
+    });
+    return remaining;
+  }
+
+  function pickNextSpeakerId() {
+    if (!state.participants.length) return state.me.id;
+    const idx = state.participants.findIndex(function (p) {
+      return p.id === state.activeSpeakerId;
+    });
+    const nextIdx = idx === -1 ? 0 : (idx + 1) % state.participants.length;
+    return state.participants[nextIdx].id;
+  }
+
+  // Spin Animation
+  let spinRafId = null;
+
+  function cancelSpinAnimation() {
+    if (spinRafId) {
+      cancelAnimationFrame(spinRafId);
+      spinRafId = null;
+    }
+    state.isSpinning = false;
+    state.pendingWheelAngle = null;
+  }
+
+  function clearNextSpinCooldown() {
+    if (nextSpinCooldownTimer) {
+      clearTimeout(nextSpinCooldownTimer);
+      nextSpinCooldownTimer = null;
+    }
+    lastLocalNextSpinAt = 0;
+  }
+
+  function isNextSpinCoolingDown() {
+    return !isOwner() && Date.now() - lastLocalNextSpinAt < NEXT_SPIN_COOLDOWN_MS;
+  }
+
+  function runSpinAnimation(targetAngle, onComplete) {
+    cancelSpinAnimation();
+
+    state.isSpinning = true;
+    state.pendingWheelAngle = targetAngle;
+    state.viewMode = 'wheel';
+    renderStage();
+
+    if (prefersReducedMotion) {
+      state.wheelAngle = targetAngle;
+      el.wheelSvg.style.transform = 'rotate(' + targetAngle + 'deg)';
+      state.isSpinning = false;
+      audio.playRevealChime();
+      onComplete();
+      return;
+    }
+
+    const startAngle = state.wheelAngle;
+    const delta = targetAngle - startAngle;
+    const startTime = performance.now();
+    let lastWedgeIndex = Math.floor(startAngle / WEDGE_ANGLE);
+
+    function frame(now) {
+      const elapsed = now - startTime;
+      const t = Math.min(1, elapsed / SPIN_DURATION_MS);
+      const eased = cubicBezierY(t);
+      const currentAngle = startAngle + delta * eased;
+
+      el.wheelSvg.style.transform = 'rotate(' + currentAngle.toFixed(2) + 'deg)';
+
+      const wedgeIndex = Math.floor(currentAngle / WEDGE_ANGLE);
+      if (wedgeIndex !== lastWedgeIndex) {
+        lastWedgeIndex = wedgeIndex;
+        audio.playDetentTick();
+      }
+
+      if (t < 1) {
+        spinRafId = requestAnimationFrame(frame);
+      } else {
+        spinRafId = null;
+        state.wheelAngle = targetAngle;
+        state.isSpinning = false;
+        audio.playRevealChime();
+        onComplete();
+      }
+    }
+
+    spinRafId = requestAnimationFrame(frame);
+  }
+
+  // Host Spin Trigger
+  function hostTriggerSpin(advanceSpeaker) {
+    if (!isOwner() || state.isSpinning) return;
+
+    const topic = pickNextTopic(state.category, state.mood);
+    if (!topic) return;
+
+    const nextSpeakerId = advanceSpeaker ? pickNextSpeakerId() : state.activeSpeakerId;
+    const extraTurns = 4 + Math.floor(Math.random() * 2); // 4-5 full rotations
+    const randomOffset = Math.floor(Math.random() * 360);
+    const spinDelta = extraTurns * 360 + randomOffset;
+    const targetAngle = state.wheelAngle + spinDelta;
+    const remainingMs = state.timerSec > 0 ? SPIN_DURATION_MS + state.timerSec * 1000 : null;
+    const timerEndsAt = remainingMs !== null ? Date.now() + remainingMs : null;
+
+    const payload = {
+      type: 'SPIN_START',
+      category: state.category,
+      mood: state.mood,
+      timerSec: state.timerSec,
+      topic: topic,
+      activeSpeakerId: nextSpeakerId,
+      targetAngle: targetAngle,
+      spinDelta: spinDelta,
+      timerEndsAt: timerEndsAt,
+      remainingMs: remainingMs,
+      usedTopicIds: state.usedTopicIds
+    };
+
+    applySpinStart(payload, { suppressSyncViewMode: prefersReducedMotion });
+    sendRoomMessage('TCP', payload);
+  }
+
+  function applySpinStart(payload, opts) {
+    clearNextSpinCooldown();
+    if (payload.category && ALLOWED_CATEGORIES.has(payload.category)) {
+      state.category = payload.category;
+    }
+    if (payload.mood && ALLOWED_MOODS.has(payload.mood)) {
+      state.mood = payload.mood;
+    }
+    if (typeof payload.timerSec === 'number' && ALLOWED_TIMERS.has(payload.timerSec)) {
+      state.timerSec = payload.timerSec;
+    }
+    if (payload.usedTopicIds) {
+      state.usedTopicIds = sanitizeUsedTopicIds(payload.usedTopicIds);
+    }
+    state.activeSpeakerId = isParticipantInRoom(payload.activeSpeakerId) ? payload.activeSpeakerId : null;
+    state.currentTopic = resolveTopic(payload.topic);
+    state.timerEndsAt = state.timerSec > 0 ? resolveTimerEndsAt(payload, SPIN_DURATION_MS) : null;
+    state.timerEndedChimePlayed = false;
+
+    const targetAngle = resolveTargetAngle(payload);
+
+    runSpinAnimation(targetAngle, function () {
+      state.pendingWheelAngle = null;
+      state.viewMode = 'topic';
+      renderStage();
+      renderMinimizedBar();
+      if (isOwner() && !(opts && opts.suppressSyncViewMode)) {
+        sendRoomMessage('TCP', { type: 'SET_VIEW_MODE', viewMode: 'topic' });
+      }
+    });
+
+    renderControls();
+    renderParticipants();
+    renderMinimizedBar();
+  }
+
+  function broadcastFullSync(targetIds, soft) {
+    if (!isOwner()) return;
+    const remainingMs = state.timerEndsAt ? Math.max(0, state.timerEndsAt - Date.now()) : null;
+    sendRoomMessage('TCP', {
+      type: 'SYNC_STATE',
+      category: state.category,
+      mood: state.mood,
+      timerSec: state.timerSec,
+      currentTopic: state.currentTopic,
+      activeSpeakerId: state.activeSpeakerId,
+      timerEndsAt: state.timerEndsAt,
+      remainingMs: remainingMs,
+      usedTopicIds: state.usedTopicIds,
+      wheelAngle: state.isSpinning && state.pendingWheelAngle !== null ? state.pendingWheelAngle : state.wheelAngle,
+      viewMode: state.viewMode,
+      soft: Boolean(soft)
+    }, targetIds);
+  }
+
+  // Countdown Timer
+  function formatSeconds(sec) {
+    const clamped = Math.max(0, Math.ceil(sec));
+    const mins = Math.floor(clamped / 60);
+    const rem = clamped % 60;
+    return String(mins).padStart(2, '0') + ':' + String(rem).padStart(2, '0');
+  }
+
+  function updateTimerDisplay() {
+    const showTimer = Boolean(!state.isSpinning && state.currentTopic && state.timerSec > 0 && state.timerEndsAt);
+    if (!showTimer) {
+      el.topicTimer.hidden = true;
+      el.minTimer.hidden = true;
+      return;
+    }
+
+    const remainingMs = state.timerEndsAt - Date.now();
+    const remainingSec = Math.min(state.timerSec, Math.max(0, Math.ceil(remainingMs / 1000)));
+    const formatted = formatSeconds(remainingSec);
+
+    if (remainingSec === 0 && !state.timerEndedChimePlayed && !state.isSpinning) {
+      state.timerEndedChimePlayed = true;
+      audio.playRevealChime();
+    }
+
+    [el.topicTimer, el.minTimer].forEach(function (node) {
+      node.hidden = false;
+      node.textContent = formatted;
+      node.classList.toggle('is-warning', remainingSec > 0 && remainingSec <= 10);
+      node.classList.toggle('is-ended', remainingSec === 0);
+    });
+  }
+
+  setInterval(updateTimerDisplay, 250);
+
+  // Render Functions
+  function renderRoleAndMute() {
+    const role = state.me.role === 'OWNER' ? 'OWNER' : 'GUEST';
+    el.roleBadge.dataset.role = role;
+    el.roleBadge.textContent = role === 'OWNER' ? 'Host' : 'Guest';
+
+    el.muteBtn.setAttribute('aria-pressed', String(state.userMuted));
+    el.muteBtn.setAttribute('aria-label', state.userMuted ? 'Unmute sound' : 'Mute sound');
+    el.soundOnIcon.hidden = state.userMuted;
+    el.soundOffIcon.hidden = !state.userMuted;
+  }
+
+  function buildCategoryControls() {
+    el.categoryControl.innerHTML = '';
+    window.TopicBank.CATEGORIES.forEach(function (cat) {
+      const btn = document.createElement('button');
+      btn.className = 'segmented-btn';
+      btn.type = 'button';
+      btn.dataset.category = cat.id;
+      btn.textContent = cat.shortLabel || cat.label;
+      el.categoryControl.appendChild(btn);
+    });
+  }
+
+  function renderControls() {
+    const owner = isOwner();
+    el.categoryControl.classList.toggle('is-readonly', !owner);
+    el.moodControl.classList.toggle('is-readonly', !owner);
+    el.timerControl.classList.toggle('is-readonly', !owner);
+
+    el.categoryControl.querySelectorAll('.segmented-btn').forEach(function (btn) {
+      const active = btn.dataset.category === state.category;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', String(active));
+      btn.disabled = !owner;
+    });
+
+    el.moodControl.querySelectorAll('.segmented-btn').forEach(function (btn) {
+      const mood = btn.dataset.mood;
+      const active = mood === state.mood;
+      const available = mood === 'all' || countTopicsForCategoryAndMood(state.category, mood) > 0;
+      btn.classList.toggle('is-active', active);
+      btn.classList.toggle('is-unavailable', !available);
+      btn.setAttribute('aria-pressed', String(active));
+      btn.disabled = !owner || !available;
+      btn.title = available ? '' : 'No prompts in this mood for the selected category';
+    });
+
+    el.timerControl.querySelectorAll('.segmented-btn').forEach(function (btn) {
+      const active = Number(btn.dataset.timer) === state.timerSec;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', String(active));
+      btn.disabled = !owner;
+    });
+  }
+
+  function renderStage() {
+    const showTopic = state.viewMode === 'topic' && Boolean(state.currentTopic) && !state.isSpinning;
+    el.wheelView.classList.toggle('is-hidden', showTopic);
+    el.topicView.classList.toggle('is-hidden', !showTopic);
+
+    // Wheel state
+    el.spinBtn.disabled = !isOwner() || state.isSpinning;
+    if (state.isSpinning) {
+      el.spinBtnLabel.textContent = '...';
+      el.wheelCaption.textContent = 'Drawing next prompt...';
+    } else if (isOwner()) {
+      el.spinBtnLabel.textContent = 'Spin';
+      el.wheelCaption.textContent = 'Tap Spin to draw a conversation prompt';
+    } else {
+      el.spinBtnLabel.textContent = 'Wait';
+      el.wheelCaption.textContent = 'Waiting for host to spin';
+    }
+
+    // Topic view state
+    if (state.currentTopic) {
+      const catLabel = window.TopicBank.CATEGORY_MAP[state.currentTopic.category] || 'Topic';
+      const moodLabel = (window.TopicBank.MOOD_MAP && window.TopicBank.MOOD_MAP[state.currentTopic.mood]) || 'Chill';
+      el.topicCategoryPill.textContent = catLabel;
+      el.topicMoodPill.textContent = moodLabel;
+      const rem = getRemainingCount(state.category, state.mood);
+      el.topicRemaining.textContent = rem + ' left';
+      el.topicPrompt.textContent = state.currentTopic.text;
+    }
+
+    const canNext = canTriggerNextSpin() && !state.isSpinning;
+    el.nextSpinBtn.hidden = !canNext;
+    el.nextSpinBtn.disabled = !canNext || isNextSpinCoolingDown();
+    el.showWheelBtn.hidden = !state.currentTopic;
+
+    updateTimerDisplay();
+  }
+
+  function updateParticipantPillState(pill, participant) {
+    const isSpeaking = participant.id === state.activeSpeakerId;
+    const owner = isOwner();
+    pill.classList.toggle('is-speaking', isSpeaking);
+    pill.classList.toggle('is-clickable', owner);
+    pill.disabled = !owner;
+    pill.setAttribute('aria-pressed', String(isSpeaking));
+    pill.title = owner ? 'Assign speaking turn' : '';
+    const baseLabel = getParticipantLabel(participant.id);
+    if (isEmbedded) {
+      pill.setAttribute('aria-label', isSpeaking ? baseLabel + ' (active speaker)' : baseLabel);
+    } else {
+      pill.removeAttribute('aria-label');
+    }
+  }
+
+  function createParticipantPill(participant) {
+    const pill = document.createElement('button');
+    pill.type = 'button';
+    pill.className = 'participant-pill';
+    pill.dataset.participantId = participant.id;
+    updateParticipantPillState(pill, participant);
+
+    const avatarWrap = document.createElement('span');
+    avatarWrap.className = 'avatar-frame-wrap';
+
+    const nameWrap = document.createElement('span');
+    nameWrap.className = 'name-frame-wrap';
+
+    if (isEmbedded) {
+      const isDark = getColorScheme() === 'dark';
+      const nameColor = isDark ? '#f5f5f7' : '#1d1d1f';
+
+      const avatarIframe = document.createElement('iframe');
+      avatarIframe.className = 'avatar-iframe';
+      avatarIframe.src =
+        CLIENT_URL +
+        '?type=avatar&id=' + encodeURIComponent(participant.id) +
+        '&width=26px&height=26px';
+      avatarIframe.setAttribute('sandbox', 'allow-scripts allow-same-origin');
+      avatarIframe.setAttribute('loading', 'lazy');
+      avatarIframe.setAttribute('scrolling', 'no');
+      avatarIframe.setAttribute('tabindex', '-1');
+      avatarIframe.title = 'Participant avatar';
+      avatarWrap.appendChild(avatarIframe);
+
+      const nameIframe = document.createElement('iframe');
+      nameIframe.className = 'name-iframe';
+      nameIframe.src =
+        CLIENT_URL +
+        '?type=name&id=' + encodeURIComponent(participant.id) +
+        '&fontSize=12px&fontWeight=500&lineHeight=20px' +
+        '&color=' + encodeURIComponent(nameColor) +
+        '&whiteSpace=nowrap&overflow=hidden&textOverflow=ellipsis';
+      nameIframe.setAttribute('sandbox', 'allow-scripts allow-same-origin');
+      nameIframe.setAttribute('loading', 'lazy');
+      nameIframe.setAttribute('scrolling', 'no');
+      nameIframe.setAttribute('tabindex', '-1');
+      nameIframe.title = 'Participant name';
+      nameWrap.appendChild(nameIframe);
+    } else {
+      const label = getParticipantLabel(participant.id);
+      const avatarFallback = document.createElement('span');
+      avatarFallback.className = 'avatar-fallback';
+      avatarFallback.textContent = label.slice(0, 1).toUpperCase();
+      avatarWrap.appendChild(avatarFallback);
+
+      const nameFallback = document.createElement('span');
+      nameFallback.className = 'name-fallback';
+      nameFallback.textContent = label;
+      nameWrap.appendChild(nameFallback);
+    }
+
+    const dot = document.createElement('span');
+    dot.className = 'speaker-dot';
+    dot.setAttribute('aria-hidden', 'true');
+
+    pill.appendChild(avatarWrap);
+    pill.appendChild(nameWrap);
+    pill.appendChild(dot);
+
+    pill.addEventListener('click', function () {
+      if (!isOwner() || state.isSpinning) return;
+      state.activeSpeakerId = state.activeSpeakerId === participant.id ? null : participant.id;
+      renderParticipants();
+      renderStage();
+      sendRoomMessage('TCP', {
+        type: 'ASSIGN_SPEAKER',
+        activeSpeakerId: state.activeSpeakerId
+      });
+    });
+
+    return pill;
+  }
+
+  function renderParticipants() {
+    el.participantsSection.hidden = !state.participantsVisible;
+    el.participantsToggleBtn.setAttribute('aria-pressed', String(state.participantsVisible));
+    el.participantsToggleBtn.setAttribute(
+      'aria-label',
+      state.participantsVisible ? 'Hide participants' : 'Show participants'
+    );
+    if (!state.participantsVisible) return;
+
+    const currentScheme = getColorScheme();
+    if (!state.participants.length) {
+      if (!el.participantsStrip.querySelector('.section-hint')) {
+        el.participantsStrip.innerHTML = '';
+        const empty = document.createElement('span');
+        empty.className = 'section-hint';
+        empty.textContent = 'Connecting to room...';
+        el.participantsStrip.appendChild(empty);
+      }
+      lastRenderedColorScheme = currentScheme;
+    } else {
+      const emptyPlaceholder = el.participantsStrip.querySelector('.section-hint');
+      if (emptyPlaceholder) {
+        emptyPlaceholder.remove();
+      }
+      if (lastRenderedColorScheme && lastRenderedColorScheme !== currentScheme && isEmbedded) {
+        el.participantsStrip.innerHTML = '';
+      }
+      lastRenderedColorScheme = currentScheme;
+
+      const existing = new Map();
+      Array.prototype.slice.call(el.participantsStrip.children).forEach(function (node) {
+        const id = node.dataset && node.dataset.participantId;
+        if (id) existing.set(id, node);
+      });
+
+      const activeIds = new Set(state.participants.map(function (p) { return p.id; }));
+      existing.forEach(function (node, id) {
+        if (!activeIds.has(id)) {
+          node.remove();
+          existing.delete(id);
+        }
+      });
+
+      state.participants.forEach(function (p, idx) {
+        let pill = existing.get(p.id);
+        if (pill) {
+          updateParticipantPillState(pill, p);
+        } else {
+          pill = createParticipantPill(p);
+          existing.set(p.id, pill);
+        }
+        const currentAtIdx = el.participantsStrip.children[idx] || null;
+        if (currentAtIdx !== pill) {
+          el.participantsStrip.insertBefore(pill, currentAtIdx);
+        }
+      });
+    }
+
+    el.participantsHint.textContent = isOwner()
+      ? 'Tap a participant to assign turn'
+      : (state.activeSpeakerId ? 'Active speaker highlighted' : '');
+  }
+
+  function renderMinimizedBar() {
+    if (state.isSpinning) {
+      el.minTopicText.textContent = 'Spinning for next prompt...';
+    } else {
+      el.minTopicText.textContent = state.currentTopic
+        ? state.currentTopic.text
+        : 'Topic Roulette — Ready to spin';
+    }
+    const canNext = canTriggerNextSpin() && !state.isSpinning;
+    el.minNextBtn.hidden = !canNext;
+    el.minNextBtn.disabled = !canNext || isNextSpinCoolingDown();
+    updateTimerDisplay();
+  }
+
+  function renderAll() {
+    document.body.dataset.displayMode = state.displayMode;
+    renderRoleAndMute();
+    renderControls();
+    renderStage();
+    renderParticipants();
+    renderMinimizedBar();
+  }
+
+  // Reactions
+  function showReactionToast(senderId, label, isSelf) {
+    el.activityLine.textContent = '';
+    el.activityLine.appendChild(createInlineNameElement(senderId, true, isSelf));
+    el.activityLine.appendChild(document.createTextNode(': ' + label));
+
+    const toast = document.createElement('div');
+    toast.className = 'reaction-toast';
+    toast.appendChild(createInlineNameElement(senderId, false, isSelf));
+    toast.appendChild(document.createTextNode('— ' + label));
+    el.reactionToastList.appendChild(toast);
+
+    while (el.reactionToastList.children.length > 3) {
+      el.reactionToastList.removeChild(el.reactionToastList.firstChild);
+    }
+
+    setTimeout(function () {
+      if (toast.parentNode) {
+        toast.parentNode.removeChild(toast);
+      }
+    }, 2650);
+  }
+
+  // Handle Next Spin (Host or Active Speaker)
+  function triggerNextSpin() {
+    if (state.isSpinning) return;
+    if (isOwner()) {
+      hostTriggerSpin(true);
+    } else if (isActiveSpeaker()) {
+      const now = Date.now();
+      if (now - lastLocalNextSpinAt < NEXT_SPIN_COOLDOWN_MS) return;
+      const primaryOwnerId = getPrimaryOwnerId();
+      if (!primaryOwnerId) return;
+      lastLocalNextSpinAt = now;
+      renderStage();
+      renderMinimizedBar();
+      if (nextSpinCooldownTimer) clearTimeout(nextSpinCooldownTimer);
+      nextSpinCooldownTimer = setTimeout(function () {
+        nextSpinCooldownTimer = null;
+        renderStage();
+        renderMinimizedBar();
+      }, NEXT_SPIN_COOLDOWN_MS);
+      sendRoomMessage('TCP', { type: 'REQUEST_NEXT_SPIN' }, [primaryOwnerId]);
+    }
+  }
+
+  function processRoomMessage(senderId, data) {
+    if (!isValidId(senderId) || !isParticipantInRoom(senderId) || !data || typeof data !== 'object') return;
+
+    if (data.type === 'REACTION' && ALLOWED_REACTIONS.has(data.label)) {
+      const now = Date.now();
+      const lastAt = lastReactionBySender.get(senderId) || 0;
+      if (now - lastAt < REACTION_COOLDOWN_MS) return;
+      lastReactionBySender.set(senderId, now);
+      showReactionToast(senderId, data.label);
+      return;
+    }
+
+    if (data.type === 'REQUEST_NEXT_SPIN') {
+      const now = Date.now();
+      if (isOwner() && senderId === state.activeSpeakerId && !state.isSpinning && now - lastNextSpinRequestAt >= NEXT_SPIN_COOLDOWN_MS) {
+        lastNextSpinRequestAt = now;
+        hostTriggerSpin(true);
+      }
+      return;
+    }
+
+    // Host-authoritative state updates
+    if (!isOwnerId(senderId)) return;
+
+    if (data.type === 'SPIN_START') {
+      applySpinStart(data);
+    } else if (data.type === 'SYNC_STATE') {
+      const prevTopicId = state.currentTopic ? state.currentTopic.id : null;
+      const prevViewMode = state.viewMode;
+      cancelSpinAnimation();
+      clearNextSpinCooldown();
+      if (ALLOWED_CATEGORIES.has(data.category)) state.category = data.category;
+      if (ALLOWED_MOODS.has(data.mood)) state.mood = data.mood;
+      if (ALLOWED_TIMERS.has(data.timerSec)) state.timerSec = data.timerSec;
+      state.currentTopic = resolveTopic(data.currentTopic);
+      state.activeSpeakerId = isParticipantInRoom(data.activeSpeakerId) ? data.activeSpeakerId : null;
+      state.timerEndsAt = state.timerSec > 0 ? resolveTimerEndsAt(data, SPIN_DURATION_MS) : null;
+      state.timerEndedChimePlayed = !state.timerEndsAt || state.timerEndsAt <= Date.now();
+      if (data.usedTopicIds) state.usedTopicIds = sanitizeUsedTopicIds(data.usedTopicIds);
+      if (typeof data.wheelAngle === 'number' && Number.isFinite(data.wheelAngle)) {
+        state.wheelAngle = data.wheelAngle % 360000;
+        el.wheelSvg.style.transform = 'rotate(' + state.wheelAngle + 'deg)';
+      }
+      const nextTopicId = state.currentTopic ? state.currentTopic.id : null;
+      const keepLocalView = Boolean(data.soft && prevTopicId && prevTopicId === nextTopicId && prevViewMode === 'wheel');
+      if (!keepLocalView) {
+        state.viewMode = data.viewMode === 'topic' && state.currentTopic ? 'topic' : 'wheel';
+      }
+      renderAll();
+    } else if (data.type === 'SET_CATEGORY' && ALLOWED_CATEGORIES.has(data.category)) {
+      state.category = data.category;
+      if (state.mood !== 'all' && countTopicsForCategoryAndMood(state.category, state.mood) === 0) {
+        state.mood = 'all';
+      }
+      renderControls();
+      renderStage();
+    } else if (data.type === 'SET_MOOD' && ALLOWED_MOODS.has(data.mood)) {
+      state.mood = data.mood === 'all' || countTopicsForCategoryAndMood(state.category, data.mood) > 0
+        ? data.mood
+        : 'all';
+      renderControls();
+      renderStage();
+    } else if (data.type === 'SET_TIMER' && ALLOWED_TIMERS.has(data.timerSec)) {
+      state.timerSec = data.timerSec;
+      if (state.timerSec === 0) {
+        state.timerEndsAt = null;
+        state.timerEndedChimePlayed = false;
+      } else if (state.currentTopic) {
+        const nextEnd = resolveTimerEndsAt(data, 0);
+        state.timerEndsAt = nextEnd !== null ? nextEnd : Date.now() + state.timerSec * 1000;
+        state.timerEndedChimePlayed = state.timerEndsAt <= Date.now();
+      }
+      renderControls();
+      updateTimerDisplay();
+    } else if (data.type === 'SET_VIEW_MODE' && (data.viewMode === 'wheel' || data.viewMode === 'topic')) {
+      if (!state.isSpinning) {
+        state.viewMode = data.viewMode === 'topic' && state.currentTopic ? 'topic' : 'wheel';
+        renderStage();
+        renderMinimizedBar();
+      }
+    } else if (data.type === 'ASSIGN_SPEAKER') {
+      state.activeSpeakerId = isParticipantInRoom(data.activeSpeakerId) ? data.activeSpeakerId : null;
+      renderParticipants();
+      renderStage();
+      renderMinimizedBar();
+    }
+  }
+
+  // Free4Talk postMessage Listener (registered BEFORE sending READY)
+  function onParentMessage(event) {
+    if (event.source !== window.parent || event.origin !== PARENT_ORIGIN) {
+      return;
+    }
+
+    const msg = event.data;
+    if (!msg || typeof msg !== 'object') return;
+
+    const cmd = msg.cmd;
+    const payload = msg.data !== undefined ? msg.data : msg;
+
+    switch (cmd) {
+      case 'ME': {
+        if (payload && isValidId(payload.id)) {
+          const wasOwner = isOwner();
+          const nextRole = payload.role === 'OWNER' ? 'OWNER' : 'GUEST';
+          state.me = {
+            id: payload.id,
+            role: nextRole
+          };
+          const selfEntry = state.participants.find(function (p) { return p.id === payload.id; });
+          if (selfEntry) {
+            selfEntry.role = nextRole;
+          }
+          renderAll();
+          if (!wasOwner && nextRole === 'OWNER' && state.participants.length > 0) {
+            broadcastFullSync();
+          }
+        }
+        break;
+      }
+
+      case 'PARTICIPANT_LIST': {
+        if (Array.isArray(payload)) {
+          const prevIds = new Set(state.participants.map(function (p) { return p.id; }));
+          const seen = new Set();
+          const nextList = [];
+          payload.slice(0, MAX_PARTICIPANTS).forEach(function (p) {
+            if (!p || !isValidId(p.id) || seen.has(p.id)) return;
+            seen.add(p.id);
+            const entry = {
+              id: p.id,
+              role: p.role === 'OWNER' ? 'OWNER' : 'GUEST'
+            };
+            if (typeof p.name === 'string' && p.name.trim()) {
+              entry.name = p.name.trim().slice(0, MAX_ID_LEN);
+            }
+            nextList.push(entry);
+          });
+          state.participants = nextList;
+          lastReactionBySender.forEach(function (_, senderId) {
+            if (!seen.has(senderId)) {
+              lastReactionBySender.delete(senderId);
+            }
+          });
+          if (state.activeSpeakerId && !isParticipantInRoom(state.activeSpeakerId)) {
+            state.activeSpeakerId = null;
+          }
+          renderParticipants();
+          renderStage();
+          renderMinimizedBar();
+
+          if (pendingMessages.length && state.participants.length) {
+            const queued = pendingMessages.splice(0, pendingMessages.length);
+            queued.forEach(function (item) {
+              processRoomMessage(item.from, item.data);
+            });
+          }
+
+          if (isOwner()) {
+            const newIds = state.participants
+              .filter(function (p) { return p.id !== state.me.id && !prevIds.has(p.id); })
+              .map(function (p) { return p.id; });
+            if (newIds.length) {
+              broadcastFullSync(newIds);
+            }
+          }
+        }
+        break;
+      }
+
+      case 'DISPLAY_MODE': {
+        const mode = typeof payload === 'string' ? payload : (payload && payload.mode);
+        if (mode === 'NORMAL' || mode === 'MINIMIZED') {
+          state.displayMode = mode;
+          audio.setMinimizedMuted(mode === 'MINIMIZED');
+          renderAll();
+        }
+        break;
+      }
+
+      case 'READY': {
+        if (isOwner()) {
+          if (isValidId(msg.from) && msg.from !== state.me.id) {
+            broadcastFullSync([msg.from]);
+          } else {
+            broadcastFullSync(undefined, true);
+          }
+        }
+        break;
+      }
+
+      case 'MESSAGE': {
+        const senderId = msg.from; // Trusted sender ID from Free4Talk host
+        const data = msg.data;
+        if (!isValidId(senderId) || !data || typeof data !== 'object') return;
+        if (!state.participants.length) {
+          if (pendingMessages.length < MAX_PENDING_MESSAGES) {
+            pendingMessages.push({ from: senderId, data: data });
+          }
+          return;
+        }
+        processRoomMessage(senderId, data);
+        break;
+      }
+
+      default:
+        break;
+    }
+  }
+
+  // UI Event Bindings
+  el.participantsToggleBtn.addEventListener('click', function () {
+    state.participantsVisible = !state.participantsVisible;
+    saveParticipantsVisible(state.participantsVisible);
+    renderParticipants();
+  });
+
+  el.muteBtn.addEventListener('click', function () {
+    state.userMuted = !state.userMuted;
+    audio.syncUserMute();
+    renderRoleAndMute();
+  });
+
+  el.categoryControl.addEventListener('click', function (e) {
+    const btn = e.target.closest('.segmented-btn');
+    if (!btn || !isOwner() || state.isSpinning) return;
+    const cat = btn.dataset.category;
+    if (!ALLOWED_CATEGORIES.has(cat) || cat === state.category) return;
+    state.category = cat;
+    let resetMood = false;
+    if (state.mood !== 'all' && countTopicsForCategoryAndMood(cat, state.mood) === 0) {
+      state.mood = 'all';
+      resetMood = true;
+    }
+    renderControls();
+    renderStage();
+    sendRoomMessage('TCP', { type: 'SET_CATEGORY', category: cat });
+    if (resetMood) {
+      sendRoomMessage('TCP', { type: 'SET_MOOD', mood: 'all' });
+    }
+  });
+
+  el.moodControl.addEventListener('click', function (e) {
+    const btn = e.target.closest('.segmented-btn');
+    if (!btn || !isOwner() || state.isSpinning) return;
+    const mood = btn.dataset.mood;
+    if (!ALLOWED_MOODS.has(mood) || mood === state.mood) return;
+    if (mood !== 'all' && countTopicsForCategoryAndMood(state.category, mood) === 0) return;
+    state.mood = mood;
+    renderControls();
+    renderStage();
+    sendRoomMessage('TCP', { type: 'SET_MOOD', mood: mood });
+  });
+
+  el.timerControl.addEventListener('click', function (e) {
+    const btn = e.target.closest('.segmented-btn');
+    if (!btn || !isOwner() || state.isSpinning) return;
+    const sec = Number(btn.dataset.timer);
+    if (!ALLOWED_TIMERS.has(sec) || sec === state.timerSec) return;
+    state.timerSec = sec;
+    let remainingMs = null;
+    if (sec === 0) {
+      state.timerEndsAt = null;
+      state.timerEndedChimePlayed = false;
+    } else if (state.currentTopic) {
+      remainingMs = sec * 1000;
+      state.timerEndsAt = Date.now() + remainingMs;
+      state.timerEndedChimePlayed = false;
+    }
+    renderControls();
+    updateTimerDisplay();
+    sendRoomMessage('TCP', {
+      type: 'SET_TIMER',
+      timerSec: sec,
+      timerEndsAt: state.timerEndsAt,
+      remainingMs: remainingMs
+    });
+  });
+
+  el.spinBtn.addEventListener('click', function () {
+    const shouldAdvance = Boolean(state.currentTopic || !state.activeSpeakerId);
+    hostTriggerSpin(shouldAdvance);
+  });
+
+  el.nextSpinBtn.addEventListener('click', triggerNextSpin);
+  el.minNextBtn.addEventListener('click', triggerNextSpin);
+
+  el.showWheelBtn.addEventListener('click', function () {
+    if (state.isSpinning) return;
+    state.viewMode = 'wheel';
+    renderStage();
+    if (isOwner()) {
+      sendRoomMessage('TCP', { type: 'SET_VIEW_MODE', viewMode: 'wheel' });
+    }
+  });
+
+  el.reactionsBar.addEventListener('click', function (e) {
+    const btn = e.target.closest('.reaction-btn');
+    if (!btn) return;
+    const label = btn.dataset.reaction;
+    if (!ALLOWED_REACTIONS.has(label)) return;
+    const now = Date.now();
+    if (now - lastLocalReactionAt < REACTION_COOLDOWN_MS) return;
+    lastLocalReactionAt = now;
+    showReactionToast(state.me.id || null, label, true);
+    sendRoomMessage('UDP', { type: 'REACTION', label: label });
+  });
+
+  // Boot sequence: register listener first, build wheel, render, then send READY once
+  window.addEventListener('message', onParentMessage);
+  if (window.matchMedia) {
+    const colorSchemeMq = window.matchMedia('(prefers-color-scheme: dark)');
+    if (colorSchemeMq.addEventListener) {
+      colorSchemeMq.addEventListener('change', renderParticipants);
+    }
+  }
+  if (reducedMotionMq && reducedMotionMq.addEventListener) {
+    reducedMotionMq.addEventListener('change', function (e) {
+      prefersReducedMotion = e.matches;
+    });
+  }
+  buildCategoryControls();
+  buildWheelSvg();
+  renderAll();
+
+  if (isEmbedded) {
+    postToParent({ cmd: 'READY' });
+  }
+})();
