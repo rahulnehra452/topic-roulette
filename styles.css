@@ -49,7 +49,7 @@
   --shadow-hub: 0 2px 8px rgba(0, 0, 0, 0.08);
   --shadow-knob: 0 1px 3px rgba(0, 0, 0, 0.2);
 
-  --radius-card: 22px;
+  --radius-card: 24px;
   --radius-popover: 16px;
   --radius-control: 10px;
   --radius-thumb: 8px;
@@ -269,6 +269,9 @@ input:disabled {
   letter-spacing: -0.022em;
   line-height: 1.2;
   color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .top-actions {
@@ -346,7 +349,7 @@ input:disabled {
   top: calc(100% + 8px);
   right: 0;
   z-index: 20;
-  width: min(272px, calc(100vw - 24px));
+  width: min(272px, calc(100vw - 28px));
   padding: 14px;
   border-radius: var(--radius-popover);
   background: var(--bg-surface-translucent);
@@ -521,7 +524,7 @@ input:disabled {
   width: 100%;
   overflow-x: auto;
   scrollbar-width: none;
-  padding: 2px 16px 2px 2px;
+  padding: 4px 16px 4px 4px;
   -webkit-mask-image: linear-gradient(to right, #000 0%, #000 94%, transparent 100%);
   mask-image: linear-gradient(to right, #000 0%, #000 94%, transparent 100%);
 }
@@ -557,7 +560,7 @@ input:disabled {
 .segmented-control {
   display: inline-flex;
   align-items: center;
-  padding: 3px;
+  padding: 4px;
   border-radius: var(--radius-control);
   background: var(--bg-well);
   gap: 2px;
@@ -606,11 +609,15 @@ input:disabled {
 }
 
 /* Primary Stage Card */
+.segmented-btn:focus-visible {
+  outline-offset: 1px;
+}
+
 .stage-card {
   position: relative;
   background: var(--bg-surface);
   border: 1px solid var(--border-hairline);
-  border-radius: 24px;
+  border-radius: var(--radius-card);
   box-shadow: var(--shadow-stage);
   padding: 36px 28px;
   min-height: 296px;
@@ -1297,26 +1304,11 @@ body[data-display-mode="MINIMIZED"] .minimized-bar {
 }
 
 /* Mobile & Narrow Sidebar Refinements */
-html,
-body {
-  overflow-x: hidden;
-}
-
-.brand-title {
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
 .settings-panel {
-  width: min(260px, calc(100vw - 24px));
+  width: min(260px, calc(100vw - 28px));
 }
 
 @media (max-width: 640px) {
-  .controls-subrow {
-    justify-content: flex-start;
-    gap: 6px;
-  }
   .section-header {
     gap: 6px;
     flex-wrap: wrap;
@@ -1351,8 +1343,8 @@ body {
     height: 34px;
   }
   .stage-card {
-    padding: 28px 18px;
-    min-height: 256px;
+    padding: 24px 18px 48px;
+    min-height: 272px;
   }
   .wheel-wrap,
   .wheel-svg {
@@ -1384,13 +1376,20 @@ body {
     flex-wrap: nowrap;
     overflow-x: auto;
     scrollbar-width: none;
-    padding-bottom: 2px;
+    padding: 3px 2px 4px;
   }
   .reactions-pills::-webkit-scrollbar {
     display: none;
   }
   .reaction-btn {
     flex-shrink: 0;
+  }
+  .reaction-stage {
+    inset: auto 12px 10px 12px;
+    justify-content: center;
+  }
+  .reaction-toast-list {
+    align-items: center;
   }
 }
 
@@ -1408,6 +1407,9 @@ body {
   .role-badge {
     padding: 0 2px;
     font-size: 11px;
+  }
+  .role-badge[data-role="COHOST"] {
+    padding: 2px 7px;
   }
   .icon-btn {
     width: 31px;
@@ -1430,5 +1432,28 @@ body {
   }
   .min-muted-tag {
     display: none;
+  }
+}
+
+@media (max-width: 340px) {
+  .app-shell {
+    padding: 8px 10px 10px;
+  }
+  .brand-group {
+    gap: 6px;
+  }
+  .brand-mark {
+    width: 17px;
+    height: 17px;
+  }
+  .brand-title {
+    font-size: 13.5px;
+  }
+  .icon-btn {
+    width: 28px;
+    height: 28px;
+  }
+  .role-badge {
+    font-size: 10.5px;
   }
 }

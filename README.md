@@ -1,4 +1,4 @@
-# Topic Roulette — Free4Talk External App
+# Topic Roulette: Free4Talk External App
 
 Created by kidnapper.
 
@@ -6,19 +6,21 @@ A calm, zero-build static conversation starter app designed for Free4Talk langua
 
 ## Features
 
-- **2,000 Curated SFW Prompts:** 20 categories (`Warm-Up`, `Culture & Travel`, `Opinions & Debates`, `Storytime`, `Movies & TV`, `Games & Play`, `Hobbies & Crafts`, `Politics & Society`, `Relationships`, `Friendship`, `Music & Audio`, `Food & Cooking`, `Tech & Future`, `Books & Reading`, `Work & Learning`, `Mindset & Growth`, `Nature & Outdoors`, `Sports & Fitness`, `Would You Rather`, `Dreams & Bucket List`) with 100 prompts each and automatic repeat prevention until a category is exhausted.
-- **Host-Authoritative Sync (`TCP`):** Room `OWNER` controls category, speaking timer (`Off`, `60s`, `90s`, `2m`), wheel spins, and speaker turn assignment. `GUEST` participants see the synchronized wheel spin, prompt reveal, active speaker highlight, and countdown timer. Both the `OWNER` and the current active speaker can trigger **Next Spin**.
-- **Live Reactions (`UDP`):** Lightweight reaction pills (`Great point`, `Tell us more`, `Agree`, `Interesting`) broadcast over `UDP` and appear as brief floating pills.
+- **2,000 Curated SFW Prompts:** 20 categories (`Warm-Up`, `Culture & Travel`, `Opinions & Debates`, `Storytime`, `Movies & TV`, `Games & Play`, `Hobbies & Crafts`, `Politics & Society`, `Relationships`, `Friendship`, `Music & Audio`, `Food & Cooking`, `Tech & Future`, `Books & Reading`, `Work & Learning`, `Mindset & Growth`, `Nature & Outdoors`, `Sports & Fitness`, `Would You Rather`, `Dreams & Bucket List`) with 100 prompts each and automatic repeat prevention until the active pool is exhausted.
+- **Filters & Speaking Timer:** Choose any category from the horizontal strip, then open the **Filters** popover in the top bar for Mood (`All`, `Fun`, `Chill`, `Deep`), Difficulty Level (`All`, `Basic`, `Mid`, `Adv`), and Speaking Timer (`Off`, `60s`, `90s`, `2m`).
+- **Host-Authoritative Sync (`TCP`) & Co-host Controls:** Room `OWNER` controls rounds, turn order (`Skip`, `Random`, `Pass Turn`), and co-host assignment via **Roles**. The host can customize granular co-host permissions (`Spin & Next`, `Category, Mood & Level`, `Speaking Timer`, `Assign Speaker`, `Show Wheel`); promoted co-hosts can open **Your Co-host Access** in read-only mode to see enabled controls.
+- **Wheel & Prompt Navigation:** Toggle between the wheel and the active prompt with **Show Wheel** and **Back to topic** without losing the current prompt or re-spinning.
+- **Live Reactions (`UDP`):** Lightweight reaction pills (`Great point`, `Tell us more`, `Agree`, `Interesting`) broadcast over `UDP` and appear as brief floating pills and in the activity line.
 - **Minimized Mode & Audio Control:** Switches to a compact player bar and strictly mutes all Web Audio API sound effects when `DISPLAY_MODE === 'MINIMIZED'` or when muted by the user.
-- **Light & Dark Mode:** Adapts automatically via `prefers-color-scheme` and respects `prefers-reduced-motion: reduce`.
+- **Light & Dark Appearance:** Follows `prefers-color-scheme` automatically with a manual appearance toggle persisted in `localStorage`, and respects `prefers-reduced-motion: reduce`.
 
 ## Files
 
-- `index.html` — Entry point and semantic layout
-- `icon.png` — 48 x 48 PNG app icon
-- `styles.css` — Light/Dark Apple HIG-inspired styling and compact minimized bar
-- `topics.js` — 2,000 SFW prompts across 20 categories
-- `app.js` — Free4Talk `postMessage` integration, SVG roulette wheel, Web Audio detents/chime, and standalone browser fallback
+- `index.html`: Entry point, CSP header, and semantic layout
+- `icon.png`: 48 x 48 PNG app icon
+- `styles.css`: Light/Dark Apple-clean neutral styling and compact minimized bar
+- `topics.js`: 2,000 SFW prompts across 20 categories
+- `app.js`: Free4Talk `postMessage` integration, SVG roulette wheel, Web Audio detents/chime, and standalone browser fallback
 
 ## Hosting on GitHub Pages
 

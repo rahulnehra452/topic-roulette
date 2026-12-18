@@ -61,6 +61,7 @@
   const reducedMotionMq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
   let prefersReducedMotion = Boolean(reducedMotionMq && reducedMotionMq.matches);
   let lastRenderedColorScheme = null;
+  let lastActivity = null;
 
   const colorSchemeMq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
 
@@ -225,11 +226,15 @@
       if (isMuted()) return null;
       const AudioCtx = window.AudioContext || window.webkitAudioContext;
       if (!AudioCtx) return null;
-      if (!ctx) {
-        ctx = new AudioCtx();
-      }
-      if (ctx.state === 'suspended') {
-        ctx.resume().catch(function () {});
+      try {
+        if (!ctx) {
+          ctx = new AudioCtx();
+        }
+        if (ctx.state === 'suspended') {
+          ctx.resume().catch(function () {});
+        }
+      } catch (_) {
+        return null;
       }
       return ctx;
     }
@@ -237,13 +242,13 @@
     function setMinimizedMuted(muted) {
       minimizedMuted = Boolean(muted);
       if (minimizedMuted && ctx && ctx.state === 'running') {
-        ctx.suspend().catch(function () {});
+        try { ctx.suspend().catch(function () {}); } catch (_) {}
       }
     }
 
     function syncUserMute() {
       if (isMuted() && ctx && ctx.state === 'running') {
-        ctx.suspend().catch(function () {});
+        try { ctx.suspend().catch(function () {}); } catch (_) {}
       }
     }
 
@@ -251,44 +256,48 @@
       if (isMuted()) return;
       const c = ensureContext();
       if (!c) return;
-      const now = c.currentTime;
-      const osc = c.createOscillator();
-      const gain = c.createGain();
-      osc.type = 'triangle';
-      osc.frequency.setValueAtTime(640, now);
-      osc.frequency.exponentialRampToValueAtTime(190, now + 0.022);
+      try {
+        const now = c.currentTime;
+        const osc = c.createOscillator();
+        const gain = c.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(640, now);
+        osc.frequency.exponentialRampToValueAtTime(190, now + 0.022);
 
-      gain.gain.setValueAtTime(0.055, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.024);
+        gain.gain.setValueAtTime(0.055, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.024);
 
-      osc.connect(gain);
-      gain.connect(c.destination);
-      osc.start(now);
-      osc.stop(now + 0.026);
+        osc.connect(gain);
+        gain.connect(c.destination);
+        osc.start(now);
+        osc.stop(now + 0.026);
+      } catch (_) {}
     }
 
     function playRevealChime() {
       if (isMuted()) return;
       const c = ensureContext();
       if (!c) return;
-      const now = c.currentTime;
-      const notes = [523.25, 659.25]; // C5 -> E5 soft interval
-      notes.forEach(function (freq, idx) {
-        const start = now + idx * 0.075;
-        const osc = c.createOscillator();
-        const gain = c.createGain();
-        osc.type = 'sine';
-        osc.frequency.setValueAtTime(freq, start);
+      try {
+        const now = c.currentTime;
+        const notes = [523.25, 659.25]; // C5 -> E5 soft interval
+        notes.forEach(function (freq, idx) {
+          const start = now + idx * 0.075;
+          const osc = c.createOscillator();
+          const gain = c.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, start);
 
-        gain.gain.setValueAtTime(0.0001, start);
-        gain.gain.linearRampToValueAtTime(0.06, start + 0.02);
-        gain.gain.exponentialRampToValueAtTime(0.0008, start + 0.42);
+          gain.gain.setValueAtTime(0.0001, start);
+          gain.gain.linearRampToValueAtTime(0.06, start + 0.02);
+          gain.gain.exponentialRampToValueAtTime(0.0008, start + 0.42);
 
-        osc.connect(gain);
-        gain.connect(c.destination);
-        osc.start(start);
-        osc.stop(start + 0.45);
-      });
+          osc.connect(gain);
+          gain.connect(c.destination);
+          osc.start(start);
+          osc.stop(start + 0.45);
+        });
+      } catch (_) {}
     }
 
     return {
@@ -611,6 +620,20 @@
     }, NEXT_SPIN_COOLDOWN_MS);
   }
 
+  function scrollActiveCategoryIntoView() {
+    if (!el.categoryControl) return;
+    const active = el.categoryControl.querySelector('.segmented-btn.is-active');
+    if (active && typeof active.scrollIntoView === 'function') {
+      try {
+        active.scrollIntoView({
+          behavior: prefersReducedMotion ? 'auto' : 'smooth',
+          inline: 'nearest',
+          block: 'nearest'
+        });
+      } catch (_) {}
+    }
+  }
+
   function applyCategoryChange(cat) {
     if (!ALLOWED_CATEGORIES.has(cat) || cat === state.category) return;
     state.category = cat;
@@ -625,6 +648,7 @@
       resetLevel = true;
     }
     renderControls();
+    scrollActiveCategoryIntoView();
     renderStage();
     sendRoomMessage('TCP', { type: 'SET_CATEGORY', category: cat });
     if (resetMood) {
@@ -916,6 +940,14 @@
         });
       });
       unused = pool;
+      if (state.currentTopic && pool.length > 1) {
+        const withoutCurrent = pool.filter(function (t) {
+          return t.id !== state.currentTopic.id;
+        });
+        if (withoutCurrent.length > 0) {
+          unused = withoutCurrent;
+        }
+      }
     }
 
     return unused;
@@ -1000,8 +1032,8 @@
     renderStage();
 
     if (prefersReducedMotion) {
-      state.wheelAngle = targetAngle;
-      el.wheelSvg.style.transform = 'rotate(' + targetAngle + 'deg)';
+      state.wheelAngle = ((targetAngle % 360) + 360) % 360;
+      el.wheelSvg.style.transform = 'rotate(' + state.wheelAngle.toFixed(2) + 'deg)';
       state.isSpinning = false;
       audio.playRevealChime();
       onComplete();
@@ -1031,7 +1063,8 @@
         spinRafId = requestAnimationFrame(frame);
       } else {
         spinRafId = null;
-        state.wheelAngle = targetAngle;
+        state.wheelAngle = ((targetAngle % 360) + 360) % 360;
+        el.wheelSvg.style.transform = 'rotate(' + state.wheelAngle.toFixed(2) + 'deg)';
         state.isSpinning = false;
         audio.playRevealChime();
         onComplete();
@@ -1104,6 +1137,7 @@
       state.pendingWheelAngle = null;
       state.viewMode = state.currentTopic ? 'topic' : 'wheel';
       renderStage();
+      renderParticipants();
       renderMinimizedBar();
       if (isOwner() && state.currentTopic && !(opts && opts.suppressSyncViewMode)) {
         sendRoomMessage('TCP', { type: 'SET_VIEW_MODE', viewMode: 'topic' });
@@ -1385,6 +1419,14 @@
       }
     }
 
+    if (!isEmbedded) {
+      const label = getParticipantLabel(participant.id);
+      const avatarFallback = pill.querySelector('.avatar-fallback');
+      if (avatarFallback) avatarFallback.textContent = label.slice(0, 1).toUpperCase();
+      const nameFallback = pill.querySelector('.name-fallback');
+      if (nameFallback) nameFallback.textContent = label;
+    }
+
     let toggleBtn = pill.querySelector('.cohost-toggle-btn');
     let badgeTag = pill.querySelector('.cohost-tag');
 
@@ -1622,10 +1664,16 @@
   }
 
   // Reactions
-  function showReactionToast(senderId, label, isSelf) {
+  function renderActivityLine() {
+    if (!lastActivity) return;
     el.activityLine.textContent = '';
-    el.activityLine.appendChild(createInlineNameElement(senderId, true, isSelf));
-    el.activityLine.appendChild(document.createTextNode(': ' + label));
+    el.activityLine.appendChild(createInlineNameElement(lastActivity.senderId, true, lastActivity.isSelf));
+    el.activityLine.appendChild(document.createTextNode(': ' + lastActivity.label));
+  }
+
+  function showReactionToast(senderId, label, isSelf) {
+    lastActivity = { senderId: senderId, label: label, isSelf: Boolean(isSelf) };
+    renderActivityLine();
 
     const toast = document.createElement('div');
     toast.className = 'reaction-toast';
@@ -1776,8 +1824,8 @@
       state.timerEndedChimePlayed = !state.timerEndsAt || state.timerEndsAt <= Date.now();
       if (data.usedTopicIds) state.usedTopicIds = sanitizeUsedTopicIds(data.usedTopicIds);
       if (typeof data.wheelAngle === 'number' && Number.isFinite(data.wheelAngle)) {
-        state.wheelAngle = data.wheelAngle % 360000;
-        el.wheelSvg.style.transform = 'rotate(' + state.wheelAngle + 'deg)';
+        state.wheelAngle = ((data.wheelAngle % 360) + 360) % 360;
+        el.wheelSvg.style.transform = 'rotate(' + state.wheelAngle.toFixed(2) + 'deg)';
       }
       const nextTopicId = state.currentTopic ? state.currentTopic.id : null;
       const keepLocalView = Boolean(data.soft && prevTopicId && prevTopicId === nextTopicId && prevViewMode === 'wheel');
@@ -1794,6 +1842,7 @@
         state.level = 'all';
       }
       renderControls();
+      scrollActiveCategoryIntoView();
       renderStage();
     } else if (data.type === 'SET_MOOD' && ALLOWED_MOODS.has(data.mood)) {
       state.mood = data.mood === 'all' || countTopicsForFilters(state.category, data.mood, 'all') > 0
@@ -1992,7 +2041,10 @@
       }
 
       case 'DISPLAY_MODE': {
-        const mode = typeof payload === 'string' ? payload : (payload && payload.mode);
+        const rawMode = typeof payload === 'string'
+          ? payload
+          : (payload && typeof payload.mode === 'string' ? payload.mode : '');
+        const mode = rawMode.trim().toUpperCase();
         if (mode === 'NORMAL' || mode === 'MINIMIZED') {
           state.displayMode = mode;
           audio.setMinimizedMuted(mode === 'MINIMIZED');
@@ -2025,7 +2077,7 @@
         }
         if (!senderId || !data || typeof data !== 'object') return;
         if (!state.participants.length) {
-          if (pendingMessages.length < MAX_PENDING_MESSAGES) {
+          if (data.type !== 'REACTION' && pendingMessages.length < MAX_PENDING_MESSAGES) {
             pendingMessages.push({ from: senderId, data: data });
           }
           return;
@@ -2108,6 +2160,7 @@
     saveThemePreference(next);
     applyTheme();
     renderParticipants();
+    renderActivityLine();
   });
 
   el.muteBtn.addEventListener('click', function () {
@@ -2117,6 +2170,7 @@
   });
 
   el.categoryControl.addEventListener('click', function (e) {
+    if (!e.target || typeof e.target.closest !== 'function') return;
     const btn = e.target.closest('.segmented-btn');
     if (!btn || !hasPerm('topics') || state.isSpinning) return;
     const cat = btn.dataset.category;
@@ -2131,6 +2185,7 @@
   });
 
   el.moodControl.addEventListener('click', function (e) {
+    if (!e.target || typeof e.target.closest !== 'function') return;
     const btn = e.target.closest('.segmented-btn');
     if (!btn || !hasPerm('topics') || state.isSpinning) return;
     const mood = btn.dataset.mood;
@@ -2147,6 +2202,7 @@
 
   if (el.levelControl) {
     el.levelControl.addEventListener('click', function (e) {
+      if (!e.target || typeof e.target.closest !== 'function') return;
       const btn = e.target.closest('.segmented-btn');
       if (!btn || !hasPerm('topics') || state.isSpinning) return;
       const level = btn.dataset.level;
@@ -2206,6 +2262,7 @@
   }
 
   el.timerControl.addEventListener('click', function (e) {
+    if (!e.target || typeof e.target.closest !== 'function') return;
     const btn = e.target.closest('.segmented-btn');
     if (!btn || !hasPerm('timer') || state.isSpinning) return;
     const sec = Number(btn.dataset.timer);
@@ -2269,6 +2326,7 @@
   });
 
   el.reactionsBar.addEventListener('click', function (e) {
+    if (!e.target || typeof e.target.closest !== 'function') return;
     const btn = e.target.closest('.reaction-btn');
     if (!btn) return;
     const label = btn.dataset.reaction;
@@ -2286,6 +2344,7 @@
     colorSchemeMq.addEventListener('change', function () {
       applyTheme();
       renderParticipants();
+      renderActivityLine();
     });
   }
   if (reducedMotionMq && reducedMotionMq.addEventListener) {

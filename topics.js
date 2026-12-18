@@ -1624,7 +1624,7 @@
         "category": "debates",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Would you rather fight one horse-sized duck or fifty duck-sized horses?"
+        "text": "Should restaurants abolish tipping completely and build service into menu prices?"
     },
     {
         "id": "db-006",
