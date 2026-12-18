@@ -310,7 +310,11 @@
 
   // Helpers
   const OWNER_ROLES = new Set(['OWNER', 'HOST', 'CREATOR', 'ROOM_OWNER']);
-  const COHOST_ROLES = new Set(['COHOST', 'CO-HOST', 'CO_HOST', 'ADMIN', 'MODERATOR', 'MOD']);
+  const COHOST_ROLES = new Set([
+    'COHOST', 'CO-HOST', 'CO_HOST', 'CO HOST',
+    'COOWNER', 'CO-OWNER', 'CO_OWNER', 'CO OWNER',
+    'ADMIN', 'MODERATOR', 'MOD'
+  ]);
 
   function normalizeId(raw) {
     if (typeof raw === 'string') {
@@ -336,14 +340,43 @@
     }
     if (obj && typeof obj === 'object') {
       if (obj.isOwner === true || obj.isHost === true) return 'OWNER';
-      if (obj.isCoHost === true || obj.isModerator === true || obj.isAdmin === true) return 'COHOST';
+      if (obj.isCoHost === true || obj.isCoOwner === true || obj.isModerator === true || obj.isAdmin === true) return 'COHOST';
     }
     return 'GUEST';
+  }
+
+  function ensureSelfInParticipants(list) {
+    if (!state.me || !state.me.id) return list;
+    const myId = state.me.id;
+    const existing = list.find(function (p) { return p.id === myId; });
+    if (existing) {
+      return list;
+    }
+    return [{ id: myId, role: state.me.role }].concat(list);
+  }
+
+  function flushPendingMessages() {
+    if (!pendingMessages.length || !state.participants.length) return;
+    const remaining = [];
+    const ready = [];
+    pendingMessages.forEach(function (item) {
+      if (isParticipantInRoom(item.from)) {
+        ready.push(item);
+      } else {
+        remaining.push(item);
+      }
+    });
+    pendingMessages.length = 0;
+    remaining.forEach(function (item) { pendingMessages.push(item); });
+    ready.forEach(function (item) {
+      processRoomMessage(item.from, item.data);
+    });
   }
 
   function isParticipantInRoom(id) {
     const cleanId = normalizeId(id);
     if (!cleanId) return false;
+    if (state.me && state.me.id && cleanId === state.me.id) return true;
     return state.participants.some(function (p) {
       return p.id === cleanId;
     });
@@ -1624,7 +1657,10 @@
     }
 
     if (el.manageCoHostsBtn) {
-      const canManage = isOwner() && state.participants.length > 1;
+      const hasAssignableGuest = state.participants.some(function (p) {
+        return (!state.me || p.id !== state.me.id) && p.role !== 'OWNER' && p.role !== 'COHOST';
+      });
+      const canManage = isOwner() && hasAssignableGuest;
       el.manageCoHostsBtn.hidden = !canManage;
       if (!canManage && state.managingCoHosts) {
         state.managingCoHosts = false;
@@ -1924,15 +1960,12 @@
           const selfEntry = state.participants.find(function (p) { return p.id === myId; });
           if (selfEntry) {
             selfEntry.role = nextRole;
+          } else {
+            state.participants = ensureSelfInParticipants(state.participants);
           }
-          if (pendingMessages.length && state.participants.length) {
-            const queued = pendingMessages.splice(0, pendingMessages.length);
-            queued.forEach(function (item) {
-              processRoomMessage(item.from, item.data);
-            });
-          }
+          flushPendingMessages();
           renderAll();
-          if (!wasOwner && nextRole === 'OWNER' && state.participants.length > 0) {
+          if (!wasOwner && nextRole === 'OWNER' && getOtherParticipantIds().length > 0) {
             broadcastFullSync();
           } else if (nextRole !== 'OWNER' && !state.hasSyncedFromHost) {
             const ownerId = getPrimaryOwnerId();
@@ -1982,12 +2015,12 @@
             }
             nextList.push(entry);
           });
-          state.participants = nextList;
-          if (state.knownOwnerId && !seen.has(state.knownOwnerId)) {
+          state.participants = ensureSelfInParticipants(nextList);
+          if (state.knownOwnerId && !seen.has(state.knownOwnerId) && (!state.me || state.knownOwnerId !== state.me.id)) {
             state.knownOwnerId = null;
           }
           if (state.me && state.me.id) {
-            const selfEntry = nextList.find(function (p) { return p.id === state.me.id; });
+            const selfEntry = state.participants.find(function (p) { return p.id === state.me.id; });
             if (selfEntry) {
               if (selfEntry.role !== 'GUEST' && state.me.role === 'GUEST') {
                 state.me.role = selfEntry.role;
@@ -1997,7 +2030,7 @@
             }
           }
           lastReactionBySender.forEach(function (_, senderId) {
-            if (!seen.has(senderId)) {
+            if (!isParticipantInRoom(senderId)) {
               lastReactionBySender.delete(senderId);
             }
           });
@@ -2016,12 +2049,7 @@
             });
           }
 
-          if (pendingMessages.length && state.participants.length) {
-            const queued = pendingMessages.splice(0, pendingMessages.length);
-            queued.forEach(function (item) {
-              processRoomMessage(item.from, item.data);
-            });
-          }
+          flushPendingMessages();
 
           if (isOwner()) {
             const newIds = state.participants
@@ -2076,7 +2104,7 @@
           }
         }
         if (!senderId || !data || typeof data !== 'object') return;
-        if (!state.participants.length) {
+        if (!state.participants.length || !isParticipantInRoom(senderId)) {
           if (data.type !== 'REACTION' && pendingMessages.length < MAX_PENDING_MESSAGES) {
             pendingMessages.push({ from: senderId, data: data });
           }
