@@ -47,14 +47,6 @@
 
       <div class="top-actions">
         <span id="role-badge" class="role-badge" data-role="GUEST">Guest</span>
-        <button id="filters-btn" class="icon-btn" type="button" aria-expanded="false" aria-controls="filters-panel" aria-label="Round filters and timer" title="Filters and timer">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="4" y1="6" x2="20" y2="6"></line>
-            <line x1="7" y1="12" x2="17" y2="12"></line>
-            <line x1="10" y1="18" x2="14" y2="18"></line>
-          </svg>
-          <span id="filters-dot" class="filter-active-dot" aria-hidden="true" hidden></span>
-        </button>
         <button id="participants-toggle-btn" class="icon-btn" type="button" aria-pressed="true" aria-label="Hide participants" title="Toggle participants">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
@@ -90,36 +82,6 @@
             <line x1="17" y1="9" x2="23" y2="15"></line>
           </svg>
         </button>
-      </div>
-
-      <div id="filters-panel" class="popover-panel filters-panel" role="dialog" aria-label="Round filters and timer" hidden>
-        <div class="popover-field">
-          <span class="popover-label">Mood</span>
-          <div id="mood-control" class="segmented-control" role="group" aria-label="Question mood">
-            <button class="segmented-btn is-active" type="button" aria-pressed="true" data-mood="all">All</button>
-            <button class="segmented-btn" type="button" aria-pressed="false" data-mood="fun">Fun</button>
-            <button class="segmented-btn" type="button" aria-pressed="false" data-mood="chill">Chill</button>
-            <button class="segmented-btn" type="button" aria-pressed="false" data-mood="deep">Deep</button>
-          </div>
-        </div>
-        <div class="popover-field">
-          <span class="popover-label">Level</span>
-          <div id="level-control" class="segmented-control level-control" role="group" aria-label="Difficulty level">
-            <button class="segmented-btn is-active" type="button" aria-pressed="true" data-level="all">All</button>
-            <button class="segmented-btn" type="button" aria-pressed="false" data-level="beginner">Basic</button>
-            <button class="segmented-btn" type="button" aria-pressed="false" data-level="intermediate">Mid</button>
-            <button class="segmented-btn" type="button" aria-pressed="false" data-level="advanced">Adv</button>
-          </div>
-        </div>
-        <div class="popover-field">
-          <span class="popover-label">Timer</span>
-          <div id="timer-control" class="segmented-control timer-control" role="group" aria-label="Speaking timer">
-            <button class="segmented-btn" type="button" aria-pressed="false" data-timer="0">Off</button>
-            <button class="segmented-btn" type="button" aria-pressed="false" data-timer="60">60s</button>
-            <button class="segmented-btn is-active" type="button" aria-pressed="true" data-timer="90">90s</button>
-            <button class="segmented-btn" type="button" aria-pressed="false" data-timer="120">2m</button>
-          </div>
-        </div>
       </div>
 
       <div id="settings-panel" class="popover-panel settings-panel" role="dialog" aria-label="Co-host control settings" hidden>
@@ -160,8 +122,47 @@
       </div>
     </header>
 
-    <section class="controls-bar" aria-label="Topic category">
+    <section class="controls-bar" aria-label="Topic category and filters">
       <div id="category-control" class="category-strip" role="group" aria-label="Topic category"></div>
+      <button id="filters-btn" class="filters-trigger-btn" type="button" aria-expanded="false" aria-controls="filters-panel" aria-label="Filters and timer" title="Mood, level, and timer">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" y1="6" x2="20" y2="6"></line>
+          <line x1="7" y1="12" x2="17" y2="12"></line>
+          <line x1="10" y1="18" x2="14" y2="18"></line>
+        </svg>
+        <span class="filters-trigger-label">Filters</span>
+        <span id="filters-dot" class="filter-active-dot" aria-hidden="true" hidden></span>
+      </button>
+
+      <div id="filters-panel" class="popover-panel filters-panel" role="dialog" aria-label="Round filters and timer" hidden>
+        <div class="popover-field">
+          <span class="popover-label">Mood</span>
+          <div id="mood-control" class="segmented-control" role="group" aria-label="Question mood">
+            <button class="segmented-btn is-active" type="button" aria-pressed="true" data-mood="all">All</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-mood="fun">Fun</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-mood="chill">Chill</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-mood="deep">Deep</button>
+          </div>
+        </div>
+        <div class="popover-field">
+          <span class="popover-label">Level</span>
+          <div id="level-control" class="segmented-control level-control" role="group" aria-label="Difficulty level">
+            <button class="segmented-btn is-active" type="button" aria-pressed="true" data-level="all">All</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-level="beginner">Basic</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-level="intermediate">Mid</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-level="advanced">Adv</button>
+          </div>
+        </div>
+        <div class="popover-field">
+          <span class="popover-label">Timer</span>
+          <div id="timer-control" class="segmented-control timer-control" role="group" aria-label="Speaking timer">
+            <button class="segmented-btn" type="button" aria-pressed="false" data-timer="0">Off</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-timer="60">60s</button>
+            <button class="segmented-btn is-active" type="button" aria-pressed="true" data-timer="90">90s</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-timer="120">2m</button>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section class="stage-card">

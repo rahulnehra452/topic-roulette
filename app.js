@@ -485,7 +485,7 @@
         '&fontFamily=' + encodeURIComponent(CLIENT_FONT) +
         '&fontSize=11.5px&fontWeight=500&lineHeight=18px&width=82px' +
         '&color=' + encodeURIComponent(color) +
-        '&whiteSpace=nowrap&overflow=hidden&textOverflow=ellipsis';
+        '&textAlign=right&whiteSpace=nowrap&overflow=hidden&textOverflow=ellipsis';
       iframe.setAttribute('sandbox', 'allow-scripts allow-same-origin');
       iframe.setAttribute('allowtransparency', 'true');
       iframe.setAttribute('loading', 'lazy');
