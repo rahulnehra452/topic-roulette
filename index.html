@@ -53,6 +53,12 @@
             <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
           </svg>
         </button>
+        <button id="settings-btn" class="icon-btn" type="button" aria-expanded="false" aria-controls="settings-panel" aria-label="Co-host control settings" title="Co-host settings" hidden>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
         <button id="mute-btn" class="icon-btn" type="button" aria-pressed="false" aria-label="Mute sound" title="Toggle sound">
           <svg id="sound-on-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
@@ -65,6 +71,43 @@
             <line x1="17" y1="9" x2="23" y2="15"></line>
           </svg>
         </button>
+      </div>
+
+      <div id="settings-panel" class="settings-panel" role="dialog" aria-label="Co-host control settings" hidden>
+        <div class="settings-header">
+          <span class="settings-title">Co-host Controls</span>
+          <span class="settings-subtitle">Choose what co-hosts can control</span>
+        </div>
+        <div class="settings-list">
+          <label class="settings-row">
+            <span class="settings-label">Spin &amp; Next</span>
+            <input type="checkbox" class="settings-checkbox" data-perm="spin" checked>
+            <span class="switch-track" aria-hidden="true"></span>
+          </label>
+          <label class="settings-row">
+            <span class="settings-label">Category &amp; Mood</span>
+            <input type="checkbox" class="settings-checkbox" data-perm="topics" checked>
+            <span class="switch-track" aria-hidden="true"></span>
+          </label>
+          <label class="settings-row">
+            <span class="settings-label">Speaking Timer</span>
+            <input type="checkbox" class="settings-checkbox" data-perm="timer" checked>
+            <span class="switch-track" aria-hidden="true"></span>
+          </label>
+          <label class="settings-row">
+            <span class="settings-label">Assign Speaker</span>
+            <input type="checkbox" class="settings-checkbox" data-perm="speaker" checked>
+            <span class="switch-track" aria-hidden="true"></span>
+          </label>
+          <label class="settings-row">
+            <span class="settings-label">Show Wheel</span>
+            <input type="checkbox" class="settings-checkbox" data-perm="view" checked>
+            <span class="switch-track" aria-hidden="true"></span>
+          </label>
+        </div>
+        <div class="settings-footer">
+          <button id="settings-enable-all-btn" class="secondary-btn settings-reset-btn" type="button">Enable All</button>
+        </div>
       </div>
     </header>
 
