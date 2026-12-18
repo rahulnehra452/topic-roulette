@@ -3,6 +3,7 @@
 
   const PARENT_ORIGIN = 'https://www.free4talk.com';
   const CLIENT_URL = 'https://www.free4talk.com/external-app-client.html';
+  const CLIENT_FONT = '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
   const WEDGE_COUNT = 12;
   const WEDGE_ANGLE = 360 / WEDGE_COUNT;
   const SPIN_DURATION_MS = 3100;
@@ -318,19 +319,21 @@
       return span;
     }
     if (isEmbedded && isValidId(senderId)) {
-      const isDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const isDark = getColorScheme() === 'dark';
       const color = mutedColor
-        ? (isDark ? '#98989d' : '#6e6e73')
-        : (isDark ? '#f5f5f7' : '#1d1d1f');
+        ? (isDark ? '#94a3b8' : '#5a5a5f')
+        : (isDark ? '#f1f5f9' : '#1d1d1f');
       const iframe = document.createElement('iframe');
       iframe.className = 'inline-name-iframe';
       iframe.src =
         CLIENT_URL +
         '?type=name&id=' + encodeURIComponent(senderId) +
-        '&fontSize=11.5px&fontWeight=500&lineHeight=18px' +
+        '&fontFamily=' + encodeURIComponent(CLIENT_FONT) +
+        '&fontSize=11.5px&fontWeight=500&lineHeight=18px&width=82px' +
         '&color=' + encodeURIComponent(color) +
         '&whiteSpace=nowrap&overflow=hidden&textOverflow=ellipsis';
       iframe.setAttribute('sandbox', 'allow-scripts allow-same-origin');
+      iframe.setAttribute('allowtransparency', 'true');
       iframe.setAttribute('loading', 'lazy');
       iframe.setAttribute('scrolling', 'no');
       iframe.setAttribute('tabindex', '-1');
@@ -903,15 +906,16 @@
 
     if (isEmbedded) {
       const isDark = getColorScheme() === 'dark';
-      const nameColor = isDark ? '#f5f5f7' : '#1d1d1f';
+      const nameColor = isDark ? '#f1f5f9' : '#1d1d1f';
 
       const avatarIframe = document.createElement('iframe');
       avatarIframe.className = 'avatar-iframe';
       avatarIframe.src =
         CLIENT_URL +
         '?type=avatar&id=' + encodeURIComponent(participant.id) +
-        '&width=26px&height=26px';
+        '&width=24px&height=24px';
       avatarIframe.setAttribute('sandbox', 'allow-scripts allow-same-origin');
+      avatarIframe.setAttribute('allowtransparency', 'true');
       avatarIframe.setAttribute('loading', 'lazy');
       avatarIframe.setAttribute('scrolling', 'no');
       avatarIframe.setAttribute('tabindex', '-1');
@@ -923,10 +927,12 @@
       nameIframe.src =
         CLIENT_URL +
         '?type=name&id=' + encodeURIComponent(participant.id) +
-        '&fontSize=12px&fontWeight=500&lineHeight=20px' +
+        '&fontFamily=' + encodeURIComponent(CLIENT_FONT) +
+        '&fontSize=12.5px&fontWeight=500&lineHeight=20px&width=92px' +
         '&color=' + encodeURIComponent(nameColor) +
         '&whiteSpace=nowrap&overflow=hidden&textOverflow=ellipsis';
       nameIframe.setAttribute('sandbox', 'allow-scripts allow-same-origin');
+      nameIframe.setAttribute('allowtransparency', 'true');
       nameIframe.setAttribute('loading', 'lazy');
       nameIframe.setAttribute('scrolling', 'no');
       nameIframe.setAttribute('tabindex', '-1');
