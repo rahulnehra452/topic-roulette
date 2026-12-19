@@ -144,9 +144,9 @@
         ],
     displayMode: 'NORMAL',
     category: 'all',
-    mood: 'all',
-    level: 'all',
-    timerSec: 90,
+    mood: 'fun',
+    level: 'beginner',
+    timerSec: 0,
     usedTopicIds: createEmptyUsedMap(),
     currentTopic: null,
     activeSpeakerId: null,
@@ -172,6 +172,7 @@
     roleBadge: document.getElementById('role-badge'),
     filtersBtn: document.getElementById('filters-btn'),
     filtersPanel: document.getElementById('filters-panel'),
+    filtersLabel: document.getElementById('filters-label'),
     filtersDot: document.getElementById('filters-dot'),
     participantsToggleBtn: document.getElementById('participants-toggle-btn'),
     participantsSection: document.getElementById('participants-section'),
@@ -200,10 +201,13 @@
     topicCategoryPill: document.getElementById('topic-category-pill'),
     topicMoodPill: document.getElementById('topic-mood-pill'),
     topicLevelPill: document.getElementById('topic-level-pill'),
+    topicRemainingSep: document.getElementById('topic-remaining-sep'),
     topicRemaining: document.getElementById('topic-remaining'),
     topicPrompt: document.getElementById('topic-prompt'),
+    topicStarter: document.getElementById('topic-starter'),
     topicTimer: document.getElementById('topic-timer'),
     nextSpinBtn: document.getElementById('next-spin-btn'),
+    skipTopicBtn: document.getElementById('skip-topic-btn'),
     showWheelBtn: document.getElementById('show-wheel-btn'),
     showTopicBtn: document.getElementById('show-topic-btn'),
     turnActions: document.getElementById('turn-actions'),
@@ -1232,6 +1236,70 @@
   }
 
   // Host Spin Trigger
+  function getSentenceStarter(promptText) {
+    if (!promptText) return '';
+    const low = promptText.toLowerCase();
+    if (low.indexOf('would you rather ') === 0) {
+      return 'Try: "I would rather ... because ..."';
+    }
+    if (low.indexOf('1 to 10') !== -1) {
+      return 'Try: "I say ... out of 10 because ..."';
+    }
+    if (low.indexOf('your country') !== -1 || low.indexOf('your city') !== -1 || low.indexOf('your town') !== -1) {
+      return 'Try: "In my country, ..."';
+    }
+    if (low.indexOf('what do you do when ') === 0) {
+      return 'Try: "When that happens, I usually ..."';
+    }
+    if (low.indexOf('if you ') === 0) {
+      return 'Try: "If I did that, I would ..."';
+    }
+    if (low.indexOf('what is your favorite') === 0 || low.indexOf('what is a favorite') === 0) {
+      return 'Try: "My favorite is ... because ..."';
+    }
+    if (low.indexOf(' or ') !== -1 && (low.indexOf('?') === low.length - 1) && low.indexOf('do you ') !== 0) {
+      return 'Try: "I pick ... because ..."';
+    }
+    if (/^(do you|does|did you|are you|is |can you|have you|should )/.test(low)) {
+      return 'Try: "Yes, ... / No, ... because ..."';
+    }
+    if (low.indexOf('who ') === 0) {
+      return 'Try: "For me, it is ... because ..."';
+    }
+    if (low.indexOf('when ') === 0) {
+      return 'Try: "I usually ... when ..."';
+    }
+    return 'Try: "For me, ... because ..."';
+  }
+
+  function hostSkipTopic() {
+    if (!isOwner() || state.isSpinning) return;
+    const topic = pickNextTopic(state.category, state.mood, state.level);
+    if (!topic) return;
+    state.currentTopic = topic;
+    state.viewMode = 'topic';
+    state.timerEndsAt = state.timerSec > 0 ? Date.now() + state.timerSec * 1000 : null;
+    state.timerEndedChimePlayed = false;
+    audio.playRevealChime();
+    renderStage();
+    renderParticipants();
+    renderMinimizedBar();
+    broadcastFullSync();
+  }
+
+  function triggerSkipTopic() {
+    if (!canTriggerNextSpin() || state.isSpinning) return;
+    if (isOwner()) {
+      hostSkipTopic();
+    } else {
+      if (Date.now() - lastLocalNextSpinAt < NEXT_SPIN_COOLDOWN_MS) return;
+      const primaryOwnerId = getPrimaryOwnerId();
+      if (!primaryOwnerId) return;
+      startLocalSpinCooldown();
+      sendRoomMessage('TCP', { type: 'REQUEST_SKIP_TOPIC' }, [primaryOwnerId]);
+    }
+  }
+
   function hostTriggerSpin(advanceSpeaker) {
     if (!isOwner() || state.isSpinning) return;
 
@@ -1517,6 +1585,18 @@
       btn.disabled = !canTimer;
     });
 
+    if (el.filtersLabel) {
+      const summaryParts = [];
+      if (state.mood !== 'all' && window.TopicBank.MOOD_MAP && window.TopicBank.MOOD_MAP[state.mood]) {
+        summaryParts.push(window.TopicBank.MOOD_MAP[state.mood]);
+      }
+      const levelShort = { beginner: 'Basic', intermediate: 'Mid', advanced: 'Adv' };
+      if (state.level !== 'all' && levelShort[state.level]) {
+        summaryParts.push(levelShort[state.level]);
+      }
+      el.filtersLabel.textContent = summaryParts.length ? summaryParts.join(' \u00b7 ') : 'Filters';
+    }
+
     if (el.filtersDot) {
       const hasCustomFilter = state.mood !== 'all' || state.level !== 'all';
       el.filtersDot.hidden = !hasCustomFilter;
@@ -1565,13 +1645,25 @@
       el.topicMoodPill.textContent = moodLabel;
       if (el.topicLevelPill) el.topicLevelPill.textContent = levelLabel;
       const rem = getRemainingCount(state.category, state.mood, state.level);
-      el.topicRemaining.textContent = rem + ' left';
+      const showRemaining = rem <= 50;
+      el.topicRemaining.textContent = showRemaining ? rem + ' left' : '';
+      el.topicRemaining.hidden = !showRemaining;
+      if (el.topicRemainingSep) el.topicRemainingSep.hidden = !showRemaining;
       el.topicPrompt.textContent = state.currentTopic.text;
+      if (el.topicStarter) {
+        const starter = getSentenceStarter(state.currentTopic.text);
+        el.topicStarter.textContent = starter;
+        el.topicStarter.hidden = !starter;
+      }
     }
 
     const canNext = canTriggerNextSpin() && !state.isSpinning;
     el.nextSpinBtn.hidden = !canNext;
     el.nextSpinBtn.disabled = !canNext || isNextSpinCoolingDown();
+    if (el.skipTopicBtn) {
+      el.skipTopicBtn.hidden = !canNext || !state.currentTopic;
+      el.skipTopicBtn.disabled = !canNext || isNextSpinCoolingDown();
+    }
     el.showWheelBtn.hidden = !state.currentTopic;
     if (el.showTopicBtn) {
       el.showTopicBtn.hidden = !(state.currentTopic && !state.isSpinning && !showTopic);
@@ -1905,6 +1997,16 @@
       if (isOwner() && allowed && !state.isSpinning && now - lastSpinRequestAt >= NEXT_SPIN_COOLDOWN_MS) {
         lastSpinRequestAt = now;
         hostTriggerSpin(true);
+      }
+      return;
+    }
+
+    if (data.type === 'REQUEST_SKIP_TOPIC') {
+      const now = Date.now();
+      const allowed = canCoHostIdUse(senderId, 'spin') || Boolean(state.allowGuestSpin) || senderId === state.activeSpeakerId;
+      if (isOwner() && allowed && !state.isSpinning && now - lastSpinRequestAt >= NEXT_SPIN_COOLDOWN_MS) {
+        lastSpinRequestAt = now;
+        hostSkipTopic();
       }
       return;
     }
@@ -2475,6 +2577,9 @@
   });
 
   el.nextSpinBtn.addEventListener('click', triggerNextSpin);
+  if (el.skipTopicBtn) {
+    el.skipTopicBtn.addEventListener('click', triggerSkipTopic);
+  }
   el.minNextBtn.addEventListener('click', triggerNextSpin);
 
   if (el.showTopicBtn) {

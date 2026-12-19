@@ -862,6 +862,14 @@ input:disabled {
   text-wrap: balance;
 }
 
+.topic-starter {
+  margin: -6px 0 0;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--text-tertiary);
+}
+
 .topic-footer {
   display: flex;
   align-items: center;

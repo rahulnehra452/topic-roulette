@@ -144,7 +144,7 @@
           <line x1="7" y1="12" x2="17" y2="12"></line>
           <line x1="10" y1="18" x2="14" y2="18"></line>
         </svg>
-        <span class="filters-trigger-label">Filters</span>
+        <span id="filters-label" class="filters-trigger-label">Fun · Basic</span>
         <span id="filters-dot" class="filter-active-dot" aria-hidden="true" hidden></span>
       </button>
 
@@ -152,8 +152,8 @@
         <div class="popover-field">
           <span class="popover-label">Mood</span>
           <div id="mood-control" class="segmented-control" role="group" aria-label="Question mood">
-            <button class="segmented-btn is-active" type="button" aria-pressed="true" data-mood="all">All</button>
-            <button class="segmented-btn" type="button" aria-pressed="false" data-mood="fun">Fun</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-mood="all">All</button>
+            <button class="segmented-btn is-active" type="button" aria-pressed="true" data-mood="fun">Fun</button>
             <button class="segmented-btn" type="button" aria-pressed="false" data-mood="chill">Chill</button>
             <button class="segmented-btn" type="button" aria-pressed="false" data-mood="deep">Deep</button>
           </div>
@@ -161,8 +161,8 @@
         <div class="popover-field">
           <span class="popover-label">Level</span>
           <div id="level-control" class="segmented-control level-control" role="group" aria-label="Difficulty level">
-            <button class="segmented-btn is-active" type="button" aria-pressed="true" data-level="all">All</button>
-            <button class="segmented-btn" type="button" aria-pressed="false" data-level="beginner">Basic</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-level="all">All</button>
+            <button class="segmented-btn is-active" type="button" aria-pressed="true" data-level="beginner">Basic</button>
             <button class="segmented-btn" type="button" aria-pressed="false" data-level="intermediate">Mid</button>
             <button class="segmented-btn" type="button" aria-pressed="false" data-level="advanced">Adv</button>
           </div>
@@ -170,9 +170,9 @@
         <div class="popover-field">
           <span class="popover-label">Timer</span>
           <div id="timer-control" class="segmented-control timer-control" role="group" aria-label="Speaking timer">
-            <button class="segmented-btn" type="button" aria-pressed="false" data-timer="0">Off</button>
+            <button class="segmented-btn is-active" type="button" aria-pressed="true" data-timer="0">Off</button>
             <button class="segmented-btn" type="button" aria-pressed="false" data-timer="60">60s</button>
-            <button class="segmented-btn is-active" type="button" aria-pressed="true" data-timer="90">90s</button>
+            <button class="segmented-btn" type="button" aria-pressed="false" data-timer="90">90s</button>
             <button class="segmented-btn" type="button" aria-pressed="false" data-timer="120">2m</button>
           </div>
         </div>
@@ -206,14 +206,16 @@
           <span class="meta-sep" aria-hidden="true"></span>
           <span id="topic-mood-pill" class="topic-mood-pill">Chill</span>
           <span class="meta-sep" aria-hidden="true"></span>
-          <span id="topic-level-pill" class="topic-level-pill">Intermediate</span>
-          <span class="meta-sep" aria-hidden="true"></span>
-          <span id="topic-remaining" class="topic-remaining">100 left</span>
+          <span id="topic-level-pill" class="topic-level-pill">Beginner</span>
+          <span id="topic-remaining-sep" class="meta-sep" aria-hidden="true" hidden></span>
+          <span id="topic-remaining" class="topic-remaining" hidden></span>
         </div>
         <p id="topic-prompt" class="topic-prompt" aria-live="polite"></p>
+        <p id="topic-starter" class="topic-starter" hidden></p>
         <div class="topic-footer">
-          <span id="topic-timer" class="timer-pill" hidden>01:30</span>
+          <span id="topic-timer" class="timer-pill" hidden>01:00</span>
           <button id="next-spin-btn" class="primary-btn" type="button" hidden>Next Spin</button>
+          <button id="skip-topic-btn" class="secondary-btn" type="button" hidden>Skip Question</button>
           <button id="show-wheel-btn" class="secondary-btn" type="button">Show Wheel</button>
         </div>
       </div>

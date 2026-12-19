@@ -13,19 +13,14 @@
         "shortLabel": "Warm-Up"
     },
     {
-        "id": "culture",
-        "label": "Culture & Travel",
-        "shortLabel": "Culture"
+        "id": "wouldyourather",
+        "label": "Would You Rather",
+        "shortLabel": "Would You Rather"
     },
     {
-        "id": "debates",
-        "label": "Opinions & Debates",
-        "shortLabel": "Debates"
-    },
-    {
-        "id": "storytime",
-        "label": "Storytime",
-        "shortLabel": "Storytime"
+        "id": "food",
+        "label": "Food & Cooking",
+        "shortLabel": "Food"
     },
     {
         "id": "movies",
@@ -33,9 +28,24 @@
         "shortLabel": "Movies"
     },
     {
+        "id": "music",
+        "label": "Music & Audio",
+        "shortLabel": "Music"
+    },
+    {
+        "id": "culture",
+        "label": "Culture & Travel",
+        "shortLabel": "Culture"
+    },
+    {
         "id": "games",
         "label": "Games & Play",
         "shortLabel": "Games"
+    },
+    {
+        "id": "storytime",
+        "label": "Storytime",
+        "shortLabel": "Storytime"
     },
     {
         "id": "hobbies",
@@ -43,29 +53,34 @@
         "shortLabel": "Hobbies"
     },
     {
-        "id": "politics",
-        "label": "Politics & Society",
-        "shortLabel": "Politics"
+        "id": "friendship",
+        "label": "Friendship",
+        "shortLabel": "Friends"
+    },
+    {
+        "id": "couples",
+        "label": "Couples",
+        "shortLabel": "Couples"
     },
     {
         "id": "relationships",
         "label": "Relationships",
-        "shortLabel": "Relationships"
+        "shortLabel": "Family & Love"
     },
     {
-        "id": "friendship",
-        "label": "Friendship",
-        "shortLabel": "Friendship"
+        "id": "debates",
+        "label": "Pick a Side",
+        "shortLabel": "Pick a Side"
     },
     {
-        "id": "music",
-        "label": "Music & Audio",
-        "shortLabel": "Music"
+        "id": "politics",
+        "label": "City & Life",
+        "shortLabel": "City & Life"
     },
     {
-        "id": "food",
-        "label": "Food & Cooking",
-        "shortLabel": "Food"
+        "id": "mindset",
+        "label": "Happy Habits",
+        "shortLabel": "Habits"
     },
     {
         "id": "tech",
@@ -83,11 +98,6 @@
         "shortLabel": "Work"
     },
     {
-        "id": "mindset",
-        "label": "Mindset & Growth",
-        "shortLabel": "Mindset"
-    },
-    {
         "id": "nature",
         "label": "Nature & Outdoors",
         "shortLabel": "Nature"
@@ -96,11 +106,6 @@
         "id": "sports",
         "label": "Sports & Fitness",
         "shortLabel": "Sports"
-    },
-    {
-        "id": "wouldyourather",
-        "label": "Would You Rather",
-        "shortLabel": "Would You Rather"
     },
     {
         "id": "dreams",
@@ -112,12 +117,12 @@
   const CATEGORY_MAP = {
     "warmup": "Warm-Up",
     "culture": "Culture & Travel",
-    "debates": "Opinions & Debates",
+    "debates": "Pick a Side",
     "storytime": "Storytime",
     "movies": "Movies & TV",
     "games": "Games & Play",
     "hobbies": "Hobbies & Crafts",
-    "politics": "Politics & Society",
+    "politics": "City & Life",
     "relationships": "Relationships",
     "friendship": "Friendship",
     "music": "Music & Audio",
@@ -125,11 +130,12 @@
     "tech": "Tech & Future",
     "books": "Books & Reading",
     "career": "Work & Learning",
-    "mindset": "Mindset & Growth",
+    "mindset": "Happy Habits",
     "nature": "Nature & Outdoors",
     "sports": "Sports & Fitness",
     "wouldyourather": "Would You Rather",
-    "dreams": "Dreams & Bucket List"
+    "dreams": "Dreams & Bucket List",
+    "couples": "Couples"
 };
 
   const MOODS = [
@@ -14190,6 +14196,706 @@
         "mood": "deep",
         "level": "advanced",
         "text": "What makes a dream worth working for, even if it takes many small steps?"
+    },
+    {
+        "id": "cp-001",
+        "category": "couples",
+        "mood": "fun",
+        "level": "beginner",
+        "text": "Pizza night or fancy dinner for a date?"
+    },
+    {
+        "id": "cp-002",
+        "category": "couples",
+        "mood": "fun",
+        "level": "beginner",
+        "text": "Movie date or walk in the park date?"
+    },
+    {
+        "id": "cp-003",
+        "category": "couples",
+        "mood": "fun",
+        "level": "beginner",
+        "text": "Who should text first after a fun date?"
+    },
+    {
+        "id": "cp-004",
+        "category": "couples",
+        "mood": "fun",
+        "level": "beginner",
+        "text": "Cute nickname or real name for a partner?"
+    },
+    {
+        "id": "cp-005",
+        "category": "couples",
+        "mood": "fun",
+        "level": "beginner",
+        "text": "Matching shirts as a couple, yes or no?"
+    },
+    {
+        "id": "cp-006",
+        "category": "couples",
+        "mood": "fun",
+        "level": "beginner",
+        "text": "Do you like holding hands in public?"
+    },
+    {
+        "id": "cp-007",
+        "category": "couples",
+        "mood": "fun",
+        "level": "beginner",
+        "text": "Sweet text messages or funny voice notes?"
+    },
+    {
+        "id": "cp-008",
+        "category": "couples",
+        "mood": "fun",
+        "level": "beginner",
+        "text": "Flowers or chocolates as a cute gift?"
+    },
+    {
+        "id": "cp-009",
+        "category": "couples",
+        "mood": "fun",
+        "level": "beginner",
+        "text": "Morning coffee date or late ice cream date?"
+    },
+    {
+        "id": "cp-010",
+        "category": "couples",
+        "mood": "fun",
+        "level": "beginner",
+        "text": "From 1 to 10, how romantic are you?"
+    },
+    {
+        "id": "cp-011",
+        "category": "couples",
+        "mood": "fun",
+        "level": "beginner",
+        "text": "From 1 to 10, how fast do you reply?"
+    },
+    {
+        "id": "cp-012",
+        "category": "couples",
+        "mood": "fun",
+        "level": "beginner",
+        "text": "Do you remember small dates like first meeting?"
+    },
+    {
+        "id": "cp-013",
+        "category": "couples",
+        "mood": "fun",
+        "level": "beginner",
+        "text": "Funny partner or super quiet partner? Why?"
+    },
+    {
+        "id": "cp-014",
+        "category": "couples",
+        "mood": "fun",
+        "level": "beginner",
+        "text": "What is your favorite cute date idea?"
+    },
+    {
+        "id": "cp-015",
+        "category": "couples",
+        "mood": "fun",
+        "level": "beginner",
+        "text": "Long phone call or quick video call?"
+    },
+    {
+        "id": "cp-016",
+        "category": "couples",
+        "mood": "fun",
+        "level": "beginner",
+        "text": "Would you sing a love song for your partner?"
+    },
+    {
+        "id": "cp-017",
+        "category": "couples",
+        "mood": "fun",
+        "level": "beginner",
+        "text": "Ice cream cone or sharing one big dessert?"
+    },
+    {
+        "id": "cp-018",
+        "category": "couples",
+        "mood": "fun",
+        "level": "intermediate",
+        "text": "Would you rather have a surprise picnic or a surprise movie night?"
+    },
+    {
+        "id": "cp-019",
+        "category": "couples",
+        "mood": "fun",
+        "level": "intermediate",
+        "text": "Would you rather cook dinner together or try a new street food place?"
+    },
+    {
+        "id": "cp-020",
+        "category": "couples",
+        "mood": "fun",
+        "level": "intermediate",
+        "text": "What do you do when your partner takes too long to get ready?"
+    },
+    {
+        "id": "cp-021",
+        "category": "couples",
+        "mood": "fun",
+        "level": "intermediate",
+        "text": "What do you do if you forget your partner's birthday or special day?"
+    },
+    {
+        "id": "cp-022",
+        "category": "couples",
+        "mood": "fun",
+        "level": "intermediate",
+        "text": "Would you rather wear matching pajamas at home or matching hats outside?"
+    },
+    {
+        "id": "cp-023",
+        "category": "couples",
+        "mood": "fun",
+        "level": "intermediate",
+        "text": "What is the funniest gift a boyfriend or girlfriend could ever give you?"
+    },
+    {
+        "id": "cp-024",
+        "category": "couples",
+        "mood": "fun",
+        "level": "intermediate",
+        "text": "How do couples usually celebrate Valentine's Day in your country?"
+    },
+    {
+        "id": "cp-025",
+        "category": "couples",
+        "mood": "fun",
+        "level": "intermediate",
+        "text": "What would you cook to impress a new boyfriend or girlfriend?"
+    },
+    {
+        "id": "cp-026",
+        "category": "couples",
+        "mood": "fun",
+        "level": "intermediate",
+        "text": "From 1 to 10, how good are you at taking couple photos?"
+    },
+    {
+        "id": "cp-027",
+        "category": "couples",
+        "mood": "fun",
+        "level": "intermediate",
+        "text": "Do you think couples should share food from the same plate? Why?"
+    },
+    {
+        "id": "cp-028",
+        "category": "couples",
+        "mood": "fun",
+        "level": "intermediate",
+        "text": "Would you rather go dancing on a date or play video games together?"
+    },
+    {
+        "id": "cp-029",
+        "category": "couples",
+        "mood": "fun",
+        "level": "intermediate",
+        "text": "What funny rule would you make for your next date night?"
+    },
+    {
+        "id": "cp-030",
+        "category": "couples",
+        "mood": "fun",
+        "level": "advanced",
+        "text": "If you had 50 dollars for a fun surprise date, what would you plan?"
+    },
+    {
+        "id": "cp-031",
+        "category": "couples",
+        "mood": "fun",
+        "level": "advanced",
+        "text": "What is a silly habit couples do that always makes other people smile?"
+    },
+    {
+        "id": "cp-032",
+        "category": "couples",
+        "mood": "fun",
+        "level": "advanced",
+        "text": "If you and a partner starred in a funny movie, what would happen?"
+    },
+    {
+        "id": "cp-033",
+        "category": "couples",
+        "mood": "fun",
+        "level": "advanced",
+        "text": "Why do small jokes between a boyfriend and girlfriend make love feel stronger?"
+    },
+    {
+        "id": "cp-034",
+        "category": "couples",
+        "mood": "fun",
+        "level": "advanced",
+        "text": "If your partner picked your clothes for one whole day, would you wear them?"
+    },
+    {
+        "id": "cp-035",
+        "category": "couples",
+        "mood": "chill",
+        "level": "beginner",
+        "text": "Beach trip or mountain trip with a partner?"
+    },
+    {
+        "id": "cp-036",
+        "category": "couples",
+        "mood": "chill",
+        "level": "beginner",
+        "text": "Stay home together or go out on weekends?"
+    },
+    {
+        "id": "cp-037",
+        "category": "couples",
+        "mood": "chill",
+        "level": "beginner",
+        "text": "Good morning text or good night text?"
+    },
+    {
+        "id": "cp-038",
+        "category": "couples",
+        "mood": "chill",
+        "level": "beginner",
+        "text": "Do you like slow walks at sunset?"
+    },
+    {
+        "id": "cp-039",
+        "category": "couples",
+        "mood": "chill",
+        "level": "beginner",
+        "text": "Cooking together or ordering food at home?"
+    },
+    {
+        "id": "cp-040",
+        "category": "couples",
+        "mood": "chill",
+        "level": "beginner",
+        "text": "Long hugs or sweet words? Which feels better?"
+    },
+    {
+        "id": "cp-041",
+        "category": "couples",
+        "mood": "chill",
+        "level": "beginner",
+        "text": "What is a nice song for a couple?"
+    },
+    {
+        "id": "cp-042",
+        "category": "couples",
+        "mood": "chill",
+        "level": "beginner",
+        "text": "Do you like quiet rainy days together?"
+    },
+    {
+        "id": "cp-043",
+        "category": "couples",
+        "mood": "chill",
+        "level": "beginner",
+        "text": "From 1 to 10, how important is texting every day?"
+    },
+    {
+        "id": "cp-044",
+        "category": "couples",
+        "mood": "chill",
+        "level": "beginner",
+        "text": "Written love letter or phone message? Why?"
+    },
+    {
+        "id": "cp-045",
+        "category": "couples",
+        "mood": "chill",
+        "level": "beginner",
+        "text": "Do you like sharing headphones with a partner?"
+    },
+    {
+        "id": "cp-046",
+        "category": "couples",
+        "mood": "chill",
+        "level": "beginner",
+        "text": "What is your favorite place for a calm date?"
+    },
+    {
+        "id": "cp-047",
+        "category": "couples",
+        "mood": "chill",
+        "level": "beginner",
+        "text": "Early bird partner or night owl partner?"
+    },
+    {
+        "id": "cp-048",
+        "category": "couples",
+        "mood": "chill",
+        "level": "beginner",
+        "text": "Do you like watching the stars with someone?"
+    },
+    {
+        "id": "cp-049",
+        "category": "couples",
+        "mood": "chill",
+        "level": "beginner",
+        "text": "Coffee shop date or bookstore date? Why?"
+    },
+    {
+        "id": "cp-050",
+        "category": "couples",
+        "mood": "chill",
+        "level": "beginner",
+        "text": "Do you keep old photos with people you love?"
+    },
+    {
+        "id": "cp-051",
+        "category": "couples",
+        "mood": "chill",
+        "level": "beginner",
+        "text": "What color flowers do you like most?"
+    },
+    {
+        "id": "cp-052",
+        "category": "couples",
+        "mood": "chill",
+        "level": "intermediate",
+        "text": "Would you rather take a long train ride or a quiet road trip together?"
+    },
+    {
+        "id": "cp-053",
+        "category": "couples",
+        "mood": "chill",
+        "level": "intermediate",
+        "text": "What simple weekend morning with a partner sounds peaceful and happy to you?"
+    },
+    {
+        "id": "cp-054",
+        "category": "couples",
+        "mood": "chill",
+        "level": "intermediate",
+        "text": "In your country, where do young couples usually like to hang out?"
+    },
+    {
+        "id": "cp-055",
+        "category": "couples",
+        "mood": "chill",
+        "level": "intermediate",
+        "text": "How much time each week do you like spending with a partner?"
+    },
+    {
+        "id": "cp-056",
+        "category": "couples",
+        "mood": "chill",
+        "level": "intermediate",
+        "text": "What is a sweet small thing someone did that made your day better?"
+    },
+    {
+        "id": "cp-057",
+        "category": "couples",
+        "mood": "chill",
+        "level": "intermediate",
+        "text": "Do you think opposites attract, or is being similar easier for couples?"
+    },
+    {
+        "id": "cp-058",
+        "category": "couples",
+        "mood": "chill",
+        "level": "intermediate",
+        "text": "If you could visit any romantic city tomorrow, which city would you pick?"
+    },
+    {
+        "id": "cp-059",
+        "category": "couples",
+        "mood": "chill",
+        "level": "intermediate",
+        "text": "What do you do when you and your partner cannot pick a movie?"
+    },
+    {
+        "id": "cp-060",
+        "category": "couples",
+        "mood": "chill",
+        "level": "intermediate",
+        "text": "From 1 to 10, how comfortable are you meeting a partner's parents?"
+    },
+    {
+        "id": "cp-061",
+        "category": "couples",
+        "mood": "chill",
+        "level": "intermediate",
+        "text": "Would you rather get a handwritten card or a warm home-cooked meal?"
+    },
+    {
+        "id": "cp-062",
+        "category": "couples",
+        "mood": "chill",
+        "level": "intermediate",
+        "text": "What everyday chore becomes more fun when you do it with a partner?"
+    },
+    {
+        "id": "cp-063",
+        "category": "couples",
+        "mood": "chill",
+        "level": "advanced",
+        "text": "If you had one free Sunday with someone you love, how would you spend it?"
+    },
+    {
+        "id": "cp-064",
+        "category": "couples",
+        "mood": "chill",
+        "level": "advanced",
+        "text": "What small daily habit helps a boyfriend and girlfriend stay close and happy?"
+    },
+    {
+        "id": "cp-065",
+        "category": "couples",
+        "mood": "chill",
+        "level": "advanced",
+        "text": "How do couples in your country usually introduce a partner to their family?"
+    },
+    {
+        "id": "cp-066",
+        "category": "couples",
+        "mood": "chill",
+        "level": "advanced",
+        "text": "Do you think couples should have separate hobbies and friends too? Why?"
+    },
+    {
+        "id": "cp-067",
+        "category": "couples",
+        "mood": "chill",
+        "level": "advanced",
+        "text": "What makes a simple first date feel relaxed and easy to enjoy?"
+    },
+    {
+        "id": "cp-068",
+        "category": "couples",
+        "mood": "deep",
+        "level": "beginner",
+        "text": "Trust or humor? Which matters more in love?"
+    },
+    {
+        "id": "cp-069",
+        "category": "couples",
+        "mood": "deep",
+        "level": "beginner",
+        "text": "Is being kind the best thing in a partner?"
+    },
+    {
+        "id": "cp-070",
+        "category": "couples",
+        "mood": "deep",
+        "level": "beginner",
+        "text": "Should partners say sorry first after a fight?"
+    },
+    {
+        "id": "cp-071",
+        "category": "couples",
+        "mood": "deep",
+        "level": "beginner",
+        "text": "Do you believe in love at first sight?"
+    },
+    {
+        "id": "cp-072",
+        "category": "couples",
+        "mood": "deep",
+        "level": "beginner",
+        "text": "From 1 to 10, how important is honesty?"
+    },
+    {
+        "id": "cp-073",
+        "category": "couples",
+        "mood": "deep",
+        "level": "beginner",
+        "text": "From 1 to 10, how patient are you?"
+    },
+    {
+        "id": "cp-074",
+        "category": "couples",
+        "mood": "deep",
+        "level": "beginner",
+        "text": "What makes you feel loved the most?"
+    },
+    {
+        "id": "cp-075",
+        "category": "couples",
+        "mood": "deep",
+        "level": "beginner",
+        "text": "Should couples be best friends first? Why?"
+    },
+    {
+        "id": "cp-076",
+        "category": "couples",
+        "mood": "deep",
+        "level": "beginner",
+        "text": "Is long distance love hard for you?"
+    },
+    {
+        "id": "cp-077",
+        "category": "couples",
+        "mood": "deep",
+        "level": "beginner",
+        "text": "What is one kind thing every partner should do?"
+    },
+    {
+        "id": "cp-078",
+        "category": "couples",
+        "mood": "deep",
+        "level": "beginner",
+        "text": "Talking it out or taking quiet time first?"
+    },
+    {
+        "id": "cp-079",
+        "category": "couples",
+        "mood": "deep",
+        "level": "beginner",
+        "text": "Does a good partner listen more than talk?"
+    },
+    {
+        "id": "cp-080",
+        "category": "couples",
+        "mood": "deep",
+        "level": "beginner",
+        "text": "Are small gifts or time together more meaningful?"
+    },
+    {
+        "id": "cp-081",
+        "category": "couples",
+        "mood": "deep",
+        "level": "beginner",
+        "text": "What makes a couple look truly happy?"
+    },
+    {
+        "id": "cp-082",
+        "category": "couples",
+        "mood": "deep",
+        "level": "beginner",
+        "text": "Would you tell your partner when you feel sad?"
+    },
+    {
+        "id": "cp-083",
+        "category": "couples",
+        "mood": "deep",
+        "level": "beginner",
+        "text": "Do you think everyone shows love in a different way?"
+    },
+    {
+        "id": "cp-084",
+        "category": "couples",
+        "mood": "deep",
+        "level": "intermediate",
+        "text": "What is the most important promise a boyfriend and girlfriend should keep?"
+    },
+    {
+        "id": "cp-085",
+        "category": "couples",
+        "mood": "deep",
+        "level": "intermediate",
+        "text": "How do you show someone you care without saying the words I love you?"
+    },
+    {
+        "id": "cp-086",
+        "category": "couples",
+        "mood": "deep",
+        "level": "intermediate",
+        "text": "Would you rather have a partner who always listens or always makes you laugh?"
+    },
+    {
+        "id": "cp-087",
+        "category": "couples",
+        "mood": "deep",
+        "level": "intermediate",
+        "text": "What lesson about love did you learn from your parents or grandparents?"
+    },
+    {
+        "id": "cp-088",
+        "category": "couples",
+        "mood": "deep",
+        "level": "intermediate",
+        "text": "When a couple disagrees, what is the calmest way to solve it together?"
+    },
+    {
+        "id": "cp-089",
+        "category": "couples",
+        "mood": "deep",
+        "level": "intermediate",
+        "text": "Do you think sharing the same future goals matters a lot in love?"
+    },
+    {
+        "id": "cp-090",
+        "category": "couples",
+        "mood": "deep",
+        "level": "intermediate",
+        "text": "What is one small sign that shows someone will be a kind partner?"
+    },
+    {
+        "id": "cp-091",
+        "category": "couples",
+        "mood": "deep",
+        "level": "intermediate",
+        "text": "If your partner moved to another city for work, would you move too?"
+    },
+    {
+        "id": "cp-092",
+        "category": "couples",
+        "mood": "deep",
+        "level": "intermediate",
+        "text": "In your country, what advice do older people give to young couples?"
+    },
+    {
+        "id": "cp-093",
+        "category": "couples",
+        "mood": "deep",
+        "level": "intermediate",
+        "text": "From 1 to 10, how easy is it for you to say how you feel?"
+    },
+    {
+        "id": "cp-094",
+        "category": "couples",
+        "mood": "deep",
+        "level": "intermediate",
+        "text": "What is one happy memory with someone special that you will always keep?"
+    },
+    {
+        "id": "cp-095",
+        "category": "couples",
+        "mood": "deep",
+        "level": "intermediate",
+        "text": "Do you think couples grow closer by traveling together or living quietly?"
+    },
+    {
+        "id": "cp-096",
+        "category": "couples",
+        "mood": "deep",
+        "level": "advanced",
+        "text": "What small daily effort makes a boyfriend and girlfriend feel safe and respected?"
+    },
+    {
+        "id": "cp-097",
+        "category": "couples",
+        "mood": "deep",
+        "level": "advanced",
+        "text": "If you could give one piece of love advice to your younger self, what is it?"
+    },
+    {
+        "id": "cp-098",
+        "category": "couples",
+        "mood": "deep",
+        "level": "advanced",
+        "text": "How do you know when someone truly cares about your dreams and feelings?"
+    },
+    {
+        "id": "cp-099",
+        "category": "couples",
+        "mood": "deep",
+        "level": "advanced",
+        "text": "Why do honest talks about small problems help couples avoid big fights later?"
+    },
+    {
+        "id": "cp-100",
+        "category": "couples",
+        "mood": "deep",
+        "level": "advanced",
+        "text": "What kind of life do you hope to build someday with someone you love?"
     }
 ];
 
