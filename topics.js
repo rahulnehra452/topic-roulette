@@ -195,14001 +195,14001 @@
         "id": "wu-001",
         "category": "warmup",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you had to give a 10-minute TED talk on something completely silly with zero prep, what would your topic be?"
+        "level": "beginner",
+        "text": "Do you like dogs or cats more? Why?"
     },
     {
         "id": "wu-002",
         "category": "warmup",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If your mood right now were a weather forecast, what would it be?"
+        "level": "beginner",
+        "text": "Coffee, tea, or hot chocolate today?"
     },
     {
         "id": "wu-003",
         "category": "warmup",
         "mood": "fun",
         "level": "beginner",
-        "text": "What is the funniest thing a pet, kid, or stranger has done near you recently?"
+        "text": "What is your favorite snack to eat at night?"
     },
     {
         "id": "wu-004",
         "category": "warmup",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could add one absurd rule to every coffee shop on Earth, what would it be?"
+        "level": "beginner",
+        "text": "What is your favorite funny animal?"
     },
     {
         "id": "wu-005",
         "category": "warmup",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a tiny, harmless superpower you would use purely for daily convenience?"
+        "level": "beginner",
+        "text": "Would you rather have a talking cat or a talking dog?"
     },
     {
         "id": "wu-006",
         "category": "warmup",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you had to replace your alarm clock sound with someone yelling one encouraging sentence, what would they say?"
+        "level": "beginner",
+        "text": "Would you rather jump super high or run super fast?"
     },
     {
         "id": "wu-007",
         "category": "warmup",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a food combination you secretly love that makes other people raise an eyebrow?"
+        "level": "beginner",
+        "text": "Do you sing in the shower? Why or why not?"
     },
     {
         "id": "wu-008",
         "category": "warmup",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If your life had a background laugh track or dramatic movie score, which would fit this week better?"
+        "level": "beginner",
+        "text": "Do you talk to pets when you see them?"
     },
     {
         "id": "wu-009",
         "category": "warmup",
         "mood": "fun",
         "level": "beginner",
-        "text": "What is the weirdest object currently within arm's reach of you?"
+        "text": "What is one funny word in your language?"
     },
     {
         "id": "wu-010",
         "category": "warmup",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could teleport anywhere for lunch today and teleport right back, where are you eating?"
+        "level": "beginner",
+        "text": "What cartoon did you love as a kid?"
     },
     {
         "id": "wu-011",
         "category": "warmup",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a word in English or your own language that just sounds funny to say out loud?"
+        "level": "beginner",
+        "text": "What superpower do you want for one day?"
     },
     {
         "id": "wu-012",
         "category": "warmup",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you had to survive a week using only three emojis or hand gestures, which three?"
+        "level": "beginner",
+        "text": "If you found 50 dollars, what snack would you buy?"
     },
     {
         "id": "wu-013",
         "category": "warmup",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a childhood belief you held for way too long that still makes you laugh?"
+        "level": "beginner",
+        "text": "What do you do when your phone hits 1 percent?"
     },
     {
         "id": "wu-014",
         "category": "warmup",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you opened a tiny corner shop that sold only one weirdly specific item, what would it be?"
+        "level": "beginner",
+        "text": "What happens when you forget someone's name?"
     },
     {
         "id": "wu-015",
         "category": "warmup",
         "mood": "fun",
         "level": "beginner",
-        "text": "What is a dance move you only do when nobody is watching?"
+        "text": "From 1 to 10, how good are you at cooking?"
     },
     {
         "id": "wu-016",
         "category": "warmup",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could swap voices with any cartoon character for 24 hours, who would you pick?"
+        "level": "beginner",
+        "text": "From 1 to 10, how funny are you today?"
     },
     {
         "id": "wu-017",
         "category": "warmup",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is the most dramatic reaction you have ever had to a tiny inconvenience?"
+        "level": "beginner",
+        "text": "Do you eat breakfast fast or slow every morning?"
     },
     {
         "id": "wu-018",
         "category": "warmup",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you had to rename Monday to make it sound exciting, what would you call it?"
+        "text": "Would you rather have a pet monkey or a talking parrot at home?"
     },
     {
         "id": "wu-019",
         "category": "warmup",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is a silly talent you have that has zero practical use?"
+        "level": "intermediate",
+        "text": "Would you rather wear bright orange shoes or a giant hat every day?"
     },
     {
         "id": "wu-020",
         "category": "warmup",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If an alien landed in your kitchen and asked what humans do for fun, what would you show them?"
+        "level": "intermediate",
+        "text": "What silly habit do you have when nobody is watching you?"
     },
     {
         "id": "wu-021",
         "category": "warmup",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is the strangest dream you remember having recently?"
+        "text": "What is one popular snack from your country everyone should try once?"
     },
     {
         "id": "wu-022",
         "category": "warmup",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could make one chore—like folding laundry or washing dishes—instantaneous with a finger snap, which one?"
+        "level": "intermediate",
+        "text": "If a funny movie was made about your week, what happens in it?"
     },
     {
         "id": "wu-023",
         "category": "warmup",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is a movie or show you can quote way too accurately?"
+        "level": "intermediate",
+        "text": "What do you usually do when you wave at the wrong person?"
     },
     {
         "id": "wu-024",
         "category": "warmup",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you had to wear one ridiculous hat everywhere for a month for a free vacation, what hat?"
+        "text": "What do you do when you walk into a room and forget why?"
     },
     {
         "id": "wu-025",
         "category": "warmup",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a snack you could eat an embarrassing amount of in one sitting?"
+        "text": "From 1 to 10, how lucky are you in small everyday games?"
     },
     {
         "id": "wu-026",
         "category": "warmup",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could invent a new holiday next Tuesday, what would we celebrate?"
+        "text": "From 1 to 10, how good is your dancing in the kitchen?"
     },
     {
         "id": "wu-027",
         "category": "warmup",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is the funniest autocorrect or typo you have ever sent?"
+        "level": "intermediate",
+        "text": "Do you prefer texting with short words or sending long voice notes?"
     },
     {
         "id": "wu-028",
         "category": "warmup",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you were a friendly ghost haunting a cozy cafe, what harmless prank would you pull?"
+        "text": "What toy or silly game made your friends laugh when you were young?"
     },
     {
         "id": "wu-029",
         "category": "warmup",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a song that forces you to tap your foot even when you are trying to stay serious?"
+        "level": "intermediate",
+        "text": "Do you think animals can understand what humans say? Why or why not?"
     },
     {
         "id": "wu-030",
         "category": "warmup",
         "mood": "fun",
         "level": "advanced",
-        "text": "If you could shrink any wild animal to the size of a housecat as a friendly pet, which animal?"
+        "text": "If you could invite three famous people to a fun dinner party, who comes?"
     },
     {
         "id": "wu-031",
         "category": "warmup",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is a game show you genuinely think you could win?"
+        "level": "advanced",
+        "text": "What is the funniest trend from your country that confuses visitors from other places?"
     },
     {
         "id": "wu-032",
         "category": "warmup",
         "mood": "fun",
-        "level": "beginner",
-        "text": "If your shoes could talk, what would they complain about most?"
+        "level": "advanced",
+        "text": "If you had to teach a class about one fun hobby, what would it be?"
     },
     {
         "id": "wu-033",
         "category": "warmup",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is the most random fact taking up space in your brain?"
+        "level": "advanced",
+        "text": "What small everyday problem always makes you laugh even when it is a little annoying?"
     },
     {
         "id": "wu-034",
         "category": "warmup",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could pick a theme song that plays every time you walk through a door, what plays?"
+        "level": "advanced",
+        "text": "Would you rather wake up knowing every language or knowing how to play every instrument?"
     },
     {
         "id": "wu-035",
         "category": "warmup",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a small, everyday ritual that reliably puts you in a good mood?"
+        "level": "beginner",
+        "text": "Morning sun or quiet night sky? Which do you like?"
     },
     {
         "id": "wu-036",
         "category": "warmup",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Describe your ideal Sunday morning in three simple details."
+        "level": "beginner",
+        "text": "Do you like the beach or the mountains more?"
     },
     {
         "id": "wu-037",
         "category": "warmup",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is your favorite drink to order at a cafe or make at home?"
+        "text": "What is your favorite time of the day?"
     },
     {
         "id": "wu-038",
         "category": "warmup",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer rainy days indoors or bright sunny days outside?"
+        "text": "What is your favorite color to wear at home?"
     },
     {
         "id": "wu-039",
         "category": "warmup",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a sound from nature or city life that you find surprisingly comforting?"
+        "level": "beginner",
+        "text": "What is the first thing you do every morning?"
     },
     {
         "id": "wu-040",
         "category": "warmup",
         "mood": "chill",
         "level": "beginner",
-        "text": "Are you more of an early-morning person or a late-night thinker?"
+        "text": "How do you relax after a long day?"
     },
     {
         "id": "wu-041",
         "category": "warmup",
         "mood": "chill",
         "level": "beginner",
-        "text": "What kind of music do you put on when you want to relax or focus?"
+        "text": "Do you open your curtains right after you wake up?"
     },
     {
         "id": "wu-042",
         "category": "warmup",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a simple meal you know how to cook that always tastes like home?"
+        "text": "Do you like rainy days? Why or why not?"
     },
     {
         "id": "wu-043",
         "category": "warmup",
         "mood": "chill",
         "level": "beginner",
-        "text": "Which season of the year suits your personality best?"
+        "text": "Do you like quiet cafes or busy parks more?"
     },
     {
         "id": "wu-044",
         "category": "warmup",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer sitting by the window or the aisle when traveling?"
+        "text": "What is a nice smell in your country?"
     },
     {
         "id": "wu-045",
         "category": "warmup",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is the most comfortable piece of clothing you own?"
+        "text": "What weather do you enjoy most on Sundays?"
     },
     {
         "id": "wu-046",
         "category": "warmup",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer starting your day with a hot drink or a cold drink?"
+        "text": "Window seat or middle seat on a bus or plane?"
     },
     {
         "id": "wu-047",
         "category": "warmup",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a local spot in your neighborhood where you always feel relaxed?"
+        "text": "What game did you enjoy quietly as a child?"
     },
     {
         "id": "wu-048",
         "category": "warmup",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer working in silence or with soft background noise?"
+        "text": "Where do you want to sleep on your next holiday?"
     },
     {
         "id": "wu-049",
         "category": "warmup",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is your favorite time of day and why?"
+        "text": "From 1 to 10, how calm is your room today?"
     },
     {
         "id": "wu-050",
         "category": "warmup",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer sweet snacks, salty snacks, or fresh fruit?"
+        "text": "From 1 to 10, how much do you love weekends?"
     },
     {
         "id": "wu-051",
         "category": "warmup",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a cozy smell—like fresh bread, rain, or coffee—that you love?"
+        "text": "What music do you play while cleaning your room?"
     },
     {
         "id": "wu-052",
         "category": "warmup",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer handwritten notes or quick digital messages?"
+        "level": "intermediate",
+        "text": "What is your favorite meal to cook when you want something warm and easy?"
     },
     {
         "id": "wu-053",
         "category": "warmup",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a book, show, or podcast you enjoy unwinding with before bed?"
+        "level": "intermediate",
+        "text": "What do you usually do during your free hour after dinner?"
     },
     {
         "id": "wu-054",
         "category": "warmup",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Are you more drawn to the ocean, the mountains, the forest, or the city?"
+        "text": "Would you rather live near a quiet lake or in a green forest?"
     },
     {
         "id": "wu-055",
         "category": "warmup",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a small change in your routine that made mornings feel smoother?"
+        "level": "intermediate",
+        "text": "Do you enjoy taking long walks without looking at your phone? Why?"
     },
     {
         "id": "wu-056",
         "category": "warmup",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer sunrise views or sunset views?"
+        "level": "intermediate",
+        "text": "How do people in your city usually relax on a sunny weekend?"
     },
     {
         "id": "wu-057",
         "category": "warmup",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a hobby or activity you do purely to slow down?"
+        "level": "intermediate",
+        "text": "What simple sound makes you feel peaceful when you hear it outside?"
     },
     {
         "id": "wu-058",
         "category": "warmup",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you like having a detailed weekend plan or keeping it completely open?"
+        "level": "intermediate",
+        "text": "If you could have a slow free day tomorrow, how would you spend it?"
     },
     {
         "id": "wu-059",
         "category": "warmup",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is something simple in your room or workspace that makes it feel cozy?"
+        "text": "What do you do when you wake up early on a day off?"
     },
     {
         "id": "wu-060",
         "category": "warmup",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer podcasts, audiobooks, or music while commuting or walking?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how much do you enjoy staying home on Friday night?"
     },
     {
         "id": "wu-061",
         "category": "warmup",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a fruit you look forward to when it is in season?"
+        "level": "intermediate",
+        "text": "What childhood smell or food still makes you feel calm right away?"
     },
     {
         "id": "wu-062",
         "category": "warmup",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy dressing up for occasions or keeping things casual?"
+        "level": "intermediate",
+        "text": "Do you prefer hot summer evenings or cool autumn mornings? Why?"
     },
     {
         "id": "wu-063",
         "category": "warmup",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a movie or series you have rewatched just for comfort?"
+        "level": "advanced",
+        "text": "What small part of your daily life brings you the most peace right now?"
     },
     {
         "id": "wu-064",
         "category": "warmup",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer long weekend trips or staying home to recharge?"
+        "level": "advanced",
+        "text": "How do you help your mind slow down after a busy week of work or study?"
     },
     {
         "id": "wu-065",
         "category": "warmup",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a quiet evening activity that never involves a screen?"
+        "level": "advanced",
+        "text": "If you could build a cozy reading corner anywhere, what would you put inside it?"
     },
     {
         "id": "wu-066",
         "category": "warmup",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you like trying new items on a menu or sticking to your favorite?"
+        "level": "advanced",
+        "text": "What quiet place in your hometown do you like showing to friends who visit?"
     },
     {
         "id": "wu-067",
         "category": "warmup",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is one small thing you are looking forward to this week?"
+        "level": "advanced",
+        "text": "Would you rather have one extra hour to sleep or one extra hour outside each day?"
     },
     {
         "id": "wu-068",
         "category": "warmup",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a piece of advice you heard years ago that still guides how you live?"
+        "level": "beginner",
+        "text": "Who makes you smile the most in your life?"
     },
     {
         "id": "wu-069",
         "category": "warmup",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is one thing you would tell your younger self from five years ago?"
+        "level": "beginner",
+        "text": "What is one kind thing someone did for you?"
     },
     {
         "id": "wu-070",
         "category": "warmup",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a small act of kindness from a stranger that stayed with you?"
+        "level": "beginner",
+        "text": "Are you a better listener or a better talker?"
     },
     {
         "id": "wu-071",
         "category": "warmup",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you could revisit one year of your life just to observe it for a day, which year?"
+        "level": "beginner",
+        "text": "Do you make new friends fast or slowly? Why?"
     },
     {
         "id": "wu-072",
         "category": "warmup",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a personal rule or principle you try to live by every day?"
+        "level": "beginner",
+        "text": "What is your favorite family day of the year?"
     },
     {
         "id": "wu-073",
         "category": "warmup",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is one word or phrase in your native language that captures a deep feeling?"
+        "level": "beginner",
+        "text": "What is a nice way to greet people in your country?"
     },
     {
         "id": "wu-074",
         "category": "warmup",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "How has learning another language changed the way you think or express yourself?"
+        "level": "beginner",
+        "text": "What teacher helped you a lot in school?"
     },
     {
         "id": "wu-075",
         "category": "warmup",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a mistake that ended up teaching you something priceless?"
+        "level": "beginner",
+        "text": "Who was your best friend when you were ten?"
     },
     {
         "id": "wu-076",
         "category": "warmup",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "When do you feel most like your true, unhurried self?"
+        "level": "beginner",
+        "text": "What is one small dream you have for this year?"
     },
     {
         "id": "wu-077",
         "category": "warmup",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is something you used to worry about constantly that barely bothers you now?"
+        "level": "beginner",
+        "text": "Would you rather give a gift or get a gift?"
     },
     {
         "id": "wu-078",
         "category": "warmup",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Who is someone who quietly shaped who you are today?"
+        "level": "beginner",
+        "text": "Do you call your family every week? Why or why not?"
     },
     {
         "id": "wu-079",
         "category": "warmup",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a small thing people do that immediately makes you feel genuinely welcome?"
+        "level": "beginner",
+        "text": "What makes you feel at home in a new room?"
     },
     {
         "id": "wu-080",
         "category": "warmup",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What does a 'well-spent day' look like to you at this stage of your life?"
+        "level": "beginner",
+        "text": "From 1 to 10, how kind are you to strangers?"
     },
     {
         "id": "wu-081",
         "category": "warmup",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a skill or habit you picked up recently that changed your confidence?"
+        "level": "beginner",
+        "text": "From 1 to 10, how easy is saying sorry?"
     },
     {
         "id": "wu-082",
         "category": "warmup",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is one thing you are deeply grateful for this month?"
+        "level": "beginner",
+        "text": "What do you say when a friend feels sad?"
     },
     {
         "id": "wu-083",
         "category": "warmup",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you usually tell the difference between being tired and needing a real change?"
+        "level": "beginner",
+        "text": "What good habit are you proud of right now?"
     },
     {
         "id": "wu-084",
         "category": "warmup",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a question you love asking people when you want to get past small talk?"
+        "level": "intermediate",
+        "text": "What is one quality you really like in a close friend?"
     },
     {
         "id": "wu-085",
         "category": "warmup",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is something you changed your mind about over the last few years?"
+        "text": "What kind lesson did your parents or grandparents teach you as a child?"
     },
     {
         "id": "wu-086",
         "category": "warmup",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What kind of environment brings out the best version of you?"
+        "text": "What is something nice about your hometown that people always remember?"
     },
     {
         "id": "wu-087",
         "category": "warmup",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you could master one mindset habit—like patience or focus—overnight, which one?"
+        "level": "intermediate",
+        "text": "Would you rather be remembered for being very kind or very smart?"
     },
     {
         "id": "wu-088",
         "category": "warmup",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is a memory that always restores your optimism when life feels heavy?"
+        "text": "Do you think it is easy to meet kind strangers online? Why?"
     },
     {
         "id": "wu-089",
         "category": "warmup",
         "mood": "deep",
         "level": "intermediate",
-        "text": "How do you balance planning for the future with enjoying today?"
+        "text": "What small goal would make you feel proud six months from now?"
     },
     {
         "id": "wu-090",
         "category": "warmup",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a book, film, or conversation that shifted how you see the world?"
+        "level": "intermediate",
+        "text": "How do you usually cheer yourself up after making a silly mistake?"
     },
     {
         "id": "wu-091",
         "category": "warmup",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What does 'home' mean to you beyond a physical address?"
+        "text": "What is one thing from your week that you feel thankful for?"
     },
     {
         "id": "wu-092",
         "category": "warmup",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is a fear you pushed past that made you proud of yourself?"
+        "text": "From 1 to 10, how open are you when meeting new people?"
     },
     {
         "id": "wu-093",
         "category": "warmup",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What quality do you appreciate most in the people around you?"
+        "text": "Do you prefer one close friend or a big friend group?"
     },
     {
         "id": "wu-094",
         "category": "warmup",
         "mood": "deep",
         "level": "intermediate",
-        "text": "How do you keep curiosity alive as life gets busier?"
+        "text": "What happy memory from last year still warms your heart today?"
     },
     {
         "id": "wu-095",
         "category": "warmup",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is something simple that took you years to appreciate?"
+        "text": "Why do you enjoy practicing English with people from other countries?"
     },
     {
         "id": "wu-096",
         "category": "warmup",
         "mood": "deep",
         "level": "advanced",
-        "text": "If you could thank one person from your past who never knew how much they helped, who?"
+        "text": "What small habit could you start tomorrow that would make your everyday life happier?"
     },
     {
         "id": "wu-097",
         "category": "warmup",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a challenge you navigated that made you much more resilient?"
+        "level": "advanced",
+        "text": "How has learning another language changed the way you talk with new people?"
     },
     {
         "id": "wu-098",
         "category": "warmup",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "How do you define success for yourself today compared to five years ago?"
+        "level": "advanced",
+        "text": "If you could send one short note to yourself five years ago, what would it say?"
     },
     {
         "id": "wu-099",
         "category": "warmup",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is one hope you have for the next twelve months?"
+        "level": "advanced",
+        "text": "What makes a simple conversation with a stranger turn into a really warm memory?"
     },
     {
         "id": "wu-100",
         "category": "warmup",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What makes a conversation feel truly memorable to you?"
+        "level": "advanced",
+        "text": "Who in your life always listens carefully and makes you feel completely welcome?"
     },
     {
         "id": "ct-001",
         "category": "culture",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is the funniest mistranslation or bilingual sign you have ever seen while traveling?"
+        "level": "beginner",
+        "text": "Window seat or aisle seat on an airplane? Why?"
     },
     {
         "id": "ct-002",
         "category": "culture",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you had to pack a suitcase in five minutes for a mystery destination, what weird item still makes it in?"
+        "level": "beginner",
+        "text": "Big busy city or small beach town for holiday?"
     },
     {
         "id": "ct-003",
         "category": "culture",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a street food from your country that tourists always pronounce hilariously wrong?"
+        "level": "beginner",
+        "text": "What is your favorite street food from your country?"
     },
     {
         "id": "ct-004",
         "category": "culture",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If your hometown had an official mascot, what animal or object would it be?"
+        "level": "beginner",
+        "text": "What is your favorite holiday in the whole year?"
     },
     {
         "id": "ct-005",
         "category": "culture",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a gesture in one culture that means something completely different in another?"
+        "level": "beginner",
+        "text": "Would you rather ride a train or sail on a boat?"
     },
     {
         "id": "ct-006",
         "category": "culture",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could instantly drop into any street festival in the world tonight, where are you dancing?"
+        "level": "beginner",
+        "text": "Would you rather travel by fast train or big ship?"
     },
     {
         "id": "ct-007",
         "category": "culture",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is the strangest or most unexpected snack you tried in another country?"
+        "level": "beginner",
+        "text": "Do you like trying spicy food when you travel?"
     },
     {
         "id": "ct-008",
         "category": "culture",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you were designing a funny souvenir magnet for your city, what would it say?"
+        "level": "beginner",
+        "text": "Do you buy magnets when you visit new cities?"
     },
     {
         "id": "ct-009",
         "category": "culture",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Have you ever tried to order food using only hand gestures and ended up with a surprise dish?"
+        "level": "beginner",
+        "text": "What fun dance is popular in your country?"
     },
     {
         "id": "ct-010",
         "category": "culture",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a slang word from your country that makes zero sense when translated literally?"
+        "level": "beginner",
+        "text": "What was your best school trip as a child?"
     },
     {
         "id": "ct-011",
         "category": "culture",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could trade accents with someone from any English-speaking region for a day, which accent?"
+        "level": "beginner",
+        "text": "If you could fly anywhere tomorrow, where do you go?"
     },
     {
         "id": "ct-012",
         "category": "culture",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a traditional game or party activity played at family gatherings in your culture?"
+        "level": "beginner",
+        "text": "If you won a free hotel week, which city wins?"
     },
     {
         "id": "ct-013",
         "category": "culture",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If a movie crew filmed an action chase in your hometown, which street or landmark gets featured?"
+        "level": "beginner",
+        "text": "What do you do when you miss your bus abroad?"
     },
     {
         "id": "ct-014",
         "category": "culture",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is the most chaotic or unforgettable public transit ride you have ever had?"
+        "level": "beginner",
+        "text": "What happens when you pack too many shoes for travel?"
     },
     {
         "id": "ct-015",
         "category": "culture",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you had to pick one dish from your country to win an international food battle, what enters the ring?"
+        "level": "beginner",
+        "text": "From 1 to 10, how good is your map reading?"
     },
     {
         "id": "ct-016",
         "category": "culture",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a superstition or lucky habit from your culture that people still half-believe?"
+        "level": "beginner",
+        "text": "From 1 to 10, how heavy is your travel bag?"
     },
     {
         "id": "ct-017",
         "category": "culture",
         "mood": "fun",
         "level": "beginner",
-        "text": "Have you ever celebrated a holiday from another culture and loved a tradition from it?"
+        "text": "Do you buy small fridge magnets when you visit new places?"
     },
     {
         "id": "ct-018",
         "category": "culture",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a funny cultural habit visitors always notice in your country on day one?"
+        "level": "intermediate",
+        "text": "Would you rather sleep in an ice hotel or in a tree house?"
     },
     {
         "id": "ct-019",
         "category": "culture",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could rename your hometown based purely on its weather or food, what would it be called?"
+        "text": "Would you rather visit Tokyo for food or Paris for sweet bread?"
     },
     {
         "id": "ct-020",
         "category": "culture",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a tongue twister in your native language you challenge friends to say?"
+        "text": "What fun festival in your country has music, lights, or great street food?"
     },
     {
         "id": "ct-021",
         "category": "culture",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you opened an international potluck and everyone brought one dish, what are you claiming first?"
+        "text": "What is one funny thing you always forget to pack in your suitcase?"
     },
     {
         "id": "ct-022",
         "category": "culture",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is the quirkiest museum, statue, or roadside attraction you have ever seen?"
+        "text": "What do you do when you order food and something totally different arrives?"
     },
     {
         "id": "ct-023",
         "category": "culture",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Have you ever danced along to folk music at a wedding or festival without knowing the steps?"
+        "text": "What do you usually eat first when you arrive in a new city?"
     },
     {
         "id": "ct-024",
         "category": "culture",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a childhood cartoon or comic that was huge in your country?"
+        "text": "Do you enjoy going to big busy markets when you visit another country?"
     },
     {
         "id": "ct-025",
         "category": "culture",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could borrow one festival tradition from another country and bring it home, which one?"
+        "text": "From 1 to 10, how good are you at using hands to order food?"
     },
     {
         "id": "ct-026",
         "category": "culture",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is the weirdest souvenir you or someone you know brought back from a trip?"
+        "level": "intermediate",
+        "text": "What fun family holiday game did you play every year as a kid?"
     },
     {
         "id": "ct-027",
         "category": "culture",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Have you ever gotten playfully lost in a night market or bazaar and discovered something amazing?"
+        "text": "If you opened a small food truck abroad, what dish would you sell?"
     },
     {
         "id": "ct-028",
         "category": "culture",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a traditional sweet or street snack that is messy to eat but totally worth it?"
+        "text": "Do you prefer planning every travel hour or walking around with no plan?"
     },
     {
         "id": "ct-029",
         "category": "culture",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could host a 24-hour tour of your city with zero budget limit, what is the wildest stop?"
+        "level": "intermediate",
+        "text": "What is your favorite sweet drink or dessert from another part of the world?"
     },
     {
         "id": "ct-030",
         "category": "culture",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is a funny etiquette mistake travelers often make in your country?"
+        "level": "advanced",
+        "text": "What funny rule in your country always surprises tourists when they see it first?"
     },
     {
         "id": "ct-031",
         "category": "culture",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you had to explain a unique custom from your country in three emojis or three words, how?"
+        "level": "advanced",
+        "text": "If you could spend one weekend celebrating a festival from any country, which one?"
     },
     {
         "id": "ct-032",
         "category": "culture",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a local rumor or urban legend from where you grew up?"
+        "level": "advanced",
+        "text": "What is the funniest mix-up that can happen when talking with a shopkeeper abroad?"
     },
     {
         "id": "ct-033",
         "category": "culture",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Have you ever sung karaoke in a language you barely speak?"
+        "level": "advanced",
+        "text": "Would you rather try new street snacks in Asia or visit ten castles in Europe?"
     },
     {
         "id": "ct-034",
         "category": "culture",
         "mood": "fun",
         "level": "advanced",
-        "text": "What is a cultural habit you picked up from traveling that confused your friends back home?"
+        "text": "What small gift from your country makes foreign friends smile the most when they open it?"
     },
     {
         "id": "ct-035",
         "category": "culture",
         "mood": "chill",
         "level": "beginner",
-        "text": "What does a typical everyday breakfast look like where you grew up?"
+        "text": "Camping in a tent or staying in a hotel?"
     },
     {
         "id": "ct-036",
         "category": "culture",
         "mood": "chill",
-        "level": "advanced",
-        "text": "If a friend had 24 hours in your city, where would you take them for a relaxed walk and dinner?"
+        "level": "beginner",
+        "text": "Summer trip to the sea or winter snow trip?"
     },
     {
         "id": "ct-037",
         "category": "culture",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Do people in your country prefer tea, coffee, or something else when hosting guests?"
+        "level": "beginner",
+        "text": "What is your favorite city in your own country?"
     },
     {
         "id": "ct-038",
         "category": "culture",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "When you visit a new city, do you prefer museums, street markets, or quiet neighborhoods?"
+        "level": "beginner",
+        "text": "What is your favorite drink to try in cafes?"
     },
     {
         "id": "ct-039",
         "category": "culture",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a cozy cafe, bookstore, or park abroad that you fell in love with?"
+        "level": "beginner",
+        "text": "How do you normally get to work or school?"
     },
     {
         "id": "ct-040",
         "category": "culture",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "How do people in your region typically spend long summer evenings or winter nights?"
+        "level": "beginner",
+        "text": "Do you take shoes off inside your house? Why?"
     },
     {
         "id": "ct-041",
         "category": "culture",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer packing light with one backpack or bringing everything you might need?"
+        "text": "Do you like slow train rides through green hills?"
     },
     {
         "id": "ct-042",
         "category": "culture",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a scenic train ride or walking route you would love to take one day?"
+        "level": "beginner",
+        "text": "What is one famous place near your home city?"
     },
     {
         "id": "ct-043",
         "category": "culture",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Do you enjoy coastal towns, mountain villages, or bustling capital cities most?"
+        "level": "beginner",
+        "text": "What time do shops usually close in your town?"
     },
     {
         "id": "ct-044",
         "category": "culture",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a dessert or pastry from your region that everyone should try once?"
+        "level": "beginner",
+        "text": "Where did your family go on summer holidays before?"
     },
     {
         "id": "ct-045",
         "category": "culture",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer following a travel itinerary or wandering slowly without a map?"
+        "text": "Which sunny island do you want to see someday?"
     },
     {
         "id": "ct-046",
         "category": "culture",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a soundscape—like harbor horns, temple bells, or cafe chatter—that defines a city for you?"
+        "level": "beginner",
+        "text": "Would you rather see the ocean or snowy mountains?"
     },
     {
         "id": "ct-047",
         "category": "culture",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a spice or ingredient used every day in your country's cooking?"
+        "text": "What do you do during a long airport wait?"
     },
     {
         "id": "ct-048",
         "category": "culture",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Do you prefer traveling during lively summer months or quiet off-season weeks?"
+        "level": "beginner",
+        "text": "From 1 to 10, how much do you enjoy long car rides?"
     },
     {
         "id": "ct-049",
         "category": "culture",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a public square, waterfront, or bridge in your hometown you love walking across?"
+        "level": "beginner",
+        "text": "From 1 to 10, how easy is bus travel in your city?"
     },
     {
         "id": "ct-050",
         "category": "culture",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Do you collect postcards, photos, magnets, or journal notes when you travel?"
+        "level": "beginner",
+        "text": "What song do you listen to on a bus trip?"
     },
     {
         "id": "ct-051",
         "category": "culture",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a dish you tried abroad that you later learned to cook at home?"
+        "level": "beginner",
+        "text": "Do you like visiting museums or walking in parks more?"
     },
     {
         "id": "ct-052",
         "category": "culture",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Do you prefer staying in cozy guesthouses, modern hotels, or camping outdoors?"
+        "level": "intermediate",
+        "text": "What is a normal breakfast for most people where you live right now?"
     },
     {
         "id": "ct-053",
         "category": "culture",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a language you love just for the gentle way it sounds when spoken?"
+        "text": "Would you rather spend one month on a small island or in a mountain village?"
     },
     {
         "id": "ct-054",
         "category": "culture",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a local market or bakery you would walk across town to visit?"
+        "text": "What is your favorite quiet place in your country to watch the sunset?"
     },
     {
         "id": "ct-055",
         "category": "culture",
         "mood": "chill",
         "level": "intermediate",
-        "text": "How do neighbors typically greet and interact in your hometown?"
+        "text": "Do you prefer traveling with your family or taking a trip by yourself? Why?"
     },
     {
         "id": "ct-056",
         "category": "culture",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a traditional hot or cold drink unique to your region?"
+        "level": "intermediate",
+        "text": "What simple thing makes a hotel room feel comfortable after a long flight?"
     },
     {
         "id": "ct-057",
         "category": "culture",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Do you prefer trying street food stalls or sitting down at traditional restaurants?"
+        "level": "intermediate",
+        "text": "If you could live by the sea in any country, which place would you choose?"
     },
     {
         "id": "ct-058",
         "category": "culture",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a coastal village or quiet town you think deserves more visitors?"
+        "level": "intermediate",
+        "text": "What calm park or street from your childhood trips do you still remember clearly?"
     },
     {
         "id": "ct-059",
         "category": "culture",
         "mood": "chill",
-        "level": "beginner",
-        "text": "How do people in your city usually spend a slow Sunday afternoon?"
+        "level": "intermediate",
+        "text": "What do you usually do on your very first slow morning in a new city?"
     },
     {
         "id": "ct-060",
         "category": "culture",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a piece of traditional clothing, fabric, or craft from your heritage?"
+        "text": "From 1 to 10, how relaxed do you feel when you are near water?"
     },
     {
         "id": "ct-061",
         "category": "culture",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a country you have never visited whose food you already love?"
+        "level": "intermediate",
+        "text": "How do people in your country stay cool on very hot summer afternoons?"
     },
     {
         "id": "ct-062",
         "category": "culture",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is the prettiest sunrise or sunset you ever saw on a trip?"
+        "level": "intermediate",
+        "text": "What happens when rain suddenly changes your outdoor plans during a holiday?"
     },
     {
         "id": "ct-063",
         "category": "culture",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy guided walking tours or exploring historic streets at your own pace?"
+        "level": "advanced",
+        "text": "When you visit a new city, do you prefer famous sights or quiet local streets?"
     },
     {
         "id": "ct-064",
         "category": "culture",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a river, lake, or coastline that holds special meaning where you live?"
+        "level": "advanced",
+        "text": "What kind of weather and landscape makes a country feel peaceful to you right away?"
     },
     {
         "id": "ct-065",
         "category": "culture",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a seasonal tradition in your country that centers around family meals?"
+        "level": "advanced",
+        "text": "If you could take one slow month to drive across one country, where would you go?"
     },
     {
         "id": "ct-066",
         "category": "culture",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "If you could spend a month living in another time zone just to enjoy the rhythm, where?"
+        "level": "advanced",
+        "text": "What daily tea, coffee, or meal custom in your home country brings people close together?"
     },
     {
         "id": "ct-067",
         "category": "culture",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Where is the next place—near or far—that you hope to visit?"
+        "level": "advanced",
+        "text": "What little detail from another country's daily life would you love to bring home?"
     },
     {
         "id": "ct-068",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is the biggest cultural surprise you experienced when getting to know someone from another country?"
+        "level": "beginner",
+        "text": "What do you love most about your home country?"
     },
     {
         "id": "ct-069",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a proverb or idiom from your culture that captures a universal human truth?"
+        "level": "beginner",
+        "text": "What polite word do people use often in your country?"
     },
     {
         "id": "ct-070",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a cultural value your family passed down that you definitely want to keep?"
+        "level": "beginner",
+        "text": "Do you like welcoming guests to your house? Why?"
     },
     {
         "id": "ct-071",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How has speaking or learning another language changed how you understand other people?"
+        "level": "beginner",
+        "text": "Do you miss your home food when you travel?"
     },
     {
         "id": "ct-072",
         "category": "culture",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a common misconception outsiders have about your country or region?"
+        "level": "beginner",
+        "text": "Home trip with family or solo trip abroad?"
     },
     {
         "id": "ct-073",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is the most surprising similarity you noticed between two very different cultures?"
+        "level": "beginner",
+        "text": "What family holiday food makes you feel very happy?"
     },
     {
         "id": "ct-074",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How does the pace of daily life in your country shape how people treat time and relationships?"
+        "level": "beginner",
+        "text": "What is one kind custom in your home town?"
     },
     {
         "id": "ct-075",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a moment while traveling or meeting foreigners that made the world feel smaller and warmer?"
+        "level": "beginner",
+        "text": "What place made you smile on a childhood trip?"
     },
     {
         "id": "ct-076",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How has globalization changed traditions, food, or neighborhoods in your hometown?"
+        "level": "beginner",
+        "text": "What country do you want your parents to visit?"
     },
     {
         "id": "ct-077",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a polite custom or unspoken rule in your culture that reveals what your society values?"
+        "level": "beginner",
+        "text": "Would you rather live abroad or stay near family?"
     },
     {
         "id": "ct-078",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think people learn more about a place from its monuments or from everyday conversations?"
+        "level": "beginner",
+        "text": "What do you always call home to tell your mom?"
     },
     {
         "id": "ct-079",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a habit from another country that you wish your own country would adopt?"
+        "level": "beginner",
+        "text": "From 1 to 10, how easy is your city to walk?"
     },
     {
         "id": "ct-080",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do families in your culture support older generations compared to other places?"
+        "level": "beginner",
+        "text": "From 1 to 10, how proud are you of your city?"
     },
     {
         "id": "ct-081",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a historical landmark or neighborhood in your country that carries deep meaning?"
+        "level": "beginner",
+        "text": "What gift do people bring when they visit friends?"
     },
     {
         "id": "ct-082",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever had a meaningful conversation with someone even though neither of you spoke fluently?"
+        "level": "beginner",
+        "text": "What happens when neighbors share food in your country?"
     },
     {
         "id": "ct-083",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What does hospitality mean in your culture, and how is it shown to strangers?"
+        "level": "beginner",
+        "text": "Who do you miss most during long holidays away?"
     },
     {
         "id": "ct-084",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How does living in or visiting another place change how you see your own hometown?"
+        "level": "intermediate",
+        "text": "What is one warm holiday memory from your family when you were growing up?"
     },
     {
         "id": "ct-085",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a traditional art, music, or craft from your heritage that deserves to be preserved?"
+        "level": "intermediate",
+        "text": "How do people in your country show respect to grandparents and older neighbors?"
     },
     {
         "id": "ct-086",
         "category": "culture",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is one thing people from almost every culture seem to agree on?"
+        "text": "What is one thing you learned about yourself after visiting a new place?"
     },
     {
         "id": "ct-087",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do weddings, milestones, or memorials reflect what a culture holds sacred?"
+        "level": "intermediate",
+        "text": "Do you think traveling makes people kinder to each other? Why or why not?"
     },
     {
         "id": "ct-088",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a book or film from another country that opened your eyes to daily life there?"
+        "level": "intermediate",
+        "text": "Would you rather see twenty countries fast or live slowly in two countries?"
     },
     {
         "id": "ct-089",
         "category": "culture",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Do you think tourism helps preserve local culture or slowly changes it?"
+        "text": "If a visitor had only one evening in your city, what should they see?"
     },
     {
         "id": "ct-090",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is the kindest thing a local stranger ever did for you when you felt lost abroad?"
+        "level": "intermediate",
+        "text": "What do you do when you feel lonely or tired in a brand new city?"
     },
     {
         "id": "ct-091",
         "category": "culture",
         "mood": "deep",
         "level": "intermediate",
-        "text": "How do people in your culture handle disagreement or conflict politely?"
+        "text": "From 1 to 10, how important is it to learn hello in a new country?"
     },
     {
         "id": "ct-092",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a tradition from your childhood that feels harder to keep alive today?"
+        "level": "intermediate",
+        "text": "What is your favorite way to stay close to home friends when you move away?"
     },
     {
         "id": "ct-093",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you could share one lesson from your culture with the rest of the world, what would it be?"
+        "level": "intermediate",
+        "text": "What meal from your grandparents' house always reminds you of love and family?"
     },
     {
         "id": "ct-094",
         "category": "culture",
         "mood": "deep",
         "level": "intermediate",
-        "text": "How does climate and geography shape the personality of people where you live?"
+        "text": "Do you prefer staying in one hometown forever or living in different cities over time?"
     },
     {
         "id": "ct-095",
         "category": "culture",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What makes someone feel truly 'at home' when they move to a new country?"
+        "level": "intermediate",
+        "text": "What kind smile or small help from a stranger made your trip happier?"
     },
     {
         "id": "ct-096",
         "category": "culture",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is a conversation with an international friend that challenged one of your assumptions?"
+        "text": "What part of your family's culture do you hope to pass on to younger people?"
     },
     {
         "id": "ct-097",
         "category": "culture",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "How do different cultures celebrate gratitude or the start of a new year?"
+        "level": "advanced",
+        "text": "How does eating a meal with people from another country help you become real friends?"
     },
     {
         "id": "ct-098",
         "category": "culture",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is a piece of your heritage you only began appreciating as an adult?"
+        "text": "What makes a city feel like home even if you were not born there?"
     },
     {
         "id": "ct-099",
         "category": "culture",
         "mood": "deep",
         "level": "advanced",
-        "text": "Do you think curiosity is more important than fluency when connecting across cultures?"
+        "text": "If you could return to one trip from your past for one day, which trip?"
     },
     {
         "id": "ct-100",
         "category": "culture",
         "mood": "deep",
         "level": "advanced",
-        "text": "If you could sit at a table with people from five continents, what question would you ask them?"
+        "text": "What simple thing do almost all people around the world share when they are happy?"
     },
     {
         "id": "db-001",
         "category": "debates",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Is cereal a soup, and is a hot dog a sandwich—where do you draw the line?"
+        "level": "beginner",
+        "text": "Pizza or burger for dinner? Which one wins?"
     },
     {
         "id": "db-002",
         "category": "debates",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Is pineapple on pizza a brilliant sweet-and-savory combo or a culinary crime?"
+        "level": "beginner",
+        "text": "Is pineapple good on pizza? Yes or no?"
     },
     {
         "id": "db-003",
         "category": "debates",
         "mood": "fun",
-        "level": "advanced",
-        "text": "Should movie theaters ban crunchy snacks during quiet scenes, or is popcorn sacred?"
+        "level": "beginner",
+        "text": "Cats or dogs as a better pet? Why?"
     },
     {
         "id": "db-004",
         "category": "debates",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Is breakfast food acceptable to eat at midnight?"
+        "level": "beginner",
+        "text": "Morning person or night person? Who is happier?"
     },
     {
         "id": "db-005",
         "category": "debates",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Should restaurants abolish tipping completely and build service into menu prices?"
+        "level": "beginner",
+        "text": "What is the best ice cream flavor ever?"
     },
     {
         "id": "db-006",
         "category": "debates",
         "mood": "fun",
         "level": "beginner",
-        "text": "Is a burger better eaten with your hands or—controversially—with a fork and knife?"
+        "text": "Is cereal soup or not? Why do you say so?"
     },
     {
         "id": "db-007",
         "category": "debates",
         "mood": "fun",
         "level": "beginner",
-        "text": "Should gifs be pronounced with a hard 'g' or a soft 'j'?"
+        "text": "Do you fold pizza or eat it flat?"
     },
     {
         "id": "db-008",
         "category": "debates",
         "mood": "fun",
         "level": "beginner",
-        "text": "Is sweet popcorn or salty buttered popcorn the one true cinema snack?"
+        "text": "Would you rather fight one big duck or ten small cats?"
     },
     {
         "id": "db-009",
         "category": "debates",
         "mood": "fun",
         "level": "beginner",
-        "text": "Do socks belong in bed during winter, or is that strictly forbidden?"
+        "text": "Would you rather lose socks or lose keys forever?"
     },
     {
         "id": "db-010",
         "category": "debates",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Is dark chocolate genuinely delicious or just pretending to be candy?"
+        "level": "beginner",
+        "text": "Is it okay to eat fries with ice cream?"
     },
     {
         "id": "db-011",
         "category": "debates",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Should every office and school have mandatory afternoon nap pods?"
+        "level": "beginner",
+        "text": "Should movie tickets be cheaper on weekday mornings? Why?"
     },
     {
         "id": "db-012",
         "category": "debates",
         "mood": "fun",
         "level": "beginner",
-        "text": "Is water wet, or does water just make other things wet?"
+        "text": "Were old cartoons better than cartoons today? Why?"
     },
     {
         "id": "db-013",
         "category": "debates",
         "mood": "fun",
         "level": "beginner",
-        "text": "Is ketchup a smoothie because tomatoes are a fruit?"
+        "text": "Should schools give free pizza every Friday? Why?"
     },
     {
         "id": "db-014",
         "category": "debates",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Should you pour milk before cereal or cereal before milk—and why is one clearly wrong?"
+        "level": "beginner",
+        "text": "Who should get the last slice of pizza?"
     },
     {
         "id": "db-015",
         "category": "debates",
         "mood": "fun",
         "level": "beginner",
-        "text": "Is a three-day weekend better with Friday off or Monday off?"
+        "text": "From 1 to 10, how good is ketchup on eggs?"
     },
     {
         "id": "db-016",
         "category": "debates",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would a giraffe wear a necktie near the top of its neck or at the base?"
+        "level": "beginner",
+        "text": "From 1 to 10, how good are cold leftovers?"
     },
     {
         "id": "db-017",
         "category": "debates",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Is spicy food exciting flavor or voluntary suffering?"
+        "level": "beginner",
+        "text": "Crunchy cookies or soft cookies? Which is better?"
     },
     {
         "id": "db-018",
         "category": "debates",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Should birthdays be an automatic paid holiday for everyone?"
+        "text": "Should we wear socks to sleep in winter, or is that strange?"
     },
     {
         "id": "db-019",
         "category": "debates",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Is clapping when an airplane lands charming or awkward?"
+        "text": "Is it better to watch a movie at home or at the cinema?"
     },
     {
         "id": "db-020",
         "category": "debates",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Are leftovers better cold straight from the fridge or reheated?"
+        "text": "Do you put toothpaste on dry or wet? Does it even matter?"
     },
     {
         "id": "db-021",
         "category": "debates",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Is a hot bath better than a hot shower, or is shower unbeatable?"
+        "level": "intermediate",
+        "text": "Would you rather have a free pizza card or free coffee every day?"
     },
     {
         "id": "db-022",
         "category": "debates",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Should adults be allowed to order from the kids' menu without judgment?"
+        "level": "intermediate",
+        "text": "Should every weekend be three days long instead of two? Why or why not?"
     },
     {
         "id": "db-023",
         "category": "debates",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Is texting 'K.' passive-aggressive or totally fine?"
+        "text": "Is sweet breakfast food better than salty breakfast food in your country?"
     },
     {
         "id": "db-024",
         "category": "debates",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Would you trust a self-driving car more than your friend who misses every exit?"
+        "text": "When we were kids, was playing outside more fun than video games?"
     },
     {
         "id": "db-025",
         "category": "debates",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Is listening to holiday music in November festive or way too early?"
+        "level": "intermediate",
+        "text": "If you could ban one silly chore forever, would you choose dishes or laundry?"
     },
     {
         "id": "db-026",
         "category": "debates",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Should restaurants show photos of every dish on the menu?"
+        "level": "intermediate",
+        "text": "What should you do when a friend reads your message and replies days later?"
     },
     {
         "id": "db-027",
         "category": "debates",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Is folding fitted bedsheets an actual skill or pure wizardry?"
+        "text": "From 1 to 10, how wrong is wearing sandals with white socks?"
     },
     {
         "id": "db-028",
         "category": "debates",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Is a silent elevator ride peaceful or mildly awkward?"
+        "level": "intermediate",
+        "text": "What is the best dip for fries: ketchup, mayo, cheese, or something else?"
     },
     {
         "id": "db-029",
         "category": "debates",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Should airplanes have a rule that the middle seat gets both armrests?"
+        "level": "intermediate",
+        "text": "Should breakfast food be served all day at every restaurant? Why or why not?"
     },
     {
         "id": "db-030",
         "category": "debates",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Is iced coffee acceptable even in freezing winter snow?"
+        "level": "advanced",
+        "text": "Is eating cake for breakfast totally fine when nobody is looking at you?"
     },
     {
         "id": "db-031",
         "category": "debates",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Are voice notes longer than two minutes a podcast?"
+        "level": "advanced",
+        "text": "If your city made one fun holiday tomorrow, should it be nap day or game day?"
     },
     {
         "id": "db-032",
         "category": "debates",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Is eating dessert before dinner a sign of true freedom?"
+        "level": "advanced",
+        "text": "When two friends share snacks, is splitting in half fair or does the buyer get more?"
     },
     {
         "id": "db-033",
         "category": "debates",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Should every city have a giant adult playground with swings and slides?"
+        "level": "advanced",
+        "text": "Would you rather live in a world with no chocolate or a world with no cheese?"
     },
     {
         "id": "db-034",
         "category": "debates",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Is a mild, harmless opinion you hold that all your friends playfully argue against?"
+        "level": "advanced",
+        "text": "Is cooking at home always better than eating out, or do restaurants sometimes win easily?"
     },
     {
         "id": "db-035",
         "category": "debates",
         "mood": "chill",
         "level": "beginner",
-        "text": "Is it better to arrive 15 minutes early everywhere or right on time?"
+        "text": "Summer sun or winter snow? Which is better?"
     },
     {
         "id": "db-036",
         "category": "debates",
         "mood": "chill",
         "level": "beginner",
-        "text": "When watching a foreign film, do you prefer subtitles or dubbed audio?"
+        "text": "Long summer break or shorter breaks all year? Why?"
     },
     {
         "id": "db-037",
         "category": "debates",
         "mood": "chill",
         "level": "beginner",
-        "text": "Is it better to read reviews before picking a restaurant or walk in by curiosity?"
+        "text": "What is the best season of the year?"
     },
     {
         "id": "db-038",
         "category": "debates",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer watching a whole series in one weekend or one episode a week?"
+        "text": "What is the best drink for cold days?"
     },
     {
         "id": "db-039",
         "category": "debates",
         "mood": "chill",
         "level": "beginner",
-        "text": "Is listening to audiobooks just as satisfying as reading text on a page?"
+        "text": "Should you make your bed every morning? Why?"
     },
     {
         "id": "db-040",
         "category": "debates",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Is cooking at home a relaxing hobby or mostly a daily chore for you?"
+        "level": "beginner",
+        "text": "Do you shower in the morning or at night?"
     },
     {
         "id": "db-041",
         "category": "debates",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer morning exercise for energy or evening exercise for stress relief?"
+        "text": "Would you rather sit by a warm fire or near a fan?"
     },
     {
         "id": "db-042",
         "category": "debates",
         "mood": "chill",
         "level": "beginner",
-        "text": "Is winter better because you can layer up, or summer better for long daylight?"
+        "text": "Should Sunday shops close so people can rest?"
     },
     {
         "id": "db-043",
         "category": "debates",
         "mood": "chill",
         "level": "beginner",
-        "text": "Is it better to plan every detail of a trip or keep it spontaneous?"
+        "text": "Do you like tea or coffee more in your country?"
     },
     {
         "id": "db-044",
         "category": "debates",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer big noisy parties or quiet dinners with three close friends?"
+        "text": "Was life calmer when we had no smart phones?"
     },
     {
         "id": "db-045",
         "category": "debates",
         "mood": "chill",
         "level": "beginner",
-        "text": "Is tea better plain or with milk, lemon, or honey?"
+        "text": "Should every home have a small sunny garden?"
     },
     {
         "id": "db-046",
         "category": "debates",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Is it better to finish one book completely before starting another, or read three at once?"
+        "level": "beginner",
+        "text": "What do you do when someone calls without texting?"
     },
     {
         "id": "db-047",
         "category": "debates",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer listening to music on headphones or open speakers?"
+        "text": "From 1 to 10, how good are afternoon naps?"
     },
     {
         "id": "db-048",
         "category": "debates",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Is street food usually tastier than fine dining?"
+        "level": "beginner",
+        "text": "From 1 to 10, how relaxing is rain outside?"
     },
     {
         "id": "db-049",
         "category": "debates",
         "mood": "chill",
         "level": "beginner",
-        "text": "Is a handwritten to-do list more satisfying than a phone app?"
+        "text": "Big city apartment or small house in nature?"
     },
     {
         "id": "db-050",
         "category": "debates",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer watching sports live in a stadium or from your couch?"
+        "text": "Is working from home better than office work?"
     },
     {
         "id": "db-051",
         "category": "debates",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Is it better to travel to one favorite place many times or always explore somewhere new?"
+        "level": "beginner",
+        "text": "Text messages or phone calls for long chats?"
     },
     {
         "id": "db-052",
         "category": "debates",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer text messages, voice notes, or quick phone calls?"
+        "level": "intermediate",
+        "text": "Is it better to sleep with a heavy blanket or only a light sheet?"
     },
     {
         "id": "db-053",
         "category": "debates",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Is a short intense workout better than a long gentle walk?"
+        "level": "intermediate",
+        "text": "Do you prefer soft music while studying or total silence in the room? Why?"
     },
     {
         "id": "db-054",
         "category": "debates",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Should cafes have quiet zones with no laptops so people chat more?"
+        "level": "intermediate",
+        "text": "Is spring nicer than autumn, or is autumn actually the most peaceful season?"
     },
     {
         "id": "db-055",
         "category": "debates",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Is it better to save money for big trips or enjoy small treats every week?"
+        "level": "intermediate",
+        "text": "Would you rather have a big living room or a big sunny kitchen?"
     },
     {
         "id": "db-056",
         "category": "debates",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Do you prefer living in a small cozy home in a lively area or a huge house far out?"
+        "level": "intermediate",
+        "text": "Should schools start one hour later in the morning so students sleep more?"
     },
     {
         "id": "db-057",
         "category": "debates",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Is sharing food family-style at restaurants better than ordering individual plates?"
+        "level": "intermediate",
+        "text": "Is dinner better at six in the evening or late at nine o'clock?"
     },
     {
         "id": "db-058",
         "category": "debates",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer asking for directions right away or figuring it out yourself first?"
+        "level": "intermediate",
+        "text": "Did board games bring families closer than watching movies on TV together?"
     },
     {
         "id": "db-059",
         "category": "debates",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Is waking up early on weekends great for extra time, or is sleeping in sacred?"
+        "text": "What would be nicer: living ten minutes from work or near the ocean?"
     },
     {
         "id": "db-060",
         "category": "debates",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer physical paper maps and tickets or keeping everything on your phone?"
+        "level": "intermediate",
+        "text": "Is it polite to wear headphones when you walk next to a friend?"
     },
     {
         "id": "db-061",
         "category": "debates",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Is listening to podcasts better while walking or while doing chores?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how nice is a quiet weekend with zero plans?"
     },
     {
         "id": "db-062",
         "category": "debates",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer comedy movies or mystery thrillers on a Friday night?"
+        "level": "intermediate",
+        "text": "Do you think handwritten letters are nicer than fast email messages? Why?"
     },
     {
         "id": "db-063",
         "category": "debates",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Is buying secondhand and vintage items better than buying brand new?"
+        "level": "advanced",
+        "text": "Is it better to finish chores right away or save them all for Sunday afternoon?"
     },
     {
         "id": "db-064",
         "category": "debates",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer working from a busy cafe or a quiet desk at home?"
+        "level": "advanced",
+        "text": "When friends meet at a cafe, should phones stay in bags the whole time?"
     },
     {
         "id": "db-065",
         "category": "debates",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Is a weekend staycation at home underrated compared to traveling?"
+        "level": "advanced",
+        "text": "Would you rather spend one month with no television or one month with no social apps?"
     },
     {
         "id": "db-066",
         "category": "debates",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer giving practical gifts or surprise experiences?"
+        "level": "advanced",
+        "text": "Do cities need more quiet green parks or more cozy places to eat and talk?"
     },
     {
         "id": "db-067",
         "category": "debates",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Is small talk a helpful social bridge or something you happily skip?"
+        "level": "advanced",
+        "text": "Is living in a warm place all year better than having all four seasons change?"
     },
     {
         "id": "db-068",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Is it better to become deeply specialized in one field or broadly curious across many?"
+        "level": "beginner",
+        "text": "Is honesty always best, even for small white lies?"
     },
     {
         "id": "db-069",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Does remote work give people freedom, or quietly make real community harder to build?"
+        "level": "beginner",
+        "text": "Big birthday party or quiet dinner with family?"
     },
     {
         "id": "db-070",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Should cities prioritize pedestrian-only streets even if driving becomes much harder?"
+        "level": "beginner",
+        "text": "Is talent or hard work more helpful in life?"
     },
     {
         "id": "db-071",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "When learning a language, is it better to speak early with mistakes or master grammar first?"
+        "level": "beginner",
+        "text": "Should students wear school uniforms every day? Why?"
     },
     {
         "id": "db-072",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Is punctuality a universal sign of respect, or should different cultures allow flexible time?"
+        "level": "beginner",
+        "text": "What is the best gift: money or a handmade card?"
     },
     {
         "id": "db-073",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Is creativity mostly a sudden spark of inspiration or the result of steady daily habit?"
+        "level": "beginner",
+        "text": "Should young kids get less homework after school?"
     },
     {
         "id": "db-074",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would a four-day workweek improve life and output, or just compress the same stress?"
+        "level": "beginner",
+        "text": "Are pets part of the family in your country?"
     },
     {
         "id": "db-075",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do algorithms help us discover great art, or trap us inside comfortable bubbles?"
+        "level": "beginner",
+        "text": "Was elementary school easier or more fun than high school?"
     },
     {
         "id": "db-076",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Is failure a better teacher than success, or do people learn more from seeing what works?"
+        "level": "beginner",
+        "text": "Would you rather have more free time or more money?"
     },
     {
         "id": "db-077",
         "category": "debates",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "Do you think people are happier with fewer choices or unlimited options?"
+        "level": "beginner",
+        "text": "Is it okay to be five minutes late to meetups?"
     },
     {
         "id": "db-078",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Is it better to be brutally honest or gently diplomatic when giving tough feedback?"
+        "level": "beginner",
+        "text": "From 1 to 10, how important is smiling at strangers?"
     },
     {
         "id": "db-079",
         "category": "debates",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "Do you think talent is mostly born or mostly built through deliberate practice?"
+        "level": "beginner",
+        "text": "From 1 to 10, how important is eating dinner together?"
     },
     {
         "id": "db-080",
         "category": "debates",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "Should public museums, parks, and transit be free for everyone?"
+        "level": "beginner",
+        "text": "Should people learn cooking at school? Why or why not?"
     },
     {
         "id": "db-081",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think people today are more connected or lonelier than fifty years ago?"
+        "level": "beginner",
+        "text": "Book smart or street smart? Which helps you more?"
     },
     {
         "id": "db-082",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Is it healthier to share big goals publicly or keep them quiet until you finish?"
+        "level": "beginner",
+        "text": "Is saying thank you once enough, or should we say it often?"
     },
     {
         "id": "db-083",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Should video games be recognized as a serious art form alongside film and literature?"
+        "level": "beginner",
+        "text": "If you could change one school rule, which one?"
     },
     {
         "id": "db-084",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think luck or hard work plays the bigger role in where people end up?"
+        "level": "intermediate",
+        "text": "Is it better to spend money on nice trips or nice things you keep?"
     },
     {
         "id": "db-085",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Is it better to follow your passion as a job, or keep passion separate so it stays fun?"
+        "level": "intermediate",
+        "text": "Can online friends become just as close as friends from your hometown? Why?"
     },
     {
         "id": "db-086",
         "category": "debates",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Do compliments about effort mean more than compliments about natural ability?"
+        "text": "Should parents limit phone time for teenagers, or let teens decide for themselves?"
     },
     {
         "id": "db-087",
         "category": "debates",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Should schools teach life skills—like finance, cooking, and communication—as core subjects?"
+        "text": "Would you rather have a job you love or a job with short hours?"
     },
     {
         "id": "db-088",
         "category": "debates",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Is silence in a conversation awkward, or a sign of genuine comfort?"
+        "text": "Is it more polite to visit friends with a gift or just show up happy?"
     },
     {
         "id": "db-089",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think people change fundamentally over decades, or mostly stay who they are?"
+        "level": "intermediate",
+        "text": "Do we learn more from good teachers or from making our own mistakes?"
     },
     {
         "id": "db-090",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Should companies be legally banned from sending work messages outside business hours?"
+        "level": "intermediate",
+        "text": "If everyone took one free class, should it be cooking or first aid?"
     },
     {
         "id": "db-091",
         "category": "debates",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Is minimalism genuinely freeing or just another aesthetic trend?"
+        "text": "What should you do when a friend forgets your birthday by mistake?"
     },
     {
         "id": "db-092",
         "category": "debates",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Do you think curiosity is more valuable than raw intelligence?"
+        "text": "From 1 to 10, how much does living near family matter to you?"
     },
     {
         "id": "db-093",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Is it better to fix old things until they truly break or upgrade early?"
+        "level": "intermediate",
+        "text": "Is it better to keep trying one hobby forever or try many new hobbies?"
     },
     {
         "id": "db-094",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think space exploration is worth billions while Earth still has urgent needs?"
+        "level": "intermediate",
+        "text": "Are surprises always fun, or is it better to know the plan first?"
     },
     {
         "id": "db-095",
         "category": "debates",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Is empathy mostly an instinct or a skill anyone can deliberately practice?"
+        "level": "intermediate",
+        "text": "Should English class focus more on speaking practice or on grammar tests? Why?"
     },
     {
         "id": "db-096",
         "category": "debates",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "Should smartphones be restricted in schools so students talk face-to-face more?"
+        "level": "advanced",
+        "text": "Is it better to save money carefully for later or enjoy fun memories right now?"
     },
     {
         "id": "db-097",
         "category": "debates",
         "mood": "deep",
         "level": "advanced",
-        "text": "Do you think first impressions are usually fair, or do we misjudge people too fast?"
+        "text": "When people grow up, do old friendships stay strong easily or need extra care?"
     },
     {
         "id": "db-098",
         "category": "debates",
         "mood": "deep",
         "level": "advanced",
-        "text": "Is it better to live close to family or move far away to build your own independent path?"
+        "text": "Would you rather have a calm simple life or an exciting busy life with big changes?"
     },
     {
         "id": "db-099",
         "category": "debates",
         "mood": "deep",
         "level": "advanced",
-        "text": "Do you think technology brings distant families closer or shortens real in-person visits?"
+        "text": "Do we feel happier when we have many choices or when life stays simple?"
     },
     {
         "id": "db-100",
         "category": "debates",
         "mood": "deep",
         "level": "advanced",
-        "text": "Is a meaningful life built through grand achievements or quiet daily kindness?"
+        "text": "Is being good at listening more helpful than being good at giving advice?"
     },
     {
         "id": "st-001",
         "category": "storytime",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is the funniest language misunderstanding or translation mix-up you have ever had?"
+        "level": "beginner",
+        "text": "Funny trip mistake or funny cooking mistake story?"
     },
     {
         "id": "st-002",
         "category": "storytime",
         "mood": "fun",
-        "level": "advanced",
-        "text": "Share a funny story about a time you tried to cook or bake something for the very first time."
+        "level": "beginner",
+        "text": "Funny school day or funny pet story first?"
     },
     {
         "id": "st-003",
         "category": "storytime",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Describe a funny moment involving technology, autocorrect, or a muted microphone."
+        "level": "beginner",
+        "text": "What is your favorite funny family story?"
     },
     {
         "id": "st-004",
         "category": "storytime",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Tell us about a movie night or game night that went hilariously off the rails."
+        "level": "beginner",
+        "text": "What is the funniest gift you ever got?"
     },
     {
         "id": "st-005",
         "category": "storytime",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Share a story about a haircut, outfit, or style phase you went through that makes you laugh now."
+        "level": "beginner",
+        "text": "When did you last laugh really hard this week?"
     },
     {
         "id": "st-006",
         "category": "storytime",
         "mood": "fun",
         "level": "beginner",
-        "text": "Describe a funny childhood belief you held for way too long."
+        "text": "Did you ever lose something in a funny place?"
     },
     {
         "id": "st-007",
         "category": "storytime",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Tell us about a pet doing something unusually clever, dramatic, or hilarious."
+        "level": "beginner",
+        "text": "Would you rather tell a joke or hear one?"
     },
     {
         "id": "st-008",
         "category": "storytime",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Share a funny coincidence where you ran into someone you knew far away from home."
+        "level": "beginner",
+        "text": "Would you rather forget your lunch or your umbrella?"
     },
     {
         "id": "st-009",
         "category": "storytime",
         "mood": "fun",
         "level": "beginner",
-        "text": "Tell us about a DIY repair or craft that went completely sideways."
+        "text": "Did you ever laugh during a quiet class? Why?"
     },
     {
         "id": "st-010",
         "category": "storytime",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Describe a funny misunderstanding that happened over text or a phone call."
+        "level": "beginner",
+        "text": "Do you have a funny holiday story from home?"
     },
     {
         "id": "st-011",
         "category": "storytime",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Share a memory of a school play, presentation, or speech where something silly happened."
+        "level": "beginner",
+        "text": "What funny rule did your friends make as kids?"
     },
     {
         "id": "st-012",
         "category": "storytime",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Tell us about a time you tried a new sport or dance and fell flat—literally or figuratively."
+        "level": "beginner",
+        "text": "What silly birthday party memory do you still love?"
     },
     {
         "id": "st-013",
         "category": "storytime",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Describe a funny moment from learning to drive, parallel park, or ride a bike."
+        "level": "beginner",
+        "text": "What movie adventure do you want to live once?"
     },
     {
         "id": "st-014",
         "category": "storytime",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Share a story about a surprise party or prank that surprised the wrong person."
+        "level": "beginner",
+        "text": "What happened when you got on the wrong bus?"
     },
     {
         "id": "st-015",
         "category": "storytime",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Tell us about a time you got lost in a mall, airport, or city in a comical way."
+        "level": "beginner",
+        "text": "What happens when you send a text too fast?"
     },
     {
         "id": "st-016",
         "category": "storytime",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Describe a weird snack or mystery dish you ordered when you could not read the menu."
+        "level": "beginner",
+        "text": "From 1 to 10, how funny are your childhood photos?"
     },
     {
         "id": "st-017",
         "category": "storytime",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Share a moment when you laughed so hard you could barely catch your breath."
+        "level": "beginner",
+        "text": "From 1 to 10, how good are you at telling stories?"
     },
     {
         "id": "st-018",
         "category": "storytime",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Tell us about a trend or hobby you were absurdly obsessed with as a teenager."
+        "text": "What is the funniest thing that ever happened to you in the kitchen?"
     },
     {
         "id": "st-019",
         "category": "storytime",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Describe a time you had to act completely natural even though something funny happened."
+        "text": "Have you ever said hello to someone who was not looking at you?"
     },
     {
         "id": "st-020",
         "category": "storytime",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Share a story about a board game or card game that got way too dramatic."
+        "text": "Would you rather have a funny haircut story or a funny travel story?"
     },
     {
         "id": "st-021",
         "category": "storytime",
         "mood": "fun",
-        "level": "advanced",
-        "text": "Tell us about an unexpected animal encounter—like a bold squirrel, seagull, or monkey."
+        "level": "intermediate",
+        "text": "What silly story from a holiday in your country always makes everyone laugh?"
     },
     {
         "id": "st-022",
         "category": "storytime",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Describe a time you waved back at someone who was actually waving at the person behind you."
+        "text": "What funny mistake did you make at school that you laugh about now?"
     },
     {
         "id": "st-023",
         "category": "storytime",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Share a funny story about packing way too much or forgetting one obvious thing on a trip."
+        "text": "If you could film one funny day with your friends, what day happens?"
     },
     {
         "id": "st-024",
         "category": "storytime",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Tell us about a time you tried to impress someone and it backfired harmlessly."
+        "text": "What do you do when you drop food on your shirt by mistake?"
     },
     {
         "id": "st-025",
         "category": "storytime",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Describe a funny nickname you or a friend got and how it started."
+        "text": "Have you ever looked for your phone while holding it in your hand?"
     },
     {
         "id": "st-026",
         "category": "storytime",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Share a story about a karaoke night, talent show, or open mic moment."
+        "text": "From 1 to 10, how careful are you when carrying a full drink?"
     },
     {
         "id": "st-027",
         "category": "storytime",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Tell us about a bargain, thrift-store find, or weird prize you won."
+        "level": "intermediate",
+        "text": "What is your favorite story about a pet doing something clever or silly?"
     },
     {
         "id": "st-028",
         "category": "storytime",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Describe a time you and a friend could not stop laughing at the worst possible quiet moment."
+        "text": "Do you remember a time when bad weather ruined plans but turned out fun?"
     },
     {
         "id": "st-029",
         "category": "storytime",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Share a funny memory of a family holiday where something minor went hilariously wrong."
+        "text": "When did you try a brand new food and make a funny face?"
     },
     {
         "id": "st-030",
         "category": "storytime",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Tell us about a time you finally understood a joke or movie reference years later."
+        "level": "advanced",
+        "text": "What is a short funny story about trying to fix something at home by yourself?"
     },
     {
         "id": "st-031",
         "category": "storytime",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Describe a ridiculous excuse you or a classmate used in school."
+        "level": "advanced",
+        "text": "Have you ever told a story and forgotten the ending right in the middle?"
     },
     {
         "id": "st-032",
         "category": "storytime",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Share a story about a late-night snack mission with friends."
+        "level": "advanced",
+        "text": "If your friends told one funny story about your younger self, which one wins?"
     },
     {
         "id": "st-033",
         "category": "storytime",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Tell us about a time weather caught you in the funniest outfit."
+        "level": "advanced",
+        "text": "What funny mistake happened when you spoke English or another language with someone new?"
     },
     {
         "id": "st-034",
         "category": "storytime",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Describe the most chaotic but fun group project you were ever part of."
+        "level": "advanced",
+        "text": "Would you rather lose your luggage for one day or walk in wet shoes everywhere?"
     },
     {
         "id": "st-035",
         "category": "storytime",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Tell us about a meal you shared with friends or family that you still remember vividly."
+        "level": "beginner",
+        "text": "Beach holiday story or mountain cabin story?"
     },
     {
         "id": "st-036",
         "category": "storytime",
         "mood": "chill",
         "level": "beginner",
-        "text": "Describe a simple, ordinary day that ended up being one of your favorites."
+        "text": "Old photo album or phone photos for memories?"
     },
     {
         "id": "st-037",
         "category": "storytime",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a childhood game or neighborhood adventure you used to play for hours?"
+        "level": "beginner",
+        "text": "What is your favorite Sunday memory from childhood?"
     },
     {
         "id": "st-038",
         "category": "storytime",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Share a favorite summer vacation or school break memory."
+        "level": "beginner",
+        "text": "What is your favorite bedtime story from long ago?"
     },
     {
         "id": "st-039",
         "category": "storytime",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Describe a memorable train, bus, or flight where you had a pleasant chat with a seatmate."
+        "level": "beginner",
+        "text": "Who usually tells the best stories in your home?"
     },
     {
         "id": "st-040",
         "category": "storytime",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is the most peaceful sunrise, sunset, or starry sky you have ever watched?"
+        "level": "beginner",
+        "text": "Do you like keeping a small daily notebook? Why?"
     },
     {
         "id": "st-041",
         "category": "storytime",
         "mood": "chill",
         "level": "beginner",
-        "text": "Tell us about a rainy-day or snow-day memory from when you were young."
+        "text": "Do you remember your very first day of school?"
     },
     {
         "id": "st-042",
         "category": "storytime",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Describe a favorite holiday memory from your childhood."
+        "level": "beginner",
+        "text": "What story do parents tell kids in your country?"
     },
     {
         "id": "st-043",
         "category": "storytime",
         "mood": "chill",
         "level": "beginner",
-        "text": "Share a story about a picnic, barbecue, or outdoor gathering you loved."
+        "text": "What simple game made rainy afternoons happy at home?"
     },
     {
         "id": "st-044",
         "category": "storytime",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Tell us about a book, song, or movie that came into your life at the exact right moment."
+        "level": "beginner",
+        "text": "Where do you want to make a happy memory?"
     },
     {
         "id": "st-045",
         "category": "storytime",
         "mood": "chill",
         "level": "beginner",
-        "text": "Describe a weekend trip that turned out way better than a fancy vacation."
+        "text": "Would you rather read old letters or watch home videos?"
     },
     {
         "id": "st-046",
         "category": "storytime",
         "mood": "chill",
         "level": "beginner",
-        "text": "Share a memory of your favorite childhood toy, fort, or hiding spot."
+        "text": "What happens during a power cut at your house?"
     },
     {
         "id": "st-047",
         "category": "storytime",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Tell us about a day when you explored your own city like a tourist."
+        "level": "beginner",
+        "text": "From 1 to 10, how good is your memory?"
     },
     {
         "id": "st-048",
         "category": "storytime",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Describe an unforgettable street musician or performer you stopped to watch."
+        "level": "beginner",
+        "text": "From 1 to 10, how cozy was your childhood bedroom?"
     },
     {
         "id": "st-049",
         "category": "storytime",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Share a story about planting a garden, tree, or houseplant and watching it grow."
+        "level": "beginner",
+        "text": "What nice surprise happened to you this month?"
     },
     {
         "id": "st-050",
         "category": "storytime",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Tell us about a quiet café, bench, or park you used to visit regularly."
+        "level": "beginner",
+        "text": "Who taught you how to ride a bike?"
     },
     {
         "id": "st-051",
         "category": "storytime",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Describe a time you tried a food you were nervous about and ended up loving it."
+        "level": "beginner",
+        "text": "What food reminds you of your grandma's kitchen?"
     },
     {
         "id": "st-052",
         "category": "storytime",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Share a memory of learning how to swim, ride a bike, or cook a family recipe."
+        "text": "What quiet afternoon with your friends or family do you still remember very well?"
     },
     {
         "id": "st-053",
         "category": "storytime",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Tell us about a power outage or unplugged evening that turned surprisingly cozy."
+        "text": "What was the very first song or movie that made you feel really happy?"
     },
     {
         "id": "st-054",
         "category": "storytime",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Describe a concert, street festival, or market you stumbled upon by accident."
+        "text": "Would you rather relive one calm summer holiday or one cozy winter holiday?"
     },
     {
         "id": "st-055",
         "category": "storytime",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Share a memory of a grandparent or older relative telling stories from their youth."
+        "text": "Do you keep old tickets, notes, or postcards from trips you took? Why?"
     },
     {
         "id": "st-056",
         "category": "storytime",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Tell us about a thoughtful gift you gave or received that meant far more than its price."
+        "text": "What old folk story from your country did your grandparents tell before bedtime?"
     },
     {
         "id": "st-057",
         "category": "storytime",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Describe a time you took care of a pet or helped a neighbor."
+        "level": "intermediate",
+        "text": "What do you remember about the first house or apartment you lived in?"
     },
     {
         "id": "st-058",
         "category": "storytime",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Share a memory of a school field trip or summer camp."
+        "level": "intermediate",
+        "text": "If you could spend one quiet afternoon back at your old school, what happens?"
     },
     {
         "id": "st-059",
         "category": "storytime",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Tell us about a hobby you picked up purely out of boredom that stuck around."
+        "text": "What rainy day do you remember when you stayed inside and felt peaceful?"
     },
     {
         "id": "st-060",
         "category": "storytime",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Describe a time you stayed up late talking with friends until the sun came up."
+        "text": "From 1 to 10, how often do you look back at old photos?"
     },
     {
         "id": "st-061",
         "category": "storytime",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Share a story about a family recipe and how it became a tradition."
+        "level": "intermediate",
+        "text": "What simple thing made your daily walk to school fun when you were small?"
     },
     {
         "id": "st-062",
         "category": "storytime",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Tell us about a local shopkeeper or neighbor who made your street feel warm."
+        "text": "What happened on a small road trip or bus ride you enjoyed a lot?"
     },
     {
         "id": "st-063",
         "category": "storytime",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Describe the longest journey you ever took and a calm moment along the way."
+        "level": "advanced",
+        "text": "What calm evening with family around the dinner table still feels clear in your memory?"
     },
     {
         "id": "st-064",
         "category": "storytime",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Share a memory of watching a big game or world event with family or a crowd."
+        "level": "advanced",
+        "text": "If you could save one ordinary day from last year in a photo book, which day?"
     },
     {
         "id": "st-065",
         "category": "storytime",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Tell us about a spontaneous 'why not?' plan that turned into a great afternoon."
+        "level": "advanced",
+        "text": "What small corner of your hometown holds the most peaceful memories from growing up?"
     },
     {
         "id": "st-066",
         "category": "storytime",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Describe a small childhood memory that still makes you smile whenever it pops up."
+        "level": "advanced",
+        "text": "When did a small surprise turn a boring day into a really lovely one?"
     },
     {
         "id": "st-067",
         "category": "storytime",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Share a story about finding a forgotten note, photo, or ticket in an old book or pocket."
+        "level": "advanced",
+        "text": "Would you rather remember every meal you shared abroad or every sunset you watched?"
     },
     {
         "id": "st-068",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Tell us about a time a small mistake or wrong turn led to an unexpectedly great chapter in your life."
+        "level": "beginner",
+        "text": "What happy day made you feel very proud before?"
     },
     {
         "id": "st-069",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Describe a moment when you felt genuinely proud of yourself for stepping outside your comfort zone."
+        "level": "beginner",
+        "text": "Who gave you the best gift in your life?"
     },
     {
         "id": "st-070",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Share a memory of a teacher, mentor, or colleague who changed how you approach learning or life."
+        "level": "beginner",
+        "text": "Do you remember meeting your best friend for the first time?"
     },
     {
         "id": "st-071",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Share a moment when a stranger helped you out when you really needed it."
+        "level": "beginner",
+        "text": "Did a stranger ever help you when you got lost?"
     },
     {
         "id": "st-072",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Describe a time you had to communicate something important without sharing a common language."
+        "level": "beginner",
+        "text": "Do you prefer stories from grandparents or from parents?"
     },
     {
         "id": "st-073",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Tell us about a project or goal you almost quit, then pushed through to finish."
+        "level": "beginner",
+        "text": "What was your first job or school team?"
     },
     {
         "id": "st-074",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Describe the first time you realized you could hold a real conversation in another language."
+        "level": "beginner",
+        "text": "What family celebration made everyone smile in your country?"
     },
     {
         "id": "st-075",
         "category": "storytime",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "Share a moment when someone's honest advice saved you from a bad decision."
+        "level": "beginner",
+        "text": "Who helped you when you felt scared as a child?"
     },
     {
         "id": "st-076",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Tell us about a time you lost something important and learned how to let go."
+        "level": "beginner",
+        "text": "Which old friend would you love to meet again?"
     },
     {
         "id": "st-077",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Describe a day when everything seemed to go wrong at first, then turned into a meaningful memory."
+        "level": "beginner",
+        "text": "Would you rather write a family book or film videos?"
     },
     {
         "id": "st-078",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Tell us about a time you stood up for a friend or spoke up when it was hard."
+        "level": "beginner",
+        "text": "What small mistake taught you a good lesson?"
     },
     {
         "id": "st-079",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Share a moment when you felt truly understood by someone from a completely different background."
+        "level": "beginner",
+        "text": "From 1 to 10, how close is your family?"
     },
     {
         "id": "st-080",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Describe a time you moved to a new school, home, or city and how you found your footing."
+        "level": "beginner",
+        "text": "From 1 to 10, how happy were your school years?"
     },
     {
         "id": "st-081",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Tell us about a time you changed your mind completely about someone after getting to know them."
+        "level": "beginner",
+        "text": "What nice words from a teacher stayed with you?"
     },
     {
         "id": "st-082",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Share a moment when you realized you had grown much more patient than you used to be."
+        "level": "beginner",
+        "text": "When did you feel brave for the first time?"
     },
     {
         "id": "st-083",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Tell us about a time you overcame stage fright or deep nervousness before speaking."
+        "level": "beginner",
+        "text": "What toy or book meant a lot to you?"
     },
     {
         "id": "st-084",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Describe a time you helped a newcomer or traveler feel welcome when they felt lost."
+        "level": "intermediate",
+        "text": "What is one kind moment with a friend that you will never forget?"
     },
     {
         "id": "st-085",
         "category": "storytime",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Share a story about keeping a promise even when it was really inconvenient."
+        "text": "What small piece of advice from an older person helped you in real life?"
     },
     {
         "id": "st-086",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Tell us about a time you built, fixed, or created something from scratch and felt proud."
+        "level": "intermediate",
+        "text": "What is a warm family story your parents always love telling at holidays?"
     },
     {
         "id": "st-087",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Describe a moment when music, art, or nature moved you to tears or silence."
+        "level": "intermediate",
+        "text": "Have you ever helped a stranger and felt really warm and happy afterward?"
     },
     {
         "id": "st-088",
         "category": "storytime",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Share a story about a friendship that started in the most unexpected place."
+        "text": "Would you rather revisit your favorite childhood summer or see your happy future home?"
     },
     {
         "id": "st-089",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Tell us about the first time you earned your own money and what it meant to you."
+        "level": "intermediate",
+        "text": "When did you first feel proud of speaking English with someone from abroad?"
     },
     {
         "id": "st-090",
         "category": "storytime",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Describe a time you had to improvise when plans fell apart completely."
+        "text": "What is a happy memory from a festival or wedding in your home country?"
     },
     {
         "id": "st-091",
         "category": "storytime",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Share a moment when you felt completely in awe of the natural world."
+        "text": "Who was the first person to cheer for you when you tried something new?"
     },
     {
         "id": "st-092",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Tell us about a skill you thought you could never learn, until one day it finally clicked."
+        "level": "intermediate",
+        "text": "If you could relive one birthday from your childhood, which age would you pick?"
     },
     {
         "id": "st-093",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Describe a time you took care of someone you love during a stressful season."
+        "level": "intermediate",
+        "text": "What happened on a day that started badly but ended with a big smile?"
     },
     {
         "id": "st-094",
         "category": "storytime",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Share a story about apologizing or forgiving someone and feeling weight lift off."
+        "text": "From 1 to 10, how much have your old dreams changed since school?"
     },
     {
         "id": "st-095",
         "category": "storytime",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Tell us about a moment you realized your parents or elders were just figuring life out too."
+        "level": "intermediate",
+        "text": "Do you prefer telling honest stories about your mistakes or only your happy wins?"
     },
     {
         "id": "st-096",
         "category": "storytime",
         "mood": "deep",
         "level": "advanced",
-        "text": "Describe a quiet turning point in your life that nobody else noticed at the time."
+        "text": "What short story from your family's past teaches you something warm about where you come from?"
     },
     {
         "id": "st-097",
         "category": "storytime",
         "mood": "deep",
         "level": "advanced",
-        "text": "Share a memory of a time you felt completely welcomed in a place where you knew nobody."
+        "text": "When did one small act of kindness from someone change how you saw a whole week?"
     },
     {
         "id": "st-098",
         "category": "storytime",
         "mood": "deep",
         "level": "advanced",
-        "text": "Tell us about a risk you took on short notice that shaped where you are today."
+        "text": "If you could sit down with your younger self and share one happy story, which one?"
     },
     {
         "id": "st-099",
         "category": "storytime",
         "mood": "deep",
         "level": "advanced",
-        "text": "Describe a moment when you learned something profound from someone much younger or older."
+        "text": "What moment from moving, starting school, or starting work made you feel more grown up?"
     },
     {
         "id": "st-100",
         "category": "storytime",
         "mood": "deep",
         "level": "advanced",
-        "text": "Share a story about something you are finally ready to try for the first time."
+        "text": "What friendship story from your life still reminds you why good people matter so much?"
     },
     {
         "id": "mv-001",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a movie or sitcom that never fails to make you laugh out loud?"
+        "level": "beginner",
+        "text": "Popcorn or candy when you watch a movie?"
     },
     {
         "id": "mv-002",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could play a 10-second cameo in any movie franchise, which movie are you walking into?"
+        "level": "beginner",
+        "text": "What is your favorite cartoon from childhood?"
     },
     {
         "id": "mv-003",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a movie snack combination that beats standard salted popcorn?"
+        "level": "beginner",
+        "text": "Do you like funny movies? Why or why not?"
     },
     {
         "id": "mv-004",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Which movie villain or sidekick secretly has the funniest lines?"
+        "level": "beginner",
+        "text": "Would you rather be a funny hero or a smart detective?"
     },
     {
         "id": "mv-005",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If your life this week were a movie genre, what would the trailer sound like?"
+        "level": "beginner",
+        "text": "Which movie animal would you like as a pet?"
     },
     {
         "id": "mv-006",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a childhood cartoon series whose theme song you can still sing from memory?"
+        "level": "beginner",
+        "text": "How much do you like action movies, from 1 to 10?"
     },
     {
         "id": "mv-007",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could borrow one fictional gadget or vehicle from any movie for the weekend, what is it?"
+        "level": "beginner",
+        "text": "What is a famous comedy movie from your country?"
     },
     {
         "id": "mv-008",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a cheesy or over-the-top action movie that you genuinely enjoy watching?"
+        "level": "beginner",
+        "text": "Comedy or superhero movies? Which is better?"
     },
     {
         "id": "mv-009",
         "category": "movies",
         "mood": "fun",
         "level": "beginner",
-        "text": "Which movie duo has the funniest chemistry on screen?"
+        "text": "What do you do during a boring movie scene?"
     },
     {
         "id": "mv-010",
         "category": "movies",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you had to survive inside a comedy TV show for a week, which show would be the most fun?"
+        "level": "beginner",
+        "text": "Do you talk during movies or stay quiet?"
     },
     {
         "id": "mv-011",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a movie quote you and your friends drop into normal conversations?"
+        "level": "beginner",
+        "text": "Who is a funny actor from your country?"
     },
     {
         "id": "mv-012",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could swap lives with any fictional character for one chaotic afternoon, who?"
+        "level": "beginner",
+        "text": "What snack do you eat most while watching TV?"
     },
     {
         "id": "mv-013",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a comedy movie with physical humor or visual gags that still cracks you up?"
+        "level": "beginner",
+        "text": "Would you rather fly like Superman or shrink very small?"
     },
     {
         "id": "mv-014",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you were casting a movie about your friend group, who plays you?"
+        "level": "beginner",
+        "text": "Which TV show theme song can you still sing?"
     },
     {
         "id": "mv-015",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a plot twist in a movie that made you gasp out loud?"
+        "level": "beginner",
+        "text": "Between 1 and 10, how brave are you with scary movies?"
     },
     {
         "id": "mv-016",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could mash up any two totally different TV shows into a crossover episode, which two?"
+        "level": "beginner",
+        "text": "How well do you remember movie lines, from 1 to 10?"
     },
     {
         "id": "mv-017",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a movie character who makes terrible decisions that are hilarious to watch?"
+        "level": "beginner",
+        "text": "If you were in a cartoon, what color would you be?"
     },
     {
         "id": "mv-018",
         "category": "movies",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Do you enjoy watching behind-the-scenes bloopers and gag reels?"
+        "level": "intermediate",
+        "text": "What do you do when a friend tells you a movie ending too early?"
     },
     {
         "id": "mv-019",
         "category": "movies",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a musical or music-filled movie that got stuck in your head for weeks?"
+        "text": "Would you rather watch a bad movie with friends or a great one alone?"
     },
     {
         "id": "mv-020",
         "category": "movies",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you had to program a three-movie sleepover marathon with snacks, what three films make the list?"
+        "text": "What is a funny TV show that people in your country still love?"
     },
     {
         "id": "mv-021",
         "category": "movies",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a sequel that you think is somehow even more fun than the original?"
+        "text": "Do you ever copy funny lines from movies with your friends?"
     },
     {
         "id": "mv-022",
         "category": "movies",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Which animated movie has jokes that are clearly written for adults?"
+        "text": "On a scale of 1 to 10, how easily can you guess a movie ending?"
     },
     {
         "id": "mv-023",
         "category": "movies",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could live in any fictional TV apartment or house, which one are you moving into?"
+        "text": "If you could visit one cartoon town for a weekend, where would you go?"
     },
     {
         "id": "mv-024",
         "category": "movies",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a heist or detective movie that kept you guessing like a game?"
+        "text": "Have you ever laughed so hard at a cinema that people looked at you?"
     },
     {
         "id": "mv-025",
         "category": "movies",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Do you enjoy mockumentary comedies?"
+        "level": "intermediate",
+        "text": "Short funny videos or long movies with big adventures? Why?"
     },
     {
         "id": "mv-026",
         "category": "movies",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a movie monster, alien, or creature you think looks weirdly cute?"
+        "text": "What happens when two people in your house want different TV shows?"
     },
     {
         "id": "mv-027",
         "category": "movies",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could delete one annoying movie cliché forever, which cliché goes first?"
+        "text": "Which cartoon character did you want to be when you were ten?"
     },
     {
         "id": "mv-028",
         "category": "movies",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a superhero or comic-book movie that is pure fun from start to finish?"
+        "text": "Do you like movies where animals can talk like humans? Why?"
     },
     {
         "id": "mv-029",
         "category": "movies",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Which fictional pet or animal sidekick from movies is your favorite?"
+        "text": "If you had to eat one movie snack forever, what would you pick?"
     },
     {
         "id": "mv-030",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you won a contest to name a new movie, what absurd title would you pitch?"
+        "level": "advanced",
+        "text": "If a movie camera followed your daily life for one week, what would look funny?"
     },
     {
         "id": "mv-031",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a movie you loved as a kid that is hilariously dramatic when you watch it now?"
+        "level": "advanced",
+        "text": "Would you rather play the main hero or a funny side character in a movie?"
     },
     {
         "id": "mv-032",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Do you talk at the screen during suspenseful movies or stay dead silent?"
+        "level": "advanced",
+        "text": "How do comedy movies in your country make jokes different from foreign movies?"
     },
     {
         "id": "mv-033",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a funny scene in a serious movie that caught you off guard?"
+        "level": "advanced",
+        "text": "If you could jump inside any movie world for one day, what would you do first?"
     },
     {
         "id": "mv-034",
         "category": "movies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could bring back one canceled TV show for one wild final episode, which show?"
+        "level": "advanced",
+        "text": "What funny mistake happens in almost every action movie that makes you smile?"
     },
     {
         "id": "mv-035",
         "category": "movies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a comfort show or movie you put on when you are tired or cooking?"
+        "level": "beginner",
+        "text": "Cinema or watching at home? Why?"
     },
     {
         "id": "mv-036",
         "category": "movies",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is the first movie you remember seeing in a theater?"
+        "text": "How often do you watch a movie?"
     },
     {
         "id": "mv-037",
         "category": "movies",
         "mood": "chill",
         "level": "beginner",
-        "text": "Which film or TV series has a soundtrack you still listen to regularly?"
+        "text": "Do you prefer subtitles or voice translation? Why?"
     },
     {
         "id": "mv-038",
         "category": "movies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Do you prefer watching movies at home on the couch or on a big theater screen?"
+        "level": "beginner",
+        "text": "What is your favorite movie to watch on rainy days?"
     },
     {
         "id": "mv-039",
         "category": "movies",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is an animated film that feels warm and timeless at any age?"
+        "text": "One long movie or three short TV episodes?"
     },
     {
         "id": "mv-040",
         "category": "movies",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer binge-watching a whole season or savoring one episode a day?"
+        "text": "Do you watch movies on your phone or on a TV?"
     },
     {
         "id": "mv-041",
         "category": "movies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a movie set in a city that made you want to visit that city immediately?"
+        "level": "beginner",
+        "text": "How late do you usually stay up watching TV?"
     },
     {
         "id": "mv-042",
         "category": "movies",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer tightly written 90-minute movies or sweeping three-hour epics?"
+        "text": "What drink goes best with a quiet movie night?"
     },
     {
         "id": "mv-043",
         "category": "movies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a cozy romantic comedy or feel-good film that actually feels genuine?"
+        "level": "beginner",
+        "text": "How much do you enjoy cooking shows, from 1 to 10?"
     },
     {
         "id": "mv-044",
         "category": "movies",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer watching series in their original language with subtitles?"
+        "text": "Do you fall asleep when watching movies in bed?"
     },
     {
         "id": "mv-045",
         "category": "movies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a film that feels like a warm blanket on a rainy afternoon?"
+        "level": "beginner",
+        "text": "What TV show is popular in your country right now?"
     },
     {
         "id": "mv-046",
         "category": "movies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Which fictional friend group or family on TV feels the warmest to hang out with?"
+        "level": "beginner",
+        "text": "Do you like nature shows about oceans and animals?"
     },
     {
         "id": "mv-047",
         "category": "movies",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy cooking, travel, or home-design shows to unwind?"
+        "text": "Would you rather watch with lights off or soft lights on?"
     },
     {
         "id": "mv-048",
         "category": "movies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a movie from your own country that you love recommending to friends abroad?"
+        "level": "beginner",
+        "text": "Who do you watch TV with most often?"
     },
     {
         "id": "mv-049",
         "category": "movies",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer spoiler-free trailers or knowing nothing before pressing play?"
+        "text": "What kind of movie do you watch on a Friday night?"
     },
     {
         "id": "mv-050",
         "category": "movies",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a nature or space documentary series that left you amazed?"
+        "text": "Do you like movies from other countries? Why?"
     },
     {
         "id": "mv-051",
         "category": "movies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Do you check critic ratings before watching a film, or just trust your mood?"
+        "level": "beginner",
+        "text": "What was the first movie you saw in a cinema?"
     },
     {
         "id": "mv-052",
         "category": "movies",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a classic older film that still feels fresh and easy to watch today?"
+        "text": "How long does it usually take you to choose a movie at night?"
     },
     {
         "id": "mv-053",
         "category": "movies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy rewatching your favorites or always hunting for something new?"
+        "level": "intermediate",
+        "text": "Do you enjoy watching the same comfortable movie again and again? Why?"
     },
     {
         "id": "mv-054",
         "category": "movies",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Which movie has the prettiest cinematography or color palette you have ever seen?"
+        "text": "If you miss five minutes of a show, do you go back or keep watching?"
     },
     {
         "id": "mv-055",
         "category": "movies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer witty dialogue-driven films or big visual adventures?"
+        "level": "intermediate",
+        "text": "Old black-and-white movies or new colorful movies? Which do you enjoy more?"
     },
     {
         "id": "mv-056",
         "category": "movies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a mini-series you finished in one weekend and loved?"
+        "level": "intermediate",
+        "text": "On a scale of 1 to 10, how important is good music in movies?"
     },
     {
         "id": "mv-057",
         "category": "movies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you ever pause movies to look up the filming locations or actors?"
+        "level": "intermediate",
+        "text": "What TV show did your whole family watch together when you were young?"
     },
     {
         "id": "mv-058",
         "category": "movies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a movie about food or cooking that always makes you hungry?"
+        "level": "intermediate",
+        "text": "If you watched one movie outside under the stars, which would you pick?"
     },
     {
         "id": "mv-059",
         "category": "movies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer late-night movie screenings or quiet afternoon matinees?"
+        "level": "intermediate",
+        "text": "Do you read movie reviews first or just press play and see?"
     },
     {
         "id": "mv-060",
         "category": "movies",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a show you watched purely because a friend insisted, and they were right?"
+        "text": "What is a quiet movie or show that helps you relax after work?"
     },
     {
         "id": "mv-061",
         "category": "movies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy anthology series where every episode is a self-contained story?"
+        "level": "intermediate",
+        "text": "Have you ever learned a new English phrase from a TV show?"
     },
     {
         "id": "mv-062",
         "category": "movies",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a movie character whose wardrobe or home style you secretly admire?"
+        "text": "Would you rather watch travel shows about food or shows about old towns?"
     },
     {
         "id": "mv-063",
         "category": "movies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer series with one big ongoing story or 'case-of-the-week' episodes?"
+        "level": "advanced",
+        "text": "What small detail like clothes, food, or music makes a movie feel cozy to you?"
     },
     {
         "id": "mv-064",
         "category": "movies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a film that captures the feeling of summer or autumn perfectly?"
+        "level": "advanced",
+        "text": "How has the way you watch movies changed since you were a child?"
     },
     {
         "id": "mv-065",
         "category": "movies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a movie poster or opening title sequence you think is iconic?"
+        "level": "advanced",
+        "text": "If you opened a small town cinema, what kind of movies would you show?"
     },
     {
         "id": "mv-066",
         "category": "movies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a show from another country that gave you a cozy glimpse of daily life there?"
+        "level": "advanced",
+        "text": "What makes a weekend movie afternoon with friends better than going out to a busy mall?"
     },
     {
         "id": "mv-067",
         "category": "movies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a film or series you watched recently that you keep recommending?"
+        "level": "advanced",
+        "text": "Do you think slower movies can feel just as exciting as fast action movies? Why?"
     },
     {
         "id": "mv-068",
         "category": "movies",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a movie ending that stayed in your head for days afterward?"
+        "level": "beginner",
+        "text": "What movie always makes you feel happy inside?"
     },
     {
         "id": "mv-069",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you could erase your memory of one film just to experience it fresh again, which one?"
+        "level": "beginner",
+        "text": "Do you like movies with happy endings? Why?"
     },
     {
         "id": "mv-070",
         "category": "movies",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a documentary that genuinely changed how you see an everyday issue?"
+        "level": "beginner",
+        "text": "Which movie character reminds you of yourself?"
     },
     {
         "id": "mv-071",
         "category": "movies",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "Which movie villain or anti-hero had a motive you could partly understand?"
+        "level": "beginner",
+        "text": "Have you ever cried during a sweet movie scene?"
     },
     {
         "id": "mv-072",
         "category": "movies",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a foreign-language film or series that deeply moved you?"
+        "level": "beginner",
+        "text": "What movie teaches a good lesson about friendship?"
     },
     {
         "id": "mv-073",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a movie that made you cry when you completely did not expect it?"
+        "level": "beginner",
+        "text": "True stories or fairy tales? Which moves you more?"
     },
     {
         "id": "mv-074",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Which TV show character had the most believable, human growth from start to finish?"
+        "level": "beginner",
+        "text": "Who is your favorite movie parent or grandparent?"
     },
     {
         "id": "mv-075",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you prefer movies with neat, hopeful endings or ambiguous, thought-provoking ones?"
+        "level": "beginner",
+        "text": "How much can a movie change your mood, from 1 to 10?"
     },
     {
         "id": "mv-076",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a historical film that made you want to read the real history afterward?"
+        "level": "beginner",
+        "text": "What movie made you want to travel somewhere?"
     },
     {
         "id": "mv-077",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a sci-fi movie whose ideas about the future feel eerily close to real life now?"
+        "level": "beginner",
+        "text": "Did a childhood movie teach you something important?"
     },
     {
         "id": "mv-078",
         "category": "movies",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "Which film handles friendship, grief, or family better than almost any other?"
+        "level": "beginner",
+        "text": "Which famous movie from your country makes you proud?"
     },
     {
         "id": "mv-079",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a movie you only truly understood when you rewatched it as an adult?"
+        "level": "beginner",
+        "text": "If you made a movie about friendship, who would play you?"
     },
     {
         "id": "mv-080",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you could interview any film director for ten minutes about their craft, what would you ask?"
+        "level": "beginner",
+        "text": "Do movies help us understand other countries better?"
     },
     {
         "id": "mv-081",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a film score or single instrumental track that gives you instant chills?"
+        "level": "beginner",
+        "text": "What movie brings back warm memories of your family?"
     },
     {
         "id": "mv-082",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever read a book first and felt the movie captured its soul—or missed it?"
+        "level": "beginner",
+        "text": "Would you rather live a quiet life or a movie life?"
     },
     {
         "id": "mv-083",
         "category": "movies",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a movie that sparked a two-hour conversation with friends afterward?"
+        "level": "beginner",
+        "text": "How often do you talk about a movie after finishing it?"
     },
     {
         "id": "mv-084",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Which actor surprised you most by stepping out of their usual type into a deep role?"
+        "level": "intermediate",
+        "text": "What movie helped you feel better during a tiring or hard week?"
     },
     {
         "id": "mv-085",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think cinema is more powerful for escaping reality or understanding reality?"
+        "level": "intermediate",
+        "text": "If you could ask one actor for life advice, who would you pick?"
     },
     {
         "id": "mv-086",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a film that gave you empathy for someone whose life looks nothing like yours?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how well do movies show real family life?"
     },
     {
         "id": "mv-087",
         "category": "movies",
         "mood": "deep",
         "level": "intermediate",
-        "text": "If you could direct a movie about one real historical moment, which moment?"
+        "text": "What is a movie scene from childhood that you still remember very clearly?"
     },
     {
         "id": "mv-088",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a TV finale that felt emotionally earned and true to the characters?"
+        "level": "intermediate",
+        "text": "Would you rather watch a movie about the past or a hopeful future?"
     },
     {
         "id": "mv-089",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a movie about music, art, or dedication that inspired you to work on your own craft?"
+        "level": "intermediate",
+        "text": "Do you think stories from your country should be shared more in cinemas?"
     },
     {
         "id": "mv-090",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think movies based on true stories have a duty to stay strictly accurate?"
+        "level": "intermediate",
+        "text": "What kind of movie story makes you feel proud to be human?"
     },
     {
         "id": "mv-091",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a short film or indie film you stumbled upon that left a lasting mark?"
+        "level": "intermediate",
+        "text": "Have you ever changed your mind about something after watching a movie?"
     },
     {
         "id": "mv-092",
         "category": "movies",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Which movie scene—with almost no dialogue—told an entire story visually?"
+        "text": "Is a great movie about exciting places or about kind people? Why?"
     },
     {
         "id": "mv-093",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a film that everyone else loved that felt hollow to you, and why?"
+        "level": "intermediate",
+        "text": "When a great movie ends, do you talk about it or sit quietly?"
     },
     {
         "id": "mv-094",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think modern streaming makes films more disposable, or helps diverse stories get told?"
+        "level": "intermediate",
+        "text": "Which book from your school days would make a wonderful movie today?"
     },
     {
         "id": "mv-095",
         "category": "movies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you could write one extra quiet scene for your favorite movie, what happens in it?"
+        "level": "intermediate",
+        "text": "If someone made a short film about your hometown, what should they show?"
     },
     {
         "id": "mv-096",
         "category": "movies",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a movie about growing up that feels painfully honest?"
+        "level": "advanced",
+        "text": "Why do you think people love watching stories about ordinary people doing kind things?"
     },
     {
         "id": "mv-097",
         "category": "movies",
         "mood": "deep",
         "level": "advanced",
-        "text": "Which fictional detective, leader, or mentor from film would you trust in real life?"
+        "text": "What movie showed you a different way of living that you had never seen?"
     },
     {
         "id": "mv-098",
         "category": "movies",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is a film that taught you something about a culture or era you knew nothing about?"
+        "text": "If you could forget one movie and watch it fresh again, which one?"
     },
     {
         "id": "mv-099",
         "category": "movies",
         "mood": "deep",
         "level": "advanced",
-        "text": "Do you think great storytelling requires conflict, or can quiet films be just as powerful?"
+        "text": "Do you think watching movies together with others feels stronger than watching alone? Why?"
     },
     {
         "id": "mv-100",
         "category": "movies",
         "mood": "deep",
         "level": "advanced",
-        "text": "If you had to pick one film to show an alien visitor what being human feels like, which film?"
+        "text": "If you made a movie about your happiest memory, what title would you choose?"
     },
     {
         "id": "gm-001",
         "category": "games",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a board game or party game that always turns everyone into dramatic actors?"
+        "level": "beginner",
+        "text": "Board games or phone games? Why?"
     },
     {
         "id": "gm-002",
         "category": "games",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could live inside any video game world as a totally safe shopkeeper, which game?"
+        "level": "beginner",
+        "text": "What is your favorite game to play with friends?"
     },
     {
         "id": "gm-003",
         "category": "games",
         "mood": "fun",
         "level": "beginner",
-        "text": "What is the funniest glitch or physics bug you ever saw in a game?"
+        "text": "Do you like card games? Which one?"
     },
     {
         "id": "gm-004",
         "category": "games",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you had to survive a zombie or alien invasion using only the items in the last game you played, how do you do?"
+        "level": "beginner",
+        "text": "How lucky are you with dice, from 1 to 10?"
     },
     {
         "id": "gm-005",
         "category": "games",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is the most absurd house rule your family or friends added to Monopoly or Uno?"
+        "level": "beginner",
+        "text": "Did you ever cheat at a board game just for fun?"
     },
     {
         "id": "gm-006",
         "category": "games",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could have a real-life 'undo last 10 seconds' button from a game, when would you mash it?"
+        "level": "beginner",
+        "text": "Would you rather play hide and seek or jump rope?"
     },
     {
         "id": "gm-007",
         "category": "games",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a childhood playground game—like freeze tag or hide-and-seek—that would be hilarious if adults played it seriously?"
+        "level": "beginner",
+        "text": "Who is the best game player in your family?"
     },
     {
         "id": "gm-008",
         "category": "games",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Do you customize your character for an hour until they look ridiculous, or jump straight in?"
+        "level": "beginner",
+        "text": "Do you get excited when you win a small game?"
     },
     {
         "id": "gm-009",
         "category": "games",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a bluffing game where you cannot keep a straight face to save your life?"
+        "level": "beginner",
+        "text": "What is a fun kids game from your country?"
     },
     {
         "id": "gm-010",
         "category": "games",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could add one chaotic rule to chess to spice it up, what changes?"
+        "level": "beginner",
+        "text": "How do you react when you lose at cards?"
     },
     {
         "id": "gm-011",
         "category": "games",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a game where half the fun is just laughing at your teammates' mistakes?"
+        "level": "beginner",
+        "text": "Racing games or cooking games? Which is more fun?"
     },
     {
         "id": "gm-012",
         "category": "games",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you won a golden trophy in any silly mini-game—like Mario Kart or bowling—which one?"
+        "level": "beginner",
+        "text": "How often do you play games on your phone?"
     },
     {
         "id": "gm-013",
         "category": "games",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a game you tried once and immediately realized you were hilariously bad at?"
+        "level": "beginner",
+        "text": "Have you ever laughed too hard during a party game?"
     },
     {
         "id": "gm-014",
         "category": "games",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If your daily chores earned XP and leveled you up, which chore gives the most XP?"
+        "level": "beginner",
+        "text": "Would you rather play on a team or play alone?"
     },
     {
         "id": "gm-015",
         "category": "games",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a funny trash-talk phrase or celebration dance you use when you win?"
+        "level": "beginner",
+        "text": "What is the funniest board game rule you know?"
     },
     {
         "id": "gm-016",
         "category": "games",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could summon one power-up mushroom, shield, or fast-travel point in real life, which one?"
+        "level": "beginner",
+        "text": "If you won a toy prize, what would you choose?"
     },
     {
         "id": "gm-017",
         "category": "games",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a card game or dice game you can teach someone in 60 seconds that gets wild fast?"
+        "level": "beginner",
+        "text": "From 1 to 10, how good are your card game skills?"
     },
     {
         "id": "gm-018",
         "category": "games",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Have you ever had a dramatic comeback win when everyone thought you were finished?"
+        "level": "intermediate",
+        "text": "What do you do when someone forgets the rules halfway through a game?"
     },
     {
         "id": "gm-019",
         "category": "games",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a carnival or arcade game you always spend too many tokens trying to win?"
+        "text": "Would you rather play a drawing game or a word guessing game at parties?"
     },
     {
         "id": "gm-020",
         "category": "games",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could voice-act any video game character or NPC, what would your catchphrase be?"
+        "text": "What traditional street game do children still play in your hometown today?"
     },
     {
         "id": "gm-021",
         "category": "games",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a game that looks cute and innocent, then secretly ruins alliances?"
+        "text": "Have you ever played a funny game during a long bus or car trip?"
     },
     {
         "id": "gm-022",
         "category": "games",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you had to beat a boss level to unlock Friday evening, what does that boss look like?"
+        "text": "On a scale of 1 to 10, can you hide your smile in games?"
     },
     {
         "id": "gm-023",
         "category": "games",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a trivia category where you unexpectedly dominate?"
+        "text": "Do you like games that need fast hands or games that need smart thinking?"
     },
     {
         "id": "gm-024",
         "category": "games",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Do you ever try the mischievous path in games just to see what happens?"
+        "text": "If you could invent a silly new sport, what ball would people use?"
     },
     {
         "id": "gm-025",
         "category": "games",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a rhythm or dance game that got your heart racing and everyone laughing?"
+        "text": "What happens in your family when someone wins three rounds in a row?"
     },
     {
         "id": "gm-026",
         "category": "games",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could invent a terrible, hilarious board game, what would players have to do?"
+        "text": "Do you prefer short five-minute games or long games that last all evening?"
     },
     {
         "id": "gm-027",
         "category": "games",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a game piece or token color you refuse to let anyone else take?"
+        "text": "Which video game character would be the funniest roommate to live with?"
     },
     {
         "id": "gm-028",
         "category": "games",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Have you ever played a game with someone who misunderstood one rule the entire time?"
+        "level": "intermediate",
+        "text": "Board games around a table or running games outside in the grass? Why?"
     },
     {
         "id": "gm-029",
         "category": "games",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is an escape-room puzzle or riddle that stumped your whole group in a funny way?"
+        "text": "What funny excuse do you give when you lose a game by one point?"
     },
     {
         "id": "gm-030",
         "category": "games",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could bring three friends together for a chaotic game night tonight, what is on the table?"
+        "level": "advanced",
+        "text": "If you created a party game for strangers learning English, how would people play it?"
     },
     {
         "id": "gm-031",
         "category": "games",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a mobile game you downloaded 'just to try' and accidentally played for hours?"
+        "level": "advanced",
+        "text": "Would you rather play in a big game arcade for free or have a game table?"
     },
     {
         "id": "gm-032",
         "category": "games",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Do you prefer games of pure skill, or games with pure luck and chaos?"
+        "level": "advanced",
+        "text": "What makes a simple game with paper and pen feel just as fun as digital games?"
     },
     {
         "id": "gm-033",
         "category": "games",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is a retro arcade game you still think is ridiculously fun?"
+        "level": "advanced",
+        "text": "Why do people sometimes laugh even more when everyone is losing a silly game together?"
     },
     {
         "id": "gm-034",
         "category": "games",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is your go-to icebreaker game for a room of strangers?"
+        "level": "advanced",
+        "text": "If every adult had to play one schoolyard game once a week, which should we choose?"
     },
     {
         "id": "gm-035",
         "category": "games",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a cozy farming, building, or life-sim game you can relax in for hours?"
+        "level": "beginner",
+        "text": "Chess or puzzles? Which relaxes you more?"
     },
     {
         "id": "gm-036",
         "category": "games",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What was the very first video game, board game, or card game you remember playing?"
+        "level": "beginner",
+        "text": "Do you like putting puzzles together? Why or why not?"
     },
     {
         "id": "gm-037",
         "category": "games",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a puzzle, word game, or Sudoku you play quietly to unwind?"
+        "text": "How often do you play word games?"
     },
     {
         "id": "gm-038",
         "category": "games",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer playing with a controller, mouse and keyboard, or physical cards and dice?"
+        "text": "What is your favorite game for a rainy Sunday?"
     },
     {
         "id": "gm-039",
         "category": "games",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Which video game soundtrack is so relaxing you listen to it while studying or working?"
+        "level": "beginner",
+        "text": "Do you play games before you go to sleep?"
     },
     {
         "id": "gm-040",
         "category": "games",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a game you have replayed simply because the world feels comforting?"
+        "level": "beginner",
+        "text": "Morning games or evening games? When do you play?"
     },
     {
         "id": "gm-041",
         "category": "games",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy jigsaw puzzles, crosswords, or Wordle with morning coffee?"
+        "text": "Between 1 and 10, how patient are you with puzzles?"
     },
     {
         "id": "gm-042",
         "category": "games",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a two-player game that is perfect for a rainy evening indoors?"
+        "text": "Do you know how to play chess?"
     },
     {
         "id": "gm-043",
         "category": "games",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer exploring open worlds at your own pace or following structured levels?"
+        "text": "What card game do older people play in your country?"
     },
     {
         "id": "gm-044",
         "category": "games",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a game you love playing on a train, bus, or flight?"
+        "text": "Do you like quiet farm or building games?"
     },
     {
         "id": "gm-045",
         "category": "games",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Do you prefer cooperative games where everyone teams up or friendly competition?"
+        "level": "beginner",
+        "text": "Playing cards in a cafe or at home?"
     },
     {
         "id": "gm-046",
         "category": "games",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a classic 52-card deck game your family plays on holidays?"
+        "text": "How many puzzle pieces can you finish in one day?"
     },
     {
         "id": "gm-047",
         "category": "games",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy city-building or tycoon games where you quietly design towns?"
+        "text": "What toy did you love most as a small child?"
     },
     {
         "id": "gm-048",
         "category": "games",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a relaxing puzzle game you play before going to sleep?"
+        "text": "Would you rather build with wooden blocks or clay?"
     },
     {
         "id": "gm-049",
         "category": "games",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you like reading the instruction manual carefully or learning as you go?"
+        "text": "Do you listen to music while you play games?"
     },
     {
         "id": "gm-050",
         "category": "games",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a game you played with siblings or cousins growing up that brings back warm memories?"
+        "level": "beginner",
+        "text": "What game helps you wake up your brain?"
     },
     {
         "id": "gm-051",
         "category": "games",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer bright, hand-drawn art styles or realistic 3D graphics?"
+        "text": "How popular are board games in your country, from 1 to 10?"
     },
     {
         "id": "gm-052",
         "category": "games",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a miniature, tile, or wooden board game that feels satisfying just to touch?"
+        "text": "Do you like doing a crossword puzzle with tea or coffee in the morning?"
     },
     {
         "id": "gm-053",
         "category": "games",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy watching cozy gameplay streams or speedruns to relax?"
+        "level": "intermediate",
+        "text": "What was the first board game or card game you learned to play well?"
     },
     {
         "id": "gm-054",
         "category": "games",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a browser or flash game from years ago you remember fondly?"
+        "level": "intermediate",
+        "text": "Do you find it relaxing to build small houses or gardens inside a game?"
     },
     {
         "id": "gm-055",
         "category": "games",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer short 10-minute rounds or slow, thoughtful weekend sessions?"
+        "level": "intermediate",
+        "text": "What happens if the last piece of your picture puzzle goes missing?"
     },
     {
         "id": "gm-056",
         "category": "games",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a traditional board or tile game from your country or culture?"
+        "level": "intermediate",
+        "text": "Word search puzzles on paper or on a tablet screen? Which feels better?"
     },
     {
         "id": "gm-057",
         "category": "games",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy word games and vocabulary puzzles in a second language?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how often do you play games just to pass time waiting?"
     },
     {
         "id": "gm-058",
         "category": "games",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a game that feels like taking a quiet digital vacation?"
+        "level": "intermediate",
+        "text": "Which slow game from your country do neighbors play outside on warm evenings?"
     },
     {
         "id": "gm-059",
         "category": "games",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer playing solo in silence or chatting casually on voice?"
+        "level": "intermediate",
+        "text": "If you could spend an afternoon playing one old game again, which would you pick?"
     },
     {
         "id": "gm-060",
         "category": "games",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a sports or racing game you enjoy playing casually with friends?"
+        "level": "intermediate",
+        "text": "Do you ever make up your own easy house rules for a card game?"
     },
     {
         "id": "gm-061",
         "category": "games",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Do you like collecting every little item in a game or just enjoying the main journey?"
+        "text": "Would you rather solve a mystery puzzle alone or talk through clues with someone?"
     },
     {
         "id": "gm-062",
         "category": "games",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a board game on your shelf you are waiting for a calm Sunday to play?"
+        "text": "How long do you usually play a phone game before taking a short break?"
     },
     {
         "id": "gm-063",
         "category": "games",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer turn-based games where you can sip tea while thinking?"
+        "level": "advanced",
+        "text": "Why do you think calm games like chess or puzzles stay popular for hundreds of years?"
     },
     {
         "id": "gm-064",
         "category": "games",
         "mood": "chill",
         "level": "advanced",
-        "text": "What is a game whose scenery—forests, oceans, cozy towns—you love just walking through?"
+        "text": "If you opened a cozy board game cafe, what snacks and seats would you offer?"
     },
     {
         "id": "gm-065",
         "category": "games",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy scavenger hunts or geocaching outdoors?"
+        "level": "advanced",
+        "text": "What makes sitting at a table with real wooden game pieces feel different from a screen?"
     },
     {
         "id": "gm-066",
         "category": "games",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a game you introduced to a friend and watched them fall in love with?"
+        "level": "advanced",
+        "text": "How do you decide when a phone game is relaxing versus taking too much free time?"
     },
     {
         "id": "gm-067",
         "category": "games",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "If you could only keep three games—digital or physical—for five years, which three?"
+        "level": "advanced",
+        "text": "What peaceful game or activity would you teach a friend who feels very tired after work?"
     },
     {
         "id": "gm-068",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a video game or story-driven game that genuinely surprised you with an emotional story?"
+        "level": "beginner",
+        "text": "Is a fair game better than an easy win? Why?"
     },
     {
         "id": "gm-069",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What game taught you the hardest lesson about patience, planning, or teamwork?"
+        "level": "beginner",
+        "text": "Who taught you your favorite childhood game?"
     },
     {
         "id": "gm-070",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think video games deserve to be treated as a serious art form like film and literature?"
+        "level": "beginner",
+        "text": "Do games help people make new friends easily?"
     },
     {
         "id": "gm-071",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a game with moral choices that actually made you pause and think before clicking?"
+        "level": "beginner",
+        "text": "What popular game reminds you of your hometown?"
     },
     {
         "id": "gm-072",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever made a real, lasting friendship through an online or tabletop game?"
+        "level": "beginner",
+        "text": "Should adults still play games every week? Why?"
     },
     {
         "id": "gm-073",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Why do you think humans have loved inventing games across every culture in history?"
+        "level": "beginner",
+        "text": "Playing fair or winning fast? Which matters more?"
     },
     {
         "id": "gm-074",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a game that taught you a real-world skill like geography, strategy, or communication?"
+        "level": "beginner",
+        "text": "Have you ever let a young child win on purpose?"
     },
     {
         "id": "gm-075",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think physical board games create better human connection than digital multiplayer?"
+        "level": "beginner",
+        "text": "How kind are you when losing, from 1 to 10?"
     },
     {
         "id": "gm-076",
         "category": "games",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What makes a game truly fair, and when does competition stop being fun?"
+        "level": "beginner",
+        "text": "What can a team game teach young children?"
     },
     {
         "id": "gm-077",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever played a game that changed how you look at history, war, or society?"
+        "level": "beginner",
+        "text": "Do you play games with your grandparents or parents?"
     },
     {
         "id": "gm-078",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a role-playing character you created that felt like exploring another side of yourself?"
+        "level": "beginner",
+        "text": "Which game brings your whole family together?"
     },
     {
         "id": "gm-079",
         "category": "games",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "Do you think losing gracefully is harder—and more revealing—than winning?"
+        "level": "beginner",
+        "text": "Which old game would you love to teach young kids?"
     },
     {
         "id": "gm-080",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a game that took you dozens of tries to beat, and what kept you going?"
+        "level": "beginner",
+        "text": "How should friends handle someone who breaks a game rule?"
     },
     {
         "id": "gm-081",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How does playing a game together help people connect even when they barely share a language?"
+        "level": "beginner",
+        "text": "Do you remember a happy game day from school?"
     },
     {
         "id": "gm-082",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is the difference between a game that respects your time and one designed just to hook you?"
+        "level": "beginner",
+        "text": "Would you rather play with everyone or only best players?"
     },
     {
         "id": "gm-083",
         "category": "games",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "Do you think luck in games teaches us something true about real life?"
+        "level": "beginner",
+        "text": "How often do families play together in your country?"
     },
     {
         "id": "gm-084",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a cooperative game moment where everyone had to trust each other completely?"
+        "level": "intermediate",
+        "text": "What is one helpful life lesson you learned from playing games as a kid?"
     },
     {
         "id": "gm-085",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever noticed how differently people behave when given anonymous power in a game?"
+        "level": "intermediate",
+        "text": "Do you think games where everyone works as a team are nicer than racing games?"
     },
     {
         "id": "gm-086",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a puzzle or mystery game that made you realize how your own brain solves problems?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how calm do you stay during a close game?"
     },
     {
         "id": "gm-087",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think adults forget how to play just for the sake of playing?"
+        "level": "intermediate",
+        "text": "What happens when a player encourages their teammate instead of getting angry?"
     },
     {
         "id": "gm-088",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a game world whose philosophy, lore, or themes stayed with you for years?"
+        "level": "intermediate",
+        "text": "Have you ever become close friends with someone you first met through a game?"
     },
     {
         "id": "gm-089",
         "category": "games",
         "mood": "deep",
         "level": "intermediate",
-        "text": "How has gaming changed from living-room split-screen to global online lobbies?"
+        "text": "Should schools give students more time for outdoor play every day? Why?"
     },
     {
         "id": "gm-090",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a game you outgrew, and what does that say about how your tastes evolved?"
+        "level": "intermediate",
+        "text": "What game memory from childhood still puts a big smile on your face?"
     },
     {
         "id": "gm-091",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think cheering for teammates or helping beginners is the best part of multiplayer?"
+        "level": "intermediate",
+        "text": "Would you rather learn a game from another country or share one from yours?"
     },
     {
         "id": "gm-092",
         "category": "games",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What makes a game mechanic feel deeply satisfying rather than repetitive?"
+        "text": "How do you help a shy person feel welcome during a group game?"
     },
     {
         "id": "gm-093",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever learned empathy by playing through a story from someone else's perspective?"
+        "level": "intermediate",
+        "text": "If you kept only one board game for your family, which would it be?"
     },
     {
         "id": "gm-094",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think esports require the same mental discipline as traditional sports?"
+        "level": "intermediate",
+        "text": "Do you think losing kindly is a harder skill than winning? Why?"
     },
     {
         "id": "gm-095",
         "category": "games",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a childhood game that taught you how to negotiate rules with other kids?"
+        "level": "intermediate",
+        "text": "Why do people of different ages still laugh together over a simple card game?"
     },
     {
         "id": "gm-096",
         "category": "games",
         "mood": "deep",
         "level": "advanced",
-        "text": "How do you balance enjoying games as a hobby without letting them eat all your sleep?"
+        "text": "How can playing a simple game help two people who speak different languages feel connected?"
     },
     {
         "id": "gm-097",
         "category": "games",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a game ending that felt bittersweet or thought-provoking?"
+        "level": "advanced",
+        "text": "What do you notice about a person's character when you play a long game with them?"
     },
     {
         "id": "gm-098",
         "category": "games",
         "mood": "deep",
         "level": "advanced",
-        "text": "If you could design a game meant purely to bring strangers together kindly, how would it work?"
+        "text": "Which playful habit from childhood would you love to bring back into adult life?"
     },
     {
         "id": "gm-099",
         "category": "games",
         "mood": "deep",
         "level": "advanced",
-        "text": "What does the way someone plays a board game tell you about their real-life personality?"
+        "text": "Why is it healthy for busy adults to spend an hour doing something just for fun?"
     },
     {
         "id": "gm-100",
         "category": "games",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What makes a game truly unforgettable years after you stop playing it?"
+        "level": "advanced",
+        "text": "Do modern video games bring friends closer together, or are outdoor games still better? Why?"
     },
     {
         "id": "hb-001",
         "category": "hobbies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a hobby you tried once and immediately realized you had zero natural talent for—but still laughed?"
+        "level": "beginner",
+        "text": "Drawing or taking photos? Which do you prefer?"
     },
     {
         "id": "hb-002",
         "category": "hobbies",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you were given $500 tonight that could ONLY be spent on a wild new hobby, what are you buying?"
+        "level": "beginner",
+        "text": "What is your favorite fun weekend hobby?"
     },
     {
         "id": "hb-003",
         "category": "hobbies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a small party trick—like juggling, origami, or magic—you wish you could pull off?"
+        "level": "beginner",
+        "text": "Do you like baking sweet cakes or cookies?"
     },
     {
         "id": "hb-004",
         "category": "hobbies",
         "mood": "fun",
         "level": "beginner",
-        "text": "What is the weirdest or funniest DIY project you ever attempted?"
+        "text": "From 1 to 10, how good are you at drawing?"
     },
     {
         "id": "hb-005",
         "category": "hobbies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could turn any mundane chore into an Olympic hobby sport, which chore wins you gold?"
+        "level": "beginner",
+        "text": "Did you collect stickers or cards as a child?"
     },
     {
         "id": "hb-006",
         "category": "hobbies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a niche hobby someone you know has that sounds completely made up until you see it?"
+        "level": "beginner",
+        "text": "Would you rather learn to dance or play guitar?"
     },
     {
         "id": "hb-007",
         "category": "hobbies",
         "mood": "fun",
-        "level": "advanced",
-        "text": "Have you ever bought all the gear for a hobby, used it twice, and turned it into room decor?"
+        "level": "beginner",
+        "text": "What funny thing do you enjoy making by hand?"
     },
     {
         "id": "hb-008",
         "category": "hobbies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you opened a quirky weekend club in your neighborhood, what would the club do?"
+        "level": "beginner",
+        "text": "How often do you sing in the shower?"
     },
     {
         "id": "hb-009",
         "category": "hobbies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a hobby that looks ridiculously easy in short videos until you try it yourself?"
+        "level": "beginner",
+        "text": "What is a popular craft hobby in your country?"
     },
     {
         "id": "hb-010",
         "category": "hobbies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is the ugliest or funniest handmade thing you ever created and kept anyway?"
+        "level": "beginner",
+        "text": "What is your first move when your homemade cake burns?"
     },
     {
         "id": "hb-011",
         "category": "hobbies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could instantly master one flashy skill just to surprise your friends, what is it?"
+        "level": "beginner",
+        "text": "Do you like painting with water or with colored pencils?"
     },
     {
         "id": "hb-012",
         "category": "hobbies",
         "mood": "fun",
         "level": "beginner",
-        "text": "Do you enjoy thrifting or flea-market hunting for weird treasures?"
+        "text": "Would you rather paint with bright colors or fold paper flowers?"
     },
     {
         "id": "hb-013",
         "category": "hobbies",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a childhood collection—stickers, rocks, cards, bottle caps—you took way too seriously?"
+        "level": "beginner",
+        "text": "Which new hobby would you love to learn for free?"
     },
     {
         "id": "hb-014",
         "category": "hobbies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you had to enter a local talent show tomorrow with a hobby, what is your act?"
+        "level": "beginner",
+        "text": "Have you ever made pizza dough at home?"
     },
     {
         "id": "hb-015",
         "category": "hobbies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a hobby you started purely because a friend dragged you along?"
+        "level": "beginner",
+        "text": "How messy is your kitchen after cooking, from 1 to 10?"
     },
     {
         "id": "hb-016",
         "category": "hobbies",
         "mood": "fun",
         "level": "beginner",
-        "text": "Have you ever tried baking or decorating a cake that looked nothing like the picture?"
+        "text": "Do you like trying new hairstyles or fun clothes?"
     },
     {
         "id": "hb-017",
         "category": "hobbies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a hobby that guarantees messy hands or paint on your clothes?"
+        "level": "beginner",
+        "text": "What funny gift did you make for a friend?"
     },
     {
         "id": "hb-018",
         "category": "hobbies",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could build a giant LEGO set or model of anything in the world, what are you building?"
+        "level": "intermediate",
+        "text": "What happens when you try a new cooking recipe without checking all steps?"
     },
     {
         "id": "hb-019",
         "category": "hobbies",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a dance style you love trying at parties even if you do not know the steps?"
+        "text": "Would you rather make cute clay mugs or paint bright pictures on shirts?"
     },
     {
         "id": "hb-020",
         "category": "hobbies",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Do you enjoy karaoke, improv comedy, or acting out dramatic scenes for fun?"
+        "level": "intermediate",
+        "text": "Have you ever started a hobby for one week and then stopped? What was it?"
     },
     {
         "id": "hb-021",
         "category": "hobbies",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a hobby where being terrible at it is half the entertainment?"
+        "text": "What handmade craft or food do people in your country love making during holidays?"
     },
     {
         "id": "hb-022",
         "category": "hobbies",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could borrow a friend's cool hobby setup—pottery wheel, telescope, drone—for one weekend, which one?"
+        "level": "intermediate",
+        "text": "On a scale of 1 to 10, how good does fixing something feel?"
     },
     {
         "id": "hb-023",
         "category": "hobbies",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a bizarre food or drink hobby—like making hot sauce or crazy latte art—you want to try?"
+        "text": "If you got a box full of art supplies today, what would you make first?"
     },
     {
         "id": "hb-024",
         "category": "hobbies",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Have you ever gotten weirdly competitive about a casual hobby like bowling or trivia?"
+        "level": "intermediate",
+        "text": "Do you like taking funny selfies with friends or pretty photos of the sky?"
     },
     {
         "id": "hb-025",
         "category": "hobbies",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a hobby you secretly watch experts do on YouTube at 1 a.m.?"
+        "text": "Making paper planes or folding little paper animals? Which can you do better?"
     },
     {
         "id": "hb-026",
         "category": "hobbies",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you had to teach a 5-minute crash course in a fun skill right now, what are we learning?"
+        "level": "intermediate",
+        "text": "What funny painting or drawing did you make when you were in primary school?"
     },
     {
         "id": "hb-027",
         "category": "hobbies",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a hobby that gives you the best excuse to wear funny gear or aprons?"
+        "text": "Do you buy too many notebooks or pens just because they look cute?"
     },
     {
         "id": "hb-028",
         "category": "hobbies",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Have you ever customized or painted your own sneakers, mug, or phone case?"
+        "level": "intermediate",
+        "text": "What silly collection do you have or would you love to start one day?"
     },
     {
         "id": "hb-029",
         "category": "hobbies",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a seasonal hobby—like carving pumpkins or building snow forts—you still love?"
+        "level": "intermediate",
+        "text": "If you had a whole free Saturday to try magic tricks, would you do it?"
     },
     {
         "id": "hb-030",
         "category": "hobbies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could start a band, podcast, or food truck with friends as a hobby, which one?"
+        "level": "advanced",
+        "text": "If you taught a fun one-hour class about something you enjoy, what would students learn?"
     },
     {
         "id": "hb-031",
         "category": "hobbies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a board-building or miniature-painting hobby that looks oddly satisfying?"
+        "level": "advanced",
+        "text": "What is a funny mistake that happened when you tried making or cooking something new?"
     },
     {
         "id": "hb-032",
         "category": "hobbies",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Do you enjoy geocaching or turning normal walks into treasure hunts?"
+        "level": "advanced",
+        "text": "Would you rather have a big craft room with every tool or a sunny garden kitchen?"
     },
     {
         "id": "hb-033",
         "category": "hobbies",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a hobby you only do on vacation because you feel fearless away from home?"
+        "level": "advanced",
+        "text": "Why do people enjoy making cute things even when they do not look perfect at all?"
     },
     {
         "id": "hb-034",
         "category": "hobbies",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is the funniest compliment someone gave something you made?"
+        "level": "advanced",
+        "text": "If you could swap hobbies with your best friend for a month, what would you try?"
     },
     {
         "id": "hb-035",
         "category": "hobbies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a hobby you have kept for years that reliably brings you quiet joy?"
+        "level": "beginner",
+        "text": "Reading a book or listening to music? Why?"
     },
     {
         "id": "hb-036",
         "category": "hobbies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Do you prefer hobbies you do with your hands or mental hobbies like reading and puzzles?"
+        "level": "beginner",
+        "text": "How often do you water plants at home?"
     },
     {
         "id": "hb-037",
         "category": "hobbies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a hobby that helps you completely forget about stress after work or school?"
+        "level": "beginner",
+        "text": "Do you like walking in parks or by water?"
     },
     {
         "id": "hb-038",
         "category": "hobbies",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy taking care of houseplants, herbs, or a small balcony garden?"
+        "text": "What is your favorite quiet hobby after work?"
     },
     {
         "id": "hb-039",
         "category": "hobbies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a relaxing evening hobby that does not involve a phone or TV screen?"
+        "level": "beginner",
+        "text": "Gardening outside or knitting on the sofa?"
     },
     {
         "id": "hb-040",
         "category": "hobbies",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy photography—capturing landscapes, street corners, food, or clouds?"
+        "text": "Do you keep a small notebook or diary?"
     },
     {
         "id": "hb-041",
         "category": "hobbies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a hobby you can enjoy in just 15 quiet minutes a day?"
+        "level": "beginner",
+        "text": "Between 1 and 10, how much do you like cooking?"
     },
     {
         "id": "hb-042",
         "category": "hobbies",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you like making playlists or curating music for different moods and seasons?"
+        "text": "What kind of flowers would you like to grow?"
     },
     {
         "id": "hb-043",
         "category": "hobbies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a cozy rainy-weekend hobby—like baking bread, sketching, or knitting?"
+        "level": "beginner",
+        "text": "Do you like sewing buttons or fixing old clothes?"
     },
     {
         "id": "hb-044",
         "category": "hobbies",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy stargazing, birdwatching, or noticing trees on slow walks?"
+        "text": "How many hours of free time do you have daily?"
     },
     {
         "id": "hb-045",
         "category": "hobbies",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What is a culinary hobby—tea tasting, coffee brewing, or pasta making—you enjoy?"
+        "level": "beginner",
+        "text": "Do you enjoy coloring books for adults?"
     },
     {
         "id": "hb-046",
         "category": "hobbies",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer solo creative time with music on or chatting while crafting with friends?"
+        "text": "What hobby did your mom or dad enjoy?"
     },
     {
         "id": "hb-047",
         "category": "hobbies",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a hobby that gets you outside in cool morning air?"
+        "text": "What calm hobby do older people love in your country?"
     },
     {
         "id": "hb-048",
         "category": "hobbies",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy journaling, scrapbooking, or keeping a travel notebook?"
+        "text": "Do you prefer indoor hobbies or outdoor hobbies?"
     },
     {
         "id": "hb-049",
         "category": "hobbies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a tool or notebook for your hobby that simply feels great to use?"
+        "level": "beginner",
+        "text": "Would you rather go fishing or go bird watching?"
     },
     {
         "id": "hb-050",
         "category": "hobbies",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy calligraphy, fountain pens, or neat handwriting?"
+        "text": "What do you do with free time on Sundays?"
     },
     {
         "id": "hb-051",
         "category": "hobbies",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What is a physical hobby—like swimming, yoga, or cycling—that feels peaceful rather than intense?"
+        "level": "beginner",
+        "text": "From 1 to 10, how tidy is your kitchen table?"
     },
     {
         "id": "hb-052",
         "category": "hobbies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you like browsing farmers' markets, bookstores, or craft fairs on weekends?"
+        "level": "intermediate",
+        "text": "Do you enjoy taking slow evening walks and noticing small things in nature?"
     },
     {
         "id": "hb-053",
         "category": "hobbies",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a hobby you gave up for a while and recently came back to?"
+        "text": "What vegetable or herb would you love to grow on a sunny window shelf?"
     },
     {
         "id": "hb-054",
         "category": "hobbies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer following step-by-step patterns or improvising freely?"
+        "level": "intermediate",
+        "text": "If you had a whole quiet weekend with no phone, what hobby would you do?"
     },
     {
         "id": "hb-055",
         "category": "hobbies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a simple DIY home project that made your space feel warmer?"
+        "level": "intermediate",
+        "text": "Writing letters by hand or painting small postcards? Which sounds nicer to you?"
     },
     {
         "id": "hb-056",
         "category": "hobbies",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Do you enjoy pressing flowers, collecting sea glass, or organizing photo albums?"
+        "level": "intermediate",
+        "text": "How happy do you feel after cleaning a room, from 1 to 10?"
     },
     {
         "id": "hb-057",
         "category": "hobbies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a slow, meditative hobby you would love to try in retirement?"
+        "level": "intermediate",
+        "text": "How do you spend a rainy afternoon when you feel bored?"
     },
     {
         "id": "hb-058",
         "category": "hobbies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you like keeping a reading log, movie diary, or recipe binder?"
+        "level": "intermediate",
+        "text": "What quiet craft like knitting or tea making is loved in your country?"
     },
     {
         "id": "hb-059",
         "category": "hobbies",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a hobby you share quietly with a parent, sibling, or close friend?"
+        "text": "Do you like keeping old photos in paper albums or only on your phone?"
     },
     {
         "id": "hb-060",
         "category": "hobbies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy woodworking, mending clothes, or fixing bicycles?"
+        "level": "intermediate",
+        "text": "Did you enjoy art class or music class more when you were young?"
     },
     {
         "id": "hb-061",
         "category": "hobbies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a hobby that makes great homemade gifts for birthdays?"
+        "level": "intermediate",
+        "text": "How often do you visit a library, bookshop, or quiet park near your home?"
     },
     {
         "id": "hb-062",
         "category": "hobbies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer indoor hobbies by a window or outdoor hobbies in parks?"
+        "level": "intermediate",
+        "text": "Would you rather learn to paint pictures or make small clay cups?"
     },
     {
         "id": "hb-063",
         "category": "hobbies",
         "mood": "chill",
         "level": "advanced",
-        "text": "What is a cultural craft or folk art from your country you admire?"
+        "text": "What hobby helps you slow down and forget about busy work messages for a while?"
     },
     {
         "id": "hb-064",
         "category": "hobbies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy crosswords, chess puzzles, or logic grids with a hot drink?"
+        "level": "advanced",
+        "text": "If you built a cozy hobby corner at home, what would you put inside?"
     },
     {
         "id": "hb-065",
         "category": "hobbies",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a hobby that pairs perfectly with listening to an audiobook?"
+        "level": "advanced",
+        "text": "How have your favorite free-time activities changed over the last five or ten years?"
     },
     {
         "id": "hb-066",
         "category": "hobbies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a hobby project you are looking forward to working on this month?"
+        "level": "advanced",
+        "text": "Do you think working with your hands feels more restful than looking at a phone? Why?"
     },
     {
         "id": "hb-067",
         "category": "hobbies",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "If you had five extra free hours every week, how would you spend them?"
+        "level": "advanced",
+        "text": "What simple weekend habit from your country helps people feel calm and rested?"
     },
     {
         "id": "hb-068",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How did your favorite hobby find you, and why has it stayed in your life?"
+        "level": "beginner",
+        "text": "What hobby makes you feel proud of yourself?"
     },
     {
         "id": "hb-069",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a hobby that taught you the most about patience and letting go of perfection?"
+        "level": "beginner",
+        "text": "Do hobbies help us feel happier every week?"
     },
     {
         "id": "hb-070",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think everyone needs at least one creative outlet they never try to monetize?"
+        "level": "beginner",
+        "text": "Who gave you your first hobby tool or book?"
     },
     {
         "id": "hb-071",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is something handmade you created that carries real emotional meaning for you?"
+        "level": "beginner",
+        "text": "Do you prefer doing hobbies alone or with friends?"
     },
     {
         "id": "hb-072",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How has a hobby helped you through a stressful, lonely, or uncertain season of life?"
+        "level": "beginner",
+        "text": "What skill do you wish to keep for life?"
     },
     {
         "id": "hb-073",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a hobby that introduced you to people from totally different backgrounds or countries?"
+        "level": "beginner",
+        "text": "Handmade gifts or store gifts? Which feels warmer?"
     },
     {
         "id": "hb-074",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think being a beginner at something new as an adult is good for the ego?"
+        "level": "beginner",
+        "text": "How creative do you feel, from 1 to 10?"
     },
     {
         "id": "hb-075",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a skill from a hobby that unexpectedly made you better at your job or relationships?"
+        "level": "beginner",
+        "text": "What traditional craft from your country do you love?"
     },
     {
         "id": "hb-076",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Why do you think humans still love making things by hand in an automated world?"
+        "level": "beginner",
+        "text": "Have you ever shared food you cooked with neighbors?"
     },
     {
         "id": "hb-077",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a creative hobby you keep completely private—just for yourself—without posting online?"
+        "level": "beginner",
+        "text": "How often do you make time for your hobby?"
     },
     {
         "id": "hb-078",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever noticed how a slow hobby changes the way you experience time?"
+        "level": "beginner",
+        "text": "What hobby did you enjoy most as a child?"
     },
     {
         "id": "hb-079",
         "category": "hobbies",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a childhood hobby you wish you had never stopped doing?"
+        "level": "beginner",
+        "text": "Would you rather make music or write short stories?"
     },
     {
         "id": "hb-080",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you prefer hobbies focused on a finished result or hobbies where the process is the point?"
+        "level": "beginner",
+        "text": "Should every child learn to cook one easy meal?"
     },
     {
         "id": "hb-081",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a hobby that taught you it is okay to be bad at something before you get good?"
+        "level": "beginner",
+        "text": "How do you stay patient when a craft project goes wrong?"
     },
     {
         "id": "hb-082",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do hobbies reveal who we are when nobody is paying or grading us?"
+        "level": "beginner",
+        "text": "Can a hobby help you meet kind people?"
     },
     {
         "id": "hb-083",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a traditional skill from an older generation you want to learn before it fades?"
+        "level": "beginner",
+        "text": "What hobby would you love to try next year?"
     },
     {
         "id": "hb-084",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever restored or repaired something old instead of throwing it away, and how did it feel?"
+        "level": "intermediate",
+        "text": "Is it better to try many hobbies or become very good at just one?"
     },
     {
         "id": "hb-085",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a hobby that makes you pay closer attention to small details in the everyday world?"
+        "level": "intermediate",
+        "text": "What handmade item from a family member still means a lot to you today?"
     },
     {
         "id": "hb-086",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think social media helps niche hobbies thrive or turns fun into comparison?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how happy does it make you to give a handmade gift?"
     },
     {
         "id": "hb-087",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a hobby you started to meet people, and what did you learn about community?"
+        "level": "intermediate",
+        "text": "Do you think every person needs at least one hobby that is not about money?"
     },
     {
         "id": "hb-088",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How does doing something with your hands affect your mind when you feel overwhelmed?"
+        "level": "intermediate",
+        "text": "If you could teach one traditional skill to young people, which would you pick?"
     },
     {
         "id": "hb-089",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a hobby where you love looking back at how much you grew over a year?"
+        "level": "intermediate",
+        "text": "What hobby helped you learn patience when something took a long time to finish?"
     },
     {
         "id": "hb-090",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever shared a hobby with someone across a language barrier and connected instantly?"
+        "level": "intermediate",
+        "text": "Have you ever kept doing a hobby only because it made you feel calm?"
     },
     {
         "id": "hb-091",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a hobby you would love to master purely for personal fulfillment—even if nobody ever sees it?"
+        "level": "intermediate",
+        "text": "Do you enjoy learning a new hobby from a grandparent or from online videos?"
     },
     {
         "id": "hb-092",
         "category": "hobbies",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Do you think perfectionism kills more hobbies than lack of time?"
+        "text": "Would you rather join a neighborhood garden group or a local singing group? Why?"
     },
     {
         "id": "hb-093",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a moment during a hobby when you felt completely 'in the flow' and forgot everything else?"
+        "level": "intermediate",
+        "text": "How do you make time for hobbies during a very busy week?"
     },
     {
         "id": "hb-094",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you choose between deepening one lifelong craft versus exploring ten new ones?"
+        "level": "intermediate",
+        "text": "What small project gave you a really good memory while you were making it?"
     },
     {
         "id": "hb-095",
         "category": "hobbies",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a community project or volunteer hobby that gave you a sense of purpose?"
+        "level": "intermediate",
+        "text": "Should schools teach practical hobbies like sewing, cooking, and growing food to students?"
     },
     {
         "id": "hb-096",
         "category": "hobbies",
         "mood": "deep",
         "level": "advanced",
-        "text": "What did your parents' or grandparents' hobbies teach you about their generation?"
+        "text": "Do you think turning a favorite hobby into a paid job changes how fun it feels?"
     },
     {
         "id": "hb-097",
         "category": "hobbies",
         "mood": "deep",
         "level": "advanced",
-        "text": "Do you think curiosity matters more than talent when picking up a new craft?"
+        "text": "What old skill from your grandparents' time do you hope people never stop learning?"
     },
     {
         "id": "hb-098",
         "category": "hobbies",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a hobby that changed what you notice when you travel?"
+        "level": "advanced",
+        "text": "How can doing a hobby with a local club help lonely people feel at home?"
     },
     {
         "id": "hb-099",
         "category": "hobbies",
         "mood": "deep",
         "level": "advanced",
-        "text": "If you could pass down one skill or hobby to future generations, which one?"
+        "text": "If you could encourage your younger self to start one hobby sooner, what would it be?"
     },
     {
         "id": "hb-100",
         "category": "hobbies",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What makes a hobby feel like an essential part of who you are?"
+        "level": "advanced",
+        "text": "Why do people feel so happy when they share something they baked, drew, or grew?"
     },
     {
         "id": "pl-001",
         "category": "politics",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If every city had to pick an animal to serve as honorary mayor, which animal runs your hometown best?"
+        "level": "beginner",
+        "text": "Free buses or free bike sharing in your city?"
     },
     {
         "id": "pl-002",
         "category": "politics",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a tiny, harmless law you would pass tomorrow just to make daily life more pleasant?"
+        "level": "beginner",
+        "text": "More parks or more shopping malls in town?"
     },
     {
         "id": "pl-003",
         "category": "politics",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If politicians had to settle minor debates with a friendly game of chess or Mario Kart, would you watch?"
+        "level": "beginner",
+        "text": "What new fun holiday should your country add?"
     },
     {
         "id": "pl-004",
         "category": "politics",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is the funniest or strangest real local law or street sign you have ever heard of?"
+        "level": "beginner",
+        "text": "Should lunch breaks be two hours long? Why?"
     },
     {
         "id": "pl-005",
         "category": "politics",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could add one silly national holiday to the calendar—like 'Nap Tuesday'—what is it?"
+        "level": "beginner",
+        "text": "Would you rather have a free zoo or a free pool in town?"
     },
     {
         "id": "pl-006",
         "category": "politics",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If your neighborhood had its own flag, what three things would be drawn on it?"
+        "level": "beginner",
+        "text": "From 1 to 10, how clean is your street?"
     },
     {
         "id": "pl-007",
         "category": "politics",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a tiny annoyance—like loud speakerphones on buses—that you would playfully make illegal?"
+        "level": "beginner",
+        "text": "What fun rule did your school have?"
     },
     {
         "id": "pl-008",
         "category": "politics",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you were mayor for just 24 hours with a magic wand for one fun park upgrade, what do you build?"
+        "level": "beginner",
+        "text": "Do people say hello to neighbors in your town?"
     },
     {
         "id": "pl-009",
         "category": "politics",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Should public fountains be allowed to run sparkling water on Fridays?"
+        "level": "beginner",
+        "text": "What do you say if someone cuts ahead in line?"
     },
     {
         "id": "pl-010",
         "category": "politics",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If every country had to enter a dish instead of a speech at a global summit, what does your country bring?"
+        "level": "beginner",
+        "text": "Should every street have cute cat houses? Why?"
     },
     {
         "id": "pl-011",
         "category": "politics",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a funny campaign slogan you would put on a poster if you ran for class or neighborhood president?"
+        "level": "beginner",
+        "text": "If you ran your city, what color would buses be?"
     },
     {
         "id": "pl-012",
         "category": "politics",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If taxes came with a fun receipt showing 'Your $5 bought 3 park benches and 1 tree', would people smile more?"
+        "level": "beginner",
+        "text": "How often do you go to a city park?"
     },
     {
         "id": "pl-013",
         "category": "politics",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a bizarre historical rule—like old taxes on hats or beards—that cracks you up?"
+        "level": "beginner",
+        "text": "Should weekends be three days long every week?"
     },
     {
         "id": "pl-014",
         "category": "politics",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If cities replaced boring crosswalk beeps with pleasant musical chords, what tune plays?"
+        "level": "beginner",
+        "text": "Would you rather add a pool or a big garden?"
     },
     {
         "id": "pl-015",
         "category": "politics",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a harmless neighborhood dispute—like leaf blowers at 7 a.m.—that deserves a peace treaty?"
+        "level": "beginner",
+        "text": "What is your favorite street festival in your country?"
     },
     {
         "id": "pl-016",
         "category": "politics",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If every town hall meeting started with free snacks, how much faster would attendance double?"
+        "level": "beginner",
+        "text": "How good are your town buses, from 1 to 10?"
     },
     {
         "id": "pl-017",
         "category": "politics",
         "mood": "fun",
         "level": "beginner",
-        "text": "Should every public library be allowed to have a resident cat?"
+        "text": "If your street had a lucky animal, which one?"
     },
     {
         "id": "pl-018",
         "category": "politics",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could rename one boring government building to sound welcoming, what do you call it?"
+        "level": "intermediate",
+        "text": "What fun rule would you make for your neighborhood for just one day?"
     },
     {
         "id": "pl-019",
         "category": "politics",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a traffic rule from another country that seems chaotic or genius at first glance?"
+        "text": "Should every city plant fruit trees along sidewalks so people can pick snacks?"
     },
     {
         "id": "pl-020",
         "category": "politics",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If cities had to paint all buses a cheerful color, which color wins?"
+        "text": "Would you rather turn a closed parking lot into a market or a playground?"
     },
     {
         "id": "pl-021",
         "category": "politics",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Should dog parks and cat cafes receive official 'happiness infrastructure' funding?"
+        "text": "How do you react when a friendly dog visits your bus stop?"
     },
     {
         "id": "pl-022",
         "category": "politics",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could require one life skill—like parallel parking or making soup—for citizenship, what?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how fun are the public festivals in your hometown?"
     },
     {
         "id": "pl-023",
         "category": "politics",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is the funniest name of a real town, street, or district in your country?"
+        "level": "intermediate",
+        "text": "If you could add one silly rule for schools everywhere, what would it be?"
     },
     {
         "id": "pl-024",
         "category": "politics",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If every new building had to include a slide next to the stairs, would people take the stairs more?"
+        "level": "intermediate",
+        "text": "Big street food markets or quiet indoor cafes? Which makes a town livelier?"
     },
     {
         "id": "pl-025",
         "category": "politics",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a playful rule you would add to public parks—like mandatory hammock zones?"
+        "text": "What funny rule did your teacher make when you were in primary school?"
     },
     {
         "id": "pl-026",
         "category": "politics",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If diplomatic meetings were held while walking dogs in a park, would agreements happen faster?"
+        "text": "What is the funniest sign or rule you saw in a public place?"
     },
     {
         "id": "pl-027",
         "category": "politics",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Should national anthems have a cheerful remix for sports victories?"
+        "text": "If everyone got one free bus ride anywhere on Sundays, where would you go?"
     },
     {
         "id": "pl-028",
         "category": "politics",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could declare one comfort food a 'protected cultural treasure', which dish wins?"
+        "level": "intermediate",
+        "text": "Should libraries allow quiet cats to nap on chairs near the books? Why?"
     },
     {
         "id": "pl-029",
         "category": "politics",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a tiny civic upgrade—like free air pumps for bikes—that feels like magic when you find it?"
+        "level": "intermediate",
+        "text": "What happens in your town when someone forgets to take their laundry in before rain?"
     },
     {
         "id": "pl-030",
         "category": "politics",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If every city block got a surprise budget for one whimsical street art piece, what do you pick?"
+        "level": "advanced",
+        "text": "If your street won 1000 dollars for a fun day, how should neighbors spend it?"
     },
     {
         "id": "pl-031",
         "category": "politics",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Should Monday mornings have a legal 'no loud meetings before 10 a.m.' rule?"
+        "level": "advanced",
+        "text": "Would you rather live on a street with free morning music or free Friday movie nights?"
     },
     {
         "id": "pl-032",
         "category": "politics",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If aliens asked who is in charge of Earth and we showed them a neighborhood potluck, what happens?"
+        "level": "advanced",
+        "text": "What playful painting, swing, or bench would make your daily bus wait much happier?"
     },
     {
         "id": "pl-033",
         "category": "politics",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a rule from a board game that would actually work weirdly well in real life?"
+        "level": "advanced",
+        "text": "If students ran a town for one day each year, what funny improvements would they make?"
     },
     {
         "id": "pl-034",
         "category": "politics",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you won a raffle to name a new bridge or ferry boat, what name are you submitting?"
+        "level": "advanced",
+        "text": "What cheerful rule could help neighbors smile and talk more in apartment building elevators?"
     },
     {
         "id": "pl-035",
         "category": "politics",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What public service—like libraries, parks, transit, or healthcare—do you appreciate most day to day?"
+        "level": "beginner",
+        "text": "Public library or bookstore? Which do you visit more?"
     },
     {
         "id": "pl-036",
         "category": "politics",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What makes a neighborhood feel well-cared-for and pleasant to walk through?"
+        "level": "beginner",
+        "text": "How often do you recycle paper and plastic?"
     },
     {
         "id": "pl-037",
         "category": "politics",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a public park, library, or community center in your area that everyone loves?"
+        "level": "beginner",
+        "text": "Do you like walking to shops near home?"
     },
     {
         "id": "pl-038",
         "category": "politics",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Is it better for cities to invest more in buses and trains or safer bike and walking paths?"
+        "level": "beginner",
+        "text": "Quiet village or busy city? Which fits you?"
     },
     {
         "id": "pl-039",
         "category": "politics",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a simple change in your town's streets that would make daily errands easier?"
+        "text": "How safe is your neighborhood, from 1 to 10?"
     },
     {
         "id": "pl-040",
         "category": "politics",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a public library service today that surprises people who haven't visited in years?"
+        "level": "beginner",
+        "text": "What is your favorite public place in town?"
     },
     {
         "id": "pl-041",
         "category": "politics",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy visiting local farmers' markets and public squares on weekends?"
+        "text": "Should shops close earlier on Sundays? Why?"
     },
     {
         "id": "pl-042",
         "category": "politics",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What is a small civic habit—like sorting recycling or returning library books—you feel good about?"
+        "level": "beginner",
+        "text": "What is your favorite local market or bakery?"
     },
     {
         "id": "pl-043",
         "category": "politics",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Should cities plant more shade trees along sidewalks for hot summer days?"
+        "level": "beginner",
+        "text": "What kind of trees grow near your street?"
     },
     {
         "id": "pl-044",
         "category": "politics",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer living in a lively walkable district or a quiet residential town?"
+        "text": "How do people wait in line in your country?"
     },
     {
         "id": "pl-045",
         "category": "politics",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a public transit system you rode—home or abroad—that felt super smooth?"
+        "level": "beginner",
+        "text": "How easy is walking around your town, from 1 to 10?"
     },
     {
         "id": "pl-046",
         "category": "politics",
         "mood": "chill",
-        "level": "advanced",
-        "text": "How do neighbors in your area usually organize small cleanups or community events?"
+        "level": "beginner",
+        "text": "Is your city louder during the day or at night?"
     },
     {
         "id": "pl-047",
         "category": "politics",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Should public museums and botanical gardens be free for local residents?"
+        "level": "beginner",
+        "text": "What is your favorite park bench or walking path?"
     },
     {
         "id": "pl-048",
         "category": "politics",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What is a pedestrian-only street or waterfront promenade you love strolling on?"
+        "level": "beginner",
+        "text": "Would you rather have wider sidewalks or brighter lamps?"
     },
     {
         "id": "pl-049",
         "category": "politics",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "How do national holidays usually feel in your city—quiet or full of street events?"
+        "level": "beginner",
+        "text": "Do you remember visiting a library as a kid?"
     },
     {
         "id": "pl-050",
         "category": "politics",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is one nice thing your local city council or neighborhood did recently?"
+        "level": "beginner",
+        "text": "What is the nicest street or square in your town?"
     },
     {
         "id": "pl-051",
         "category": "politics",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Do you prefer reading local community news or mostly skipping daily headlines?"
+        "level": "beginner",
+        "text": "How often do you talk with your local shopkeeper?"
     },
     {
         "id": "pl-052",
         "category": "politics",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What makes a public space—benches, lighting, shade, clean water—inviting to sit in?"
+        "level": "intermediate",
+        "text": "What small change would make walking to work or school safer in your town?"
     },
     {
         "id": "pl-053",
         "category": "politics",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Should cities have more free public drinking fountains and clean restrooms?"
+        "text": "Should more streets near schools be closed to fast cars during morning hours?"
     },
     {
         "id": "pl-054",
         "category": "politics",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a sister-city or student exchange program you think is a lovely idea?"
+        "text": "From 1 to 10, how easy is it to find a clean park bench nearby?"
     },
     {
         "id": "pl-055",
         "category": "politics",
         "mood": "chill",
         "level": "intermediate",
-        "text": "How does public lighting and street design change how cozy a city feels at night?"
+        "text": "Do people in your town share extra fruit, books, or tools with their neighbors?"
     },
     {
         "id": "pl-056",
         "category": "politics",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Do you enjoy community gardens where neighbors grow herbs and vegetables together?"
+        "level": "intermediate",
+        "text": "What happens in your building when someone needs help carrying heavy grocery bags?"
     },
     {
         "id": "pl-057",
         "category": "politics",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a local small business street you hope stays independent and thriving?"
+        "text": "More buses running every five minutes or more trains between towns? Which helps more?"
     },
     {
         "id": "pl-058",
         "category": "politics",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Should airports and train stations have quiet zones with zero announcements?"
+        "text": "What public square, bridge, or park reminds you of happy walks during childhood?"
     },
     {
         "id": "pl-059",
         "category": "politics",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What is a simple recycling or deposit-return bottle system you wish existed everywhere?"
+        "level": "intermediate",
+        "text": "If you could add one peaceful feature to your local library, what would it be?"
     },
     {
         "id": "pl-060",
         "category": "politics",
         "mood": "chill",
         "level": "intermediate",
-        "text": "How do rural towns and small villages keep their community spirit strong?"
+        "text": "Do you prefer small family shops or big supermarkets in your neighborhood?"
     },
     {
         "id": "pl-061",
         "category": "politics",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Do you think neighborhood bulletin boards and local newsletters still bring people together?"
+        "level": "intermediate",
+        "text": "How often do neighbors clean up trash together on your street or local park?"
     },
     {
         "id": "pl-062",
         "category": "politics",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a peaceful public monument, bridge, or fountain in your country?"
+        "level": "intermediate",
+        "text": "Would you rather have a free outdoor gym or a quiet flower garden nearby?"
     },
     {
         "id": "pl-063",
         "category": "politics",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Should new apartment buildings include shared rooftop gardens or courtyard spaces?"
+        "level": "advanced",
+        "text": "What simple details like shade trees, benches, and lights make a city feel friendly?"
     },
     {
         "id": "pl-064",
         "category": "politics",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "How do people in your region prepare public roads and transit for heavy rain or snow?"
+        "level": "advanced",
+        "text": "How has your hometown neighborhood changed since you were a kid walking to school?"
     },
     {
         "id": "pl-065",
         "category": "politics",
         "mood": "chill",
         "level": "advanced",
-        "text": "What is a community volunteer role—like coaching kids or helping seniors—you admire?"
+        "text": "If you planned a calm town for families, what three places belong in the center?"
     },
     {
         "id": "pl-066",
         "category": "politics",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you like when cities host free outdoor movie nights or concerts in the park?"
+        "level": "advanced",
+        "text": "Why do small local libraries stay so helpful even when everyone owns a phone today?"
     },
     {
         "id": "pl-067",
         "category": "politics",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is one practical improvement you would love to see on your own street?"
+        "level": "advanced",
+        "text": "Should public buildings save a special quiet hour each week for older people or kids?"
     },
     {
         "id": "pl-068",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What qualities matter most to you when deciding if a public leader is genuinely trustworthy?"
+        "level": "beginner",
+        "text": "What makes a good and kind neighbor?"
     },
     {
         "id": "pl-069",
         "category": "politics",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "Should voting be mandatory like in some countries, or remain a personal choice?"
+        "level": "beginner",
+        "text": "Should public buses be free for older people?"
     },
     {
         "id": "pl-070",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How should societies balance individual digital privacy with public safety?"
+        "level": "beginner",
+        "text": "Do you like helping people in your town?"
     },
     {
         "id": "pl-071",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How can people with strongly opposing views disagree respectfully and still be good neighbors?"
+        "level": "beginner",
+        "text": "Keep old buildings or build new ones? Why?"
     },
     {
         "id": "pl-072",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is the most important responsibility a citizen has toward their community?"
+        "level": "beginner",
+        "text": "From 1 to 10, how friendly is your city?"
     },
     {
         "id": "pl-073",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How should cities keep housing affordable as populations and remote work grow?"
+        "level": "beginner",
+        "text": "What is one kind thing neighbors did for you?"
     },
     {
         "id": "pl-074",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a law or public policy from another country that you think works remarkably well?"
+        "level": "beginner",
+        "text": "Should every school serve free healthy lunch?"
     },
     {
         "id": "pl-075",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How can societies reduce polarization and encourage calm, fact-based conversation?"
+        "level": "beginner",
+        "text": "How do people help each other during bad weather?"
     },
     {
         "id": "pl-076",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Should governments prioritize solving urgent short-term problems or investing in 30-year goals?"
+        "level": "beginner",
+        "text": "What rule helps everyone share a park nicely?"
     },
     {
         "id": "pl-077",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How important is an independent local press for keeping towns and cities accountable?"
+        "level": "beginner",
+        "text": "If you could fix one street problem, what would it be?"
     },
     {
         "id": "pl-078",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How can countries cooperate more effectively on shared challenges like clean water and climate?"
+        "level": "beginner",
+        "text": "Do you give your bus seat to older people?"
     },
     {
         "id": "pl-079",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Is it better when political power sits close to local towns, or centralized nationally?"
+        "level": "beginner",
+        "text": "Should libraries stay free for every person? Why?"
     },
     {
         "id": "pl-080",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How should societies prepare workers when AI and automation reshape whole industries?"
+        "level": "beginner",
+        "text": "What did your parents teach you about sharing?"
     },
     {
         "id": "pl-081",
         "category": "politics",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What makes a public debate genuinely constructive instead of just performative?"
+        "level": "beginner",
+        "text": "Would you rather plant trees or paint a school?"
     },
     {
         "id": "pl-082",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Should basic internet access be treated as an essential public utility for everyone?"
+        "level": "beginner",
+        "text": "What small habit keeps our streets clean?"
     },
     {
         "id": "pl-083",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How can public schools ensure equal opportunity regardless of a neighborhood's wealth?"
+        "level": "beginner",
+        "text": "How often do you give old clothes to others?"
     },
     {
         "id": "pl-084",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is the difference between healthy compromise and abandoning core principles?"
+        "level": "intermediate",
+        "text": "What is the nicest way to welcome a new family moving onto your street?"
     },
     {
         "id": "pl-085",
         "category": "politics",
         "mood": "deep",
         "level": "intermediate",
-        "text": "How can communities prevent loneliness and isolation among elderly residents?"
+        "text": "Should every town have a free repair shop where people help fix broken things?"
     },
     {
         "id": "pl-086",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Should consumer 'right to repair'—fixing your own phone or appliance—be protected by law?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how important is it to keep streets clean for everyone?"
     },
     {
         "id": "pl-087",
         "category": "politics",
         "mood": "deep",
         "level": "intermediate",
-        "text": "How can countries welcome newcomers while helping everyone integrate with dignity?"
+        "text": "Do you think young people should spend a few hours helping older neighbors each month?"
     },
     {
         "id": "pl-088",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think participatory budgeting—where residents vote on part of a city budget—works?"
+        "level": "intermediate",
+        "text": "How do you help a lost stranger looking at a map?"
     },
     {
         "id": "pl-089",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How can societies ensure new technologies benefit ordinary workers, not just a tiny few?"
+        "level": "intermediate",
+        "text": "Free sports clubs for children or free music lessons for children? Which first?"
     },
     {
         "id": "pl-090",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a historical civic reform or peaceful movement that still inspires you?"
+        "level": "intermediate",
+        "text": "What kind custom in your country helps people take care of guests and visitors?"
     },
     {
         "id": "pl-091",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Should public officials have strict term limits across every branch of government?"
+        "level": "intermediate",
+        "text": "If your city could open one free center for everyone, what should people do there?"
     },
     {
         "id": "pl-092",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How can we teach media literacy so citizens spot misleading headlines early?"
+        "level": "intermediate",
+        "text": "Do you remember a time when people in your school worked together nicely?"
     },
     {
         "id": "pl-093",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How should societies balance preserving historic heritage with building modern infrastructure?"
+        "level": "intermediate",
+        "text": "How can a city make buses and sidewalks easier for grandparents and young parents?"
     },
     {
         "id": "pl-094",
         "category": "politics",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What does 'good leadership' look like during an unexpected crisis compared to calm times?"
+        "level": "intermediate",
+        "text": "Why does saying thank you to bus drivers and cleaners make a day brighter?"
     },
     {
         "id": "pl-095",
         "category": "politics",
         "mood": "deep",
         "level": "intermediate",
-        "text": "How can countries protect oceans, forests, and wildlife across shared borders?"
+        "text": "Should neighborhoods build little free book boxes on the street for sharing stories?"
     },
     {
         "id": "pl-096",
         "category": "politics",
         "mood": "deep",
         "level": "advanced",
-        "text": "Should high-speed rail and clean transit replace short flights wherever geography allows?"
+        "text": "What simple everyday actions make people feel trusted and safe where they live?"
     },
     {
         "id": "pl-097",
         "category": "politics",
         "mood": "deep",
         "level": "advanced",
-        "text": "How can workplaces and public policy make raising a family less exhausting?"
+        "text": "When neighbors disagree about noise or parking, what is the kindest way to solve it?"
     },
     {
         "id": "pl-098",
         "category": "politics",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is one civic value people across very different countries almost universally agree on?"
+        "text": "If every town taught children one lesson about fairness, what example should teachers use?"
     },
     {
         "id": "pl-099",
         "category": "politics",
         "mood": "deep",
         "level": "advanced",
-        "text": "How does talking with people from other nations change your view of global affairs?"
+        "text": "Why do shared places like parks and markets help different generations stay close?"
     },
     {
         "id": "pl-100",
         "category": "politics",
         "mood": "deep",
         "level": "advanced",
-        "text": "If you were mayor of your hometown for one year with a real budget, what is your top priority?"
+        "text": "What change in your hometown would help the most people enjoy happier everyday lives?"
     },
     {
         "id": "rl-001",
         "category": "relationships",
         "mood": "fun",
         "level": "beginner",
-        "text": "What is the funniest harmless quirk a partner, crush, or family member has?"
+        "text": "Big family dinner or small family picnic? Why?"
     },
     {
         "id": "rl-002",
         "category": "relationships",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a playful, low-budget date or hangout idea that beats an expensive dinner?"
+        "level": "beginner",
+        "text": "Who is the funniest person in your family?"
     },
     {
         "id": "rl-003",
         "category": "relationships",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a silly debate—like thermostat temperature or dishwasher loading—people in a home always have?"
+        "level": "beginner",
+        "text": "Do you take lots of family photos? Why?"
     },
     {
         "id": "rl-004",
         "category": "relationships",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If two people had to pass a 'grocery shopping together' test before getting serious, what happens?"
+        "level": "beginner",
+        "text": "Would you rather have five brothers or five sisters?"
     },
     {
         "id": "rl-005",
         "category": "relationships",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a funny misunderstanding caused by texting tone that would never happen in person?"
+        "level": "beginner",
+        "text": "From 1 to 10, how loud is your family home?"
     },
     {
         "id": "rl-006",
         "category": "relationships",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could create a tiny, silly annual tradition with someone you love, what is it?"
+        "level": "beginner",
+        "text": "Who usually falls asleep first during family movie night?"
     },
     {
         "id": "rl-007",
         "category": "relationships",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a movie cliché about romance that makes you laugh because real life is nothing like it?"
+        "level": "beginner",
+        "text": "A surprise gift or a surprise party? Which one?"
     },
     {
         "id": "rl-008",
         "category": "relationships",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Have you ever seen an older couple bickering playfully in a way that was actually adorable?"
+        "level": "beginner",
+        "text": "What silly game did you play with cousins as kids?"
     },
     {
         "id": "rl-009",
         "category": "relationships",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a funny nickname you or your family use for someone you love?"
+        "level": "beginner",
+        "text": "Do you like matching shirts with your partner? Why?"
     },
     {
         "id": "rl-010",
         "category": "relationships",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If two people are sharing fries, is 'I'm not hungry, I'll just have one' a real rule violation?"
+        "level": "beginner",
+        "text": "If your family had a pet dragon, who would feed it?"
     },
     {
         "id": "rl-011",
         "category": "relationships",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a board game or puzzle that tests how well two people actually team up?"
+        "level": "beginner",
+        "text": "In your country, how do people say I love you?"
     },
     {
         "id": "rl-012",
         "category": "relationships",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you had to cook a surprise meal for someone tonight with zero recipe, what is on the plate?"
+        "level": "beginner",
+        "text": "Would you rather cook with mom or shop with dad?"
     },
     {
         "id": "rl-013",
         "category": "relationships",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a funny habit you know you bring into a shared home?"
+        "level": "beginner",
+        "text": "What do you do when your mom calls you twice?"
     },
     {
         "id": "rl-014",
         "category": "relationships",
         "mood": "fun",
-        "level": "advanced",
-        "text": "Do you think assembling flat-pack furniture together is the ultimate relationship test?"
+        "level": "beginner",
+        "text": "From 1 to 10, how good are you at giving gifts?"
     },
     {
         "id": "rl-015",
         "category": "relationships",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a cute or funny way someone in your family shows they care without saying it?"
+        "level": "beginner",
+        "text": "What is your favorite holiday with your whole family?"
     },
     {
         "id": "rl-016",
         "category": "relationships",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could plan a surprise afternoon with zero phones allowed, what fun activity do you pick?"
+        "level": "beginner",
+        "text": "Who tells the best jokes at your dinner table?"
     },
     {
         "id": "rl-017",
         "category": "relationships",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a silly song you and someone close to you always sing in the car?"
+        "level": "beginner",
+        "text": "Text message or voice note to say good morning?"
     },
     {
         "id": "rl-018",
         "category": "relationships",
         "mood": "fun",
-        "level": "advanced",
-        "text": "Have you ever met a partner's or friend's pet and felt like you had to win the pet's approval first?"
+        "level": "intermediate",
+        "text": "Would you rather switch phones with your sibling or your partner for one day?"
     },
     {
         "id": "rl-019",
         "category": "relationships",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a funny cultural difference in dating or family habits you heard about?"
+        "level": "intermediate",
+        "text": "What happens when two people in your family want the same last snack?"
     },
     {
         "id": "rl-020",
         "category": "relationships",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If two people have totally opposite sleep schedules, how does the morning person survive?"
+        "text": "In your country, what funny nickname do parents often give their children?"
     },
     {
         "id": "rl-021",
         "category": "relationships",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a playful 'green flag'—like returning shopping carts or being kind to waiters—that wins you over?"
+        "text": "From 1 to 10, how easily can your family make you laugh?"
     },
     {
         "id": "rl-022",
         "category": "relationships",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Do you think sharing your exact favorite snack without asking is true love?"
+        "text": "What is one funny rule your parents had when you were younger?"
     },
     {
         "id": "rl-023",
         "category": "relationships",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a funny first-date or first-meeting icebreaker question?"
+        "text": "Would you rather plan a family trip or let your parents plan everything?"
     },
     {
         "id": "rl-024",
         "category": "relationships",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you wrote a two-line user manual for getting along with you, what is line one?"
+        "text": "Do you dance at family weddings or stay near the food table? Why?"
     },
     {
         "id": "rl-025",
         "category": "relationships",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a terrible piece of relationship advice from movies that nobody should ever follow?"
+        "text": "Who in your family always brings home the best snacks without asking?"
     },
     {
         "id": "rl-026",
         "category": "relationships",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Have you ever laughed so hard during a serious moment with someone that it fixed the mood?"
+        "text": "If you could trade places with one family member tomorrow, who would it be?"
     },
     {
         "id": "rl-027",
         "category": "relationships",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a cute ritual—like bringing back a tiny pastry—that feels better than grand gifts?"
+        "text": "What do you do when a relative forgets your name at a big party?"
     },
     {
         "id": "rl-028",
         "category": "relationships",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If two people disagree on spicy food or pineapple pizza, can peace still be kept?"
+        "text": "Morning hugs or funny bedtime jokes with someone you love? Which is better?"
     },
     {
         "id": "rl-029",
         "category": "relationships",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a funny story about meeting someone's parents or extended family?"
+        "text": "In your country, do people clap or sing loudly during birthday cake time?"
     },
     {
         "id": "rl-030",
         "category": "relationships",
         "mood": "fun",
         "level": "advanced",
-        "text": "Do you prefer surprise celebrations or dropping obvious hints about what you want?"
+        "text": "If your family made a short travel show, what funny job would everyone take?"
     },
     {
         "id": "rl-031",
         "category": "relationships",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a lighthearted question that reveals someone's personality faster than 'what do you do?'"
+        "level": "advanced",
+        "text": "Would you rather visit every aunt in one weekend or host everyone at home?"
     },
     {
         "id": "rl-032",
         "category": "relationships",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you and someone you care about had a joint karaoke song, what is it?"
+        "level": "advanced",
+        "text": "What funny story from your childhood do your parents still love telling new guests?"
     },
     {
         "id": "rl-033",
         "category": "relationships",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a tiny gesture—like saving the last bite—that makes you smile every time?"
+        "level": "advanced",
+        "text": "What do you usually say when someone in your family asks who cooks best?"
     },
     {
         "id": "rl-034",
         "category": "relationships",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a funny 'rules of the house' sign you would hang in your kitchen?"
+        "level": "advanced",
+        "text": "From 1 to 10, how dramatic is your family group chat when planning dinner?"
     },
     {
         "id": "rl-035",
         "category": "relationships",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "How do you usually show someone you care—words, quality time, small favors, or gifts?"
+        "level": "beginner",
+        "text": "Who do you talk to first every morning?"
     },
     {
         "id": "rl-036",
         "category": "relationships",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a simple daily gesture from someone close to you that means a lot?"
+        "text": "Coffee walk or cozy sofa talk with someone special?"
     },
     {
         "id": "rl-037",
         "category": "relationships",
         "mood": "chill",
         "level": "beginner",
-        "text": "What makes a shared home feel calm, warm, and welcoming?"
+        "text": "Do you live near your parents or far away?"
     },
     {
         "id": "rl-038",
         "category": "relationships",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer resolving a small misunderstanding right away or taking a short walk first?"
+        "text": "What is your favorite weekend plan with family?"
     },
     {
         "id": "rl-039",
         "category": "relationships",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a peaceful evening at home like with someone you care about?"
+        "text": "From 1 to 10, how neat are your family members?"
     },
     {
         "id": "rl-040",
         "category": "relationships",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Do you think shared meals without phones make a noticeable difference in closeness?"
+        "level": "beginner",
+        "text": "Do you call your grandparents every week? Why?"
     },
     {
         "id": "rl-041",
         "category": "relationships",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a shared ritual—like morning coffee or Sunday walks—you really enjoy?"
+        "level": "beginner",
+        "text": "Long phone call or short sweet text? Why?"
     },
     {
         "id": "rl-042",
         "category": "relationships",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "How do you prefer to be comforted after a stressful day—advice, a hug, or quiet company?"
+        "level": "beginner",
+        "text": "What smell reminds you of your childhood home?"
     },
     {
         "id": "rl-043",
         "category": "relationships",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a small tradition two people can build that feels uniquely theirs?"
+        "text": "How do you greet your parents in the morning?"
     },
     {
         "id": "rl-044",
         "category": "relationships",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "How important is it to be able to sit together comfortably in total silence?"
+        "level": "beginner",
+        "text": "If you had a free Sunday, who would you visit?"
     },
     {
         "id": "rl-045",
         "category": "relationships",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy cooking together, traveling together, or doing quiet hobbies side by side?"
+        "text": "Do families eat together every night in your country?"
     },
     {
         "id": "rl-046",
         "category": "relationships",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a simple check-in question that opens up real conversation beyond 'how was your day?'"
+        "level": "beginner",
+        "text": "Cooking together or ordering takeout together? Which is nicer?"
     },
     {
         "id": "rl-047",
         "category": "relationships",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "How do you balance spending time with a partner, friends, family, and yourself?"
+        "level": "beginner",
+        "text": "What is one kind thing someone did for you today?"
     },
     {
         "id": "rl-048",
         "category": "relationships",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a book or film that portrayed a warm, realistic relationship well?"
+        "text": "Would you rather walk in the park or watch TV together?"
     },
     {
         "id": "rl-049",
         "category": "relationships",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Do you think writing a short handwritten note still feels special today?"
+        "level": "beginner",
+        "text": "Who gives the warmest hugs in your family?"
     },
     {
         "id": "rl-050",
         "category": "relationships",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "How do you celebrate small milestones or each other's everyday wins?"
+        "level": "beginner",
+        "text": "Do you share books or clothes with your family?"
     },
     {
         "id": "rl-051",
         "category": "relationships",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a kindness you saw between an older couple that made you smile?"
+        "level": "beginner",
+        "text": "From 1 to 10, how peaceful is Sunday morning at home?"
     },
     {
         "id": "rl-052",
         "category": "relationships",
         "mood": "chill",
         "level": "intermediate",
-        "text": "How do you stay patient when two people have different daily energy levels?"
+        "text": "In your country, how do people usually spend a sunny afternoon with family?"
     },
     {
         "id": "rl-053",
         "category": "relationships",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer quiet weekend mornings together or going out for brunch and errands?"
+        "level": "intermediate",
+        "text": "Do you prefer celebrating birthdays at home or in a quiet cafe? Why?"
     },
     {
         "id": "rl-054",
         "category": "relationships",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a cozy travel memory with someone you love?"
+        "level": "intermediate",
+        "text": "What is a simple daily habit that makes your home feel warm?"
     },
     {
         "id": "rl-055",
         "category": "relationships",
         "mood": "chill",
-        "level": "beginner",
-        "text": "How do you welcome a partner's friends or family so everyone feels relaxed?"
+        "level": "intermediate",
+        "text": "When you were a kid, what bedtime story did someone read to you?"
     },
     {
         "id": "rl-056",
         "category": "relationships",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is one way your family or culture naturally expresses affection?"
+        "text": "Would you rather write a handwritten letter or buy flowers for a loved one?"
     },
     {
         "id": "rl-057",
         "category": "relationships",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy learning about someone's childhood stories and family traditions?"
+        "level": "intermediate",
+        "text": "What small kindness from a partner or parent makes your whole week better?"
     },
     {
         "id": "rl-058",
         "category": "relationships",
         "mood": "chill",
         "level": "intermediate",
-        "text": "How do you reconnect after a super busy month when schedules barely overlapped?"
+        "text": "How often do you look through old family photo albums at home?"
     },
     {
         "id": "rl-059",
         "category": "relationships",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a small boundary around phones or work that helps people stay present?"
+        "text": "If you could invite one relative for tea tonight, who would you pick?"
     },
     {
         "id": "rl-060",
         "category": "relationships",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer planning trips together months ahead or picking a weekend spot last minute?"
+        "level": "intermediate",
+        "text": "What do you do when someone you love has a long, tired day?"
     },
     {
         "id": "rl-061",
         "category": "relationships",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a thoughtful, simple way to say 'I was thinking of you today'?"
+        "text": "From 1 to 10, how important is quiet time with your family?"
     },
     {
         "id": "rl-062",
         "category": "relationships",
         "mood": "chill",
         "level": "intermediate",
-        "text": "How do you share everyday chores so nobody feels overloaded?"
+        "text": "Is sitting together without phones hard or easy in your house? Why?"
     },
     {
         "id": "rl-063",
         "category": "relationships",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What makes a first conversation feel relaxed and natural instead of like an interview?"
+        "level": "advanced",
+        "text": "If you could spend one slow rainy weekend with your family, what would you do?"
     },
     {
         "id": "rl-064",
         "category": "relationships",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Do you think shared humor—laughing at the same small things—keeps life light?"
+        "level": "advanced",
+        "text": "How do families in your country welcome guests who stop by without calling first?"
     },
     {
         "id": "rl-065",
         "category": "relationships",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a quiet weekend activity you love sharing with family or a partner?"
+        "level": "advanced",
+        "text": "What quiet moment with a parent or grandparent still brings a smile to your face?"
     },
     {
         "id": "rl-066",
         "category": "relationships",
         "mood": "chill",
-        "level": "beginner",
-        "text": "How do you gracefully accept help or a compliment without brushing it off?"
+        "level": "advanced",
+        "text": "Do you think sharing small chores makes a couple feel closer over time? Why?"
     },
     {
         "id": "rl-067",
         "category": "relationships",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What makes you feel most appreciated by the people closest to you?"
+        "level": "advanced",
+        "text": "Would you rather have a big family house in the country or a small city flat?"
     },
     {
         "id": "rl-068",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is the single most important quality that builds lasting trust between two people?"
+        "level": "beginner",
+        "text": "Who taught you how to be kind?"
     },
     {
         "id": "rl-069",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What does 'feeling truly heard' look like when you are talking about something vulnerable?"
+        "level": "beginner",
+        "text": "What makes a family feel truly happy?"
     },
     {
         "id": "rl-070",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you handle serious disagreements calmly without letting pride take over?"
+        "level": "beginner",
+        "text": "Do you say thank you to your parents often? Why?"
     },
     {
         "id": "rl-071",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Is it more important in a close partnership to share hobbies or share core values?"
+        "level": "beginner",
+        "text": "Nice words or helpful actions? Which shows love more?"
     },
     {
         "id": "rl-072",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a healthy boundary, and why does it actually protect closeness rather than block it?"
+        "level": "beginner",
+        "text": "From 1 to 10, how important is trust in love?"
     },
     {
         "id": "rl-073",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think apologies mean more through words or consistent changed actions afterward?"
+        "level": "beginner",
+        "text": "What is your happiest memory with your mom or dad?"
     },
     {
         "id": "rl-074",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a communication lesson you learned that improved every relationship in your life?"
+        "level": "beginner",
+        "text": "Who in your family always listens well when you talk?"
     },
     {
         "id": "rl-075",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How can two people from different cultures or languages bridge emotional misunderstandings?"
+        "level": "beginner",
+        "text": "Is listening carefully a good way to show care? Why?"
     },
     {
         "id": "rl-076",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is the difference between compromising fairly and losing yourself just to keep peace?"
+        "level": "beginner",
+        "text": "What one good lesson did your grandparents teach you?"
     },
     {
         "id": "rl-077",
         "category": "relationships",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What does 'emotional maturity' look like in an everyday disagreement?"
+        "level": "beginner",
+        "text": "Would you rather always forgive fast or talk it through?"
     },
     {
         "id": "rl-078",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How important is having your own solo space and independent identity inside a close relationship?"
+        "level": "beginner",
+        "text": "Who in your life always makes you feel safe?"
     },
     {
         "id": "rl-079",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a question two people should talk through honestly before building a life together?"
+        "level": "beginner",
+        "text": "What kind promise do you keep every day?"
     },
     {
         "id": "rl-080",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do family patterns from childhood quietly shape what we expect in adult relationships?"
+        "level": "beginner",
+        "text": "If you could hug anyone right now, who would it be?"
     },
     {
         "id": "rl-081",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think people grow closer through big dramatic moments or ordinary Tuesday evenings?"
+        "level": "beginner",
+        "text": "Do you tell your family when you are proud of them?"
     },
     {
         "id": "rl-082",
         "category": "relationships",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "How can someone ask for emotional support clearly without feeling like a burden?"
+        "level": "beginner",
+        "text": "What do you do when someone you love feels sad?"
     },
     {
         "id": "rl-083",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a habit you had to unlearn to become a gentler, better partner or family member?"
+        "level": "beginner",
+        "text": "From 1 to 10, how well do you keep your promises?"
     },
     {
         "id": "rl-084",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you rebuild trust after a promise was broken or someone was hurt?"
+        "level": "intermediate",
+        "text": "What is one kind habit your parents taught you that you still use today?"
     },
     {
         "id": "rl-085",
         "category": "relationships",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What does loyalty look like in quiet everyday life, not just in emergencies?"
+        "text": "Why do you think saying sorry can make two people even closer?"
     },
     {
         "id": "rl-086",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you support someone's big dream even when you feel nervous about the uncertainty?"
+        "level": "intermediate",
+        "text": "In your country, what wedding custom shows love and respect between two families?"
     },
     {
         "id": "rl-087",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a misunderstanding that happens often simply because two people express care differently?"
+        "level": "intermediate",
+        "text": "Spending lots of time together or giving space? Which helps a couple more?"
     },
     {
         "id": "rl-088",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you keep appreciation alive once the novelty settles into a long routine?"
+        "level": "intermediate",
+        "text": "If you could give one gift of time to your parents, what would you do?"
     },
     {
         "id": "rl-089",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a non-negotiable value—like honesty, kindness, or respect—you never bend on?"
+        "level": "intermediate",
+        "text": "How do you show love to someone without spending any money at all?"
     },
     {
         "id": "rl-090",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How can two people express anger or frustration while still proving they are on the same team?"
+        "level": "intermediate",
+        "text": "What is your favorite family memory from a holiday when you were a child?"
     },
     {
         "id": "rl-091",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think people's needs in relationships evolve across different decades of life?"
+        "level": "intermediate",
+        "text": "Do you find it easy to share happy news with your family first? Why?"
     },
     {
         "id": "rl-092",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you know when you have truly forgiven someone and stopped keeping score?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how important is patience in a strong, happy relationship?"
     },
     {
         "id": "rl-093",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a sign that two people have built genuine psychological safety together?"
+        "level": "intermediate",
+        "text": "What do you do when you and a family member have different ideas?"
     },
     {
         "id": "rl-094",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you balance giving someone space with making sure they never feel abandoned?"
+        "level": "intermediate",
+        "text": "What makes a house feel like a warm home instead of just a building?"
     },
     {
         "id": "rl-095",
         "category": "relationships",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is the kindest way to tell someone you are overwhelmed and need quiet time?"
+        "level": "intermediate",
+        "text": "Would you rather have a partner who always agrees or one who listens honestly?"
     },
     {
         "id": "rl-096",
         "category": "relationships",
         "mood": "deep",
         "level": "advanced",
-        "text": "Do you think curiosity about each other's inner world is the real secret to long-term closeness?"
+        "text": "If you could thank one person from your childhood face to face, what would you say?"
     },
     {
         "id": "rl-097",
         "category": "relationships",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is something you learned about yourself only through being close to someone else?"
+        "text": "What is the best piece of advice about kindness that a relative ever shared with you?"
     },
     {
         "id": "rl-098",
         "category": "relationships",
         "mood": "deep",
         "level": "advanced",
-        "text": "How do you handle big life decisions—like moving cities—so both voices carry equal weight?"
+        "text": "How has the way you show care for your parents changed since you grew older?"
     },
     {
         "id": "rl-099",
         "category": "relationships",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is a piece of wisdom about love or partnership you wish you had learned earlier?"
+        "text": "Do you believe two people can stay respectful and happy even with very different hobbies? Why?"
     },
     {
         "id": "rl-100",
         "category": "relationships",
         "mood": "deep",
         "level": "advanced",
-        "text": "What does every healthy relationship—romantic, family, or close—need to survive hard seasons?"
+        "text": "What traditions about family care in your country would you love to keep forever?"
     },
     {
         "id": "fr-001",
         "category": "friendship",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is an inside joke with your friends that makes zero sense to anyone else?"
+        "level": "beginner",
+        "text": "Movie night or game night with friends? Why?"
     },
     {
         "id": "fr-002",
         "category": "friendship",
         "mood": "fun",
         "level": "beginner",
-        "text": "What is the funniest misadventure or wrong turn you and a friend ever got into?"
+        "text": "Who makes you laugh the hardest every time?"
     },
     {
         "id": "fr-003",
         "category": "friendship",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a funny nickname in your friend group and the story behind it?"
+        "level": "beginner",
+        "text": "Do you send funny pictures to your friends every day?"
     },
     {
         "id": "fr-004",
         "category": "friendship",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If your friend group had a reality show, what would the show be called?"
+        "level": "beginner",
+        "text": "Would you rather go bowling or sing karaoke with friends?"
     },
     {
         "id": "fr-005",
         "category": "friendship",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a spontaneous 'are you free right now?' adventure you are glad you said yes to?"
+        "level": "beginner",
+        "text": "From 1 to 10, how funny is your best friend?"
     },
     {
         "id": "fr-006",
         "category": "friendship",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Have you ever laughed with a friend at the worst possible quiet moment—like a library or class?"
+        "level": "beginner",
+        "text": "What game did you play with friends after school?"
     },
     {
         "id": "fr-007",
         "category": "friendship",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a silly game night, karaoke night, or cooking disaster you remember fondly?"
+        "level": "beginner",
+        "text": "Big group of friends or two close friends?"
     },
     {
         "id": "fr-008",
         "category": "friendship",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you had to survive on a deserted island with one of your friends, who is actually useful and who just brings snacks?"
+        "level": "beginner",
+        "text": "What do you do when your friend arrives super late?"
     },
     {
         "id": "fr-009",
         "category": "friendship",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a funny photo or meme you and a friend send back and forth endlessly?"
+        "level": "beginner",
+        "text": "Do you like taking silly selfies with your friends? Why?"
     },
     {
         "id": "fr-010",
         "category": "friendship",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Have you ever had a friend talk you into trying a bold haircut, food, or ride?"
+        "level": "beginner",
+        "text": "If you and your friends won 100 dollars, what would you buy?"
     },
     {
         "id": "fr-011",
         "category": "friendship",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a playful rivalry you have with a friend over a game, sport, or trivia?"
+        "level": "beginner",
+        "text": "In your country, where do young friends usually hang out?"
     },
     {
         "id": "fr-012",
         "category": "friendship",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If your friends had to describe your personality as a type of weather or animal, what do they pick?"
+        "level": "beginner",
+        "text": "Would you rather camp with friends or stay in a hotel?"
     },
     {
         "id": "fr-013",
         "category": "friendship",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a funny travel delay or mishap that was only bearable because your friend was there?"
+        "level": "beginner",
+        "text": "What is your favorite snack to share with friends?"
     },
     {
         "id": "fr-014",
         "category": "friendship",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Do you have a friend who is always 20 minutes late, and how does the group handle it?"
+        "level": "beginner",
+        "text": "From 1 to 10, how good are you at keeping secrets?"
     },
     {
         "id": "fr-015",
         "category": "friendship",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a weird hobby or obsession a friend got you hooked on?"
+        "level": "beginner",
+        "text": "Who always picks the best cafe in your friend group?"
     },
     {
         "id": "fr-016",
         "category": "friendship",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could book a chaotic weekend road trip with three friends tonight, who is the DJ and who is the navigator?"
+        "level": "beginner",
+        "text": "Beach day or shopping mall with friends? Why?"
     },
     {
         "id": "fr-017",
         "category": "friendship",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a funny gift a friend gave you that proved they know your humor?"
+        "level": "beginner",
+        "text": "What do you do when you forget a friend's birthday?"
     },
     {
         "id": "fr-018",
         "category": "friendship",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Have you ever pulled off a surprise party for a friend and almost ruined the secret?"
+        "text": "Would you rather take a road trip with friends or fly somewhere new together?"
     },
     {
         "id": "fr-019",
         "category": "friendship",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is a group chat name you are oddly proud of?"
+        "level": "intermediate",
+        "text": "What do you do when you wave at someone who was not a friend?"
     },
     {
         "id": "fr-020",
         "category": "friendship",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you and your best friend opened a small business together just for laughs, what do you sell?"
+        "text": "In your country, how do friends usually celebrate a friend getting a new job?"
     },
     {
         "id": "fr-021",
         "category": "friendship",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a childhood dare or backyard game you and neighborhood friends played nonstop?"
+        "text": "From 1 to 10, how fast does your friend group answer messages at night?"
     },
     {
         "id": "fr-022",
         "category": "friendship",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Have you ever met someone and clicked so fast over a random comment that you became instant friends?"
+        "text": "Do you prefer playing sports or board games when friends visit your house? Why?"
     },
     {
         "id": "fr-023",
         "category": "friendship",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a funny story about helping a friend move or assemble furniture?"
+        "text": "What is a funny adventure you had with your school friends years ago?"
     },
     {
         "id": "fr-024",
         "category": "friendship",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could teleport your long-distance friend into your living room for two hours tonight, what are you doing?"
+        "level": "intermediate",
+        "text": "If you and your best friend opened a small shop, what would you sell?"
     },
     {
         "id": "fr-025",
         "category": "friendship",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a harmless prank or April Fools joke you and your friends still talk about?"
+        "text": "Who in your group always forgets their wallet or phone at the table?"
     },
     {
         "id": "fr-026",
         "category": "friendship",
         "mood": "fun",
-        "level": "advanced",
-        "text": "Do you enjoy sending voice notes that accidentally turn into 8-minute podcasts?"
+        "level": "intermediate",
+        "text": "Would you rather have a friend who cooks well or one who drives everywhere?"
     },
     {
         "id": "fr-027",
         "category": "friendship",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a song that automatically makes you and your friends look at each other and grin?"
+        "text": "Have you ever laughed too loudly with friends in a quiet place?"
     },
     {
         "id": "fr-028",
         "category": "friendship",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Have you ever tried cooking a huge meal with friends and ended up ordering pizza?"
+        "level": "intermediate",
+        "text": "Early morning hike or late night pizza with friends? Which sounds more fun?"
     },
     {
         "id": "fr-029",
         "category": "friendship",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a funny habit every single person in your friend group notices about you?"
+        "text": "In your country, who usually pays the bill when friends eat lunch together?"
     },
     {
         "id": "fr-030",
         "category": "friendship",
         "mood": "fun",
         "level": "advanced",
-        "text": "If you had to pick one friend to be your partner on a game show, who gets the call?"
+        "text": "If your friend group made a movie about last summer, what would the title be?"
     },
     {
         "id": "fr-031",
         "category": "friendship",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a late-night diner or street-food run with friends you will never forget?"
+        "level": "advanced",
+        "text": "What do you and your friends usually do when nobody can agree on dinner?"
     },
     {
         "id": "fr-032",
         "category": "friendship",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Have you ever accidentally worn the exact same outfit as a friend?"
+        "level": "advanced",
+        "text": "Would you rather get lost in a new city with your best friend or tour alone?"
     },
     {
         "id": "fr-033",
         "category": "friendship",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is a movie or show quote your friend group repeats constantly?"
+        "level": "advanced",
+        "text": "From 1 to 10, how likely are your friends to actually finish a planned weekend trip?"
     },
     {
         "id": "fr-034",
         "category": "friendship",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is the funniest reason you ever became friends with someone?"
+        "level": "advanced",
+        "text": "What silly joke from school still makes you and your old friends laugh right away?"
     },
     {
         "id": "fr-035",
         "category": "friendship",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "How did you meet your longest-running friend, and how long have you known each other?"
+        "level": "beginner",
+        "text": "How often do you meet your closest friends?"
     },
     {
         "id": "fr-036",
         "category": "friendship",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer one-on-one coffee catch-ups or lively group hangouts?"
+        "text": "Tea shop or quiet park bench with a friend?"
     },
     {
         "id": "fr-037",
         "category": "friendship",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a small, relaxing tradition you have with a friend or group of friends?"
+        "level": "beginner",
+        "text": "Where did you meet your very best friend?"
     },
     {
         "id": "fr-038",
         "category": "friendship",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a simple hangout activity—walking, cooking, or games—you never get tired of?"
+        "text": "Do you make new friends easily? Why or why not?"
     },
     {
         "id": "fr-039",
         "category": "friendship",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a local cafe, park bench, or diner that belongs to you and a specific friend?"
+        "level": "beginner",
+        "text": "From 1 to 10, how easy is meeting people online?"
     },
     {
         "id": "fr-040",
         "category": "friendship",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is something a friend introduced you to—a band, dish, or book—that became a favorite?"
+        "level": "beginner",
+        "text": "What do you like talking about with your friends?"
     },
     {
         "id": "fr-041",
         "category": "friendship",
         "mood": "chill",
-        "level": "advanced",
-        "text": "How do you keep long-distance friendships warm across different cities or time zones?"
+        "level": "beginner",
+        "text": "Weekend brunch or evening walk with a friend?"
     },
     {
         "id": "fr-042",
         "category": "friendship",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer spontaneous plans or putting hangouts on the calendar a week ahead?"
+        "text": "How did you spend lunch breaks with friends at school?"
     },
     {
         "id": "fr-043",
         "category": "friendship",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a low-energy hangout you love when everyone is tired after work?"
+        "text": "Do you have friends who live in other countries?"
     },
     {
         "id": "fr-044",
         "category": "friendship",
         "mood": "chill",
         "level": "beginner",
-        "text": "Have you ever reconnected with an old school friend years later like no time passed?"
+        "text": "If a friend visited your town, where would you go?"
     },
     {
         "id": "fr-045",
         "category": "friendship",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a favorite memory from a calm weekend trip or picnic with friends?"
+        "level": "beginner",
+        "text": "In your country, do neighbors often become good friends?"
     },
     {
         "id": "fr-046",
         "category": "friendship",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy sending friends articles, songs, or photos just to say 'thought of you'?"
+        "text": "Would you rather text friends all day or meet once?"
     },
     {
         "id": "fr-047",
         "category": "friendship",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a hobby, sport, or class that helped you meet great friends?"
+        "text": "Who was the very first friend you ever made?"
     },
     {
         "id": "fr-048",
         "category": "friendship",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy hosting friends at your home or meeting out at a cozy spot?"
+        "text": "Do you like studying with a friend or alone? Why?"
     },
     {
         "id": "fr-049",
         "category": "friendship",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a small birthday habit your friend group does for each other?"
+        "text": "From 1 to 10, how talkative are you with new friends?"
     },
     {
         "id": "fr-050",
         "category": "friendship",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Have you ever become good friends with someone you first met online or in a language room?"
+        "level": "beginner",
+        "text": "What is a nice place to relax with friends?"
     },
     {
         "id": "fr-051",
         "category": "friendship",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a book, show, or playlist you and a friend bonded over?"
+        "text": "Do you keep in touch with old classmates?"
     },
     {
         "id": "fr-052",
         "category": "friendship",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Do you keep small souvenirs—tickets, Polaroids, postcards—from days with friends?"
+        "text": "What is an easy way to chat with someone new at work?"
     },
     {
         "id": "fr-053",
         "category": "friendship",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a childhood neighborhood memory with friends that still makes you smile?"
+        "text": "Do you prefer friends with the same hobbies or totally different interests? Why?"
     },
     {
         "id": "fr-054",
         "category": "friendship",
         "mood": "chill",
-        "level": "beginner",
-        "text": "How do you celebrate a friend's good news in a simple, genuine way?"
+        "level": "intermediate",
+        "text": "In your country, how do adults usually meet new friends outside of work?"
     },
     {
         "id": "fr-055",
         "category": "friendship",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a skill a friend taught you patiently?"
+        "level": "intermediate",
+        "text": "What do you do when you meet an old friend after many months apart?"
     },
     {
         "id": "fr-056",
         "category": "friendship",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you have a friend you mainly talk with in a second language?"
+        "level": "intermediate",
+        "text": "Would you rather host a cozy dinner at home or meet friends at a park?"
     },
     {
         "id": "fr-057",
         "category": "friendship",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a peaceful holiday or seasonal event you enjoy spending with friends?"
+        "text": "From 1 to 10, how comfortable are you sitting quietly beside a close friend?"
     },
     {
         "id": "fr-058",
         "category": "friendship",
         "mood": "chill",
         "level": "intermediate",
-        "text": "How do you split bills or treat each other casually in your friend group?"
+        "text": "Do you remember any kind teacher or classmate who made school fun for you?"
     },
     {
         "id": "fr-059",
         "category": "friendship",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a conversation topic that always turns into a two-hour chat with your friends?"
+        "text": "If you could learn one new hobby with your friends, what would you pick?"
     },
     {
         "id": "fr-060",
         "category": "friendship",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy visiting friends who moved to another city or country?"
+        "level": "intermediate",
+        "text": "How do you keep friendships alive when everyone has a very busy week?"
     },
     {
         "id": "fr-061",
         "category": "friendship",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a small way to check in on a quiet friend without any pressure?"
+        "text": "Online friends or neighborhood friends? What do you enjoy about each kind?"
     },
     {
         "id": "fr-062",
         "category": "friendship",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Have you ever had a neighbor or coworker naturally become a close friend?"
+        "level": "intermediate",
+        "text": "What happens when you and a friend borrow each other's clothes?"
     },
     {
         "id": "fr-063",
         "category": "friendship",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a cozy winter evening or summer evening hangout you love with friends?"
+        "level": "advanced",
+        "text": "What is one simple activity that helps strangers turn into good friends pretty quickly?"
     },
     {
         "id": "fr-064",
         "category": "friendship",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy mixing different friend circles together at a casual dinner?"
+        "level": "advanced",
+        "text": "If you could live on the same street as your closest friends, how would weekends change?"
     },
     {
         "id": "fr-065",
         "category": "friendship",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a thoughtful gift a friend gave you that showed they really listen?"
+        "level": "advanced",
+        "text": "How do people in your country stay close to friends who move to another city?"
     },
     {
         "id": "fr-066",
         "category": "friendship",
         "mood": "chill",
-        "level": "beginner",
-        "text": "How do you make time for friends during busy work or study months?"
+        "level": "advanced",
+        "text": "Do you prefer having friends from your own age group or different ages? Why?"
     },
     {
         "id": "fr-067",
         "category": "friendship",
         "mood": "chill",
-        "level": "beginner",
-        "text": "How would your closest friends describe you in three kind words?"
+        "level": "advanced",
+        "text": "What small thing does a friend do that instantly makes a rainy day feel brighter?"
     },
     {
         "id": "fr-068",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What makes a friend someone you can call after months of silence and pick right back up?"
+        "level": "beginner",
+        "text": "What makes someone a truly good friend?"
     },
     {
         "id": "fr-069",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is the kindest thing a friend has ever done for you without even being asked?"
+        "level": "beginner",
+        "text": "Can friends feel like real family too? Why?"
     },
     {
         "id": "fr-070",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you make real, deep friendships as an adult once school is over?"
+        "level": "beginner",
+        "text": "How do you help a friend who feels worried?"
     },
     {
         "id": "fr-071",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is the difference between a friendly acquaintance and a true lifelong friend?"
+        "level": "beginner",
+        "text": "From 1 to 10, how important is honesty with friends?"
     },
     {
         "id": "fr-072",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you show up for a friend who is going through a heavy or stressful season?"
+        "level": "beginner",
+        "text": "One loyal friend or ten casual friends? Why?"
     },
     {
         "id": "fr-073",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you value friends who give gentle comfort more, or friends who tell you the honest truth?"
+        "level": "beginner",
+        "text": "Who is a friend you will never forget?"
     },
     {
         "id": "fr-074",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you handle it gently when a friendship naturally drifts apart as life changes?"
+        "level": "beginner",
+        "text": "Do you tell your friends how much they matter?"
     },
     {
         "id": "fr-075",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a moment when a friend defended you or had your back when you were not in the room?"
+        "level": "beginner",
+        "text": "What nice thing did a friend teach you recently?"
     },
     {
         "id": "fr-076",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do international friendships—with people from other cultures—change how you see the world?"
+        "level": "beginner",
+        "text": "Would you rather give advice or just listen quietly?"
     },
     {
         "id": "fr-077",
         "category": "friendship",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a friendship green flag that tells you someone is genuinely loyal?"
+        "level": "beginner",
+        "text": "How do friends help each other in your country?"
     },
     {
         "id": "fr-078",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you have a friend whose personality is the total opposite of yours, and why does it work?"
+        "level": "beginner",
+        "text": "What is your favorite memory with your best friend?"
     },
     {
         "id": "fr-079",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you tell a friend kindly when something they said or did hurt your feelings?"
+        "level": "beginner",
+        "text": "Do you forgive friends easily after a small mistake?"
     },
     {
         "id": "fr-080",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a piece of advice from a friend that changed a big decision you made?"
+        "level": "beginner",
+        "text": "If a friend needed help moving, would you go?"
     },
     {
         "id": "fr-081",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you welcome a new person into a close group so nobody feels left out?"
+        "level": "beginner",
+        "text": "From 1 to 10, how good a listener are you?"
     },
     {
         "id": "fr-082",
         "category": "friendship",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "Do you think shared struggles bring friends closer faster than shared fun?"
+        "level": "beginner",
+        "text": "What kind word cheers up your friend right away?"
     },
     {
         "id": "fr-083",
         "category": "friendship",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "How do you keep friendships balanced so both people give and receive care?"
+        "level": "beginner",
+        "text": "Is trust built slowly or very fast? Why?"
     },
     {
         "id": "fr-084",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a boundary that actually makes a friendship healthier and longer-lasting?"
+        "level": "intermediate",
+        "text": "How did a friend help you during a hard or busy time in your life?"
     },
     {
         "id": "fr-085",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you support a friend who just needs to vent without trying to 'fix' everything?"
+        "level": "intermediate",
+        "text": "What do you do when you notice a new person sitting alone at lunch?"
     },
     {
         "id": "fr-086",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think it is ever too late in life to meet a new lifelong best friend?"
+        "level": "intermediate",
+        "text": "Is making good friends easier as a child or as an adult? Why?"
     },
     {
         "id": "fr-087",
         "category": "friendship",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is something important you learned about yourself through your friendships?"
+        "text": "In your country, is there a special day or gift just to thank good friends?"
     },
     {
         "id": "fr-088",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you stay close to friends who entered a completely different stage of life?"
+        "level": "intermediate",
+        "text": "If you could send a thank-you note to one old friend, who would get it?"
     },
     {
         "id": "fr-089",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a quiet moment with a friend that meant more than any big celebration?"
+        "level": "intermediate",
+        "text": "Honest feedback or gentle silence? Which do you want from your closest friend?"
     },
     {
         "id": "fr-090",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you handle tension when two of your close friends do not get along?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how much have your friends shaped the person you are today?"
     },
     {
         "id": "fr-091",
         "category": "friendship",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is a promise you always keep with the people in your corner?"
+        "text": "What is a happy childhood memory of sharing something special with a school friend?"
     },
     {
         "id": "fr-092",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think deep friendship is one of the most underrated forms of love?"
+        "level": "intermediate",
+        "text": "Why do you think some friends stay close even when they live very far apart?"
     },
     {
         "id": "fr-093",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a compliment a friend gave you years ago that still lifts your confidence?"
+        "level": "intermediate",
+        "text": "Would you rather travel far with a new friend or stay home with old friends?"
     },
     {
         "id": "fr-094",
         "category": "friendship",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you keep a group of friends connected after graduation or moving away?"
+        "level": "intermediate",
+        "text": "Have your friends ever cheered you up when you wanted to give up on something?"
     },
     {
         "id": "fr-095",
         "category": "friendship",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is a sign that a friendship will last for decades?"
+        "text": "What is the best gift you ever gave a friend that did not cost much?"
     },
     {
         "id": "fr-096",
         "category": "friendship",
         "mood": "deep",
         "level": "advanced",
-        "text": "How do you stay open to trusting new people even if a past friendship disappointed you?"
+        "text": "What good habit or way of thinking did you pick up from your best friend?"
     },
     {
         "id": "fr-097",
         "category": "friendship",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is a friend's quiet strength or character trait that you try to learn from?"
+        "text": "If you could talk to your old school friend again, what would you say?"
     },
     {
         "id": "fr-098",
         "category": "friendship",
         "mood": "deep",
         "level": "advanced",
-        "text": "How do you tell a friend how much they mean to you without it feeling awkward?"
+        "text": "How do you show a quiet friend that they are always welcome in your group?"
     },
     {
         "id": "fr-099",
         "category": "friendship",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is something you want to thank one of your friends for next time you talk?"
+        "text": "Do you think having friends from different countries changes how you see the world? Why?"
     },
     {
         "id": "fr-100",
         "category": "friendship",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What makes someone an unforgettable friend to have in your corner?"
+        "level": "advanced",
+        "text": "What is one kind promise you always try to keep for the friends you care about?"
     },
     {
         "id": "ms-001",
         "category": "music",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a song that makes you dance in your chair even when you are trying to look serious?"
+        "level": "beginner",
+        "text": "Fast dance songs or slow love songs? Why?"
     },
     {
         "id": "ms-002",
         "category": "music",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you had to sing one song at karaoke tonight to save the party, what are you picking?"
+        "level": "beginner",
+        "text": "Do you sing loudly in the shower?"
     },
     {
         "id": "ms-003",
         "category": "music",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a song in a language you do not speak that you still belt out confidently?"
+        "level": "beginner",
+        "text": "Who is your favorite singer right now?"
     },
     {
         "id": "ms-004",
         "category": "music",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If your morning alarm were replaced by a dramatic rock guitar solo, how would your day start?"
+        "level": "beginner",
+        "text": "Would you rather play drums or electric guitar?"
     },
     {
         "id": "ms-005",
         "category": "music",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a catchy childhood TV jingle or commercial tune you still know word for word?"
+        "level": "beginner",
+        "text": "From 1 to 10, how good is your singing voice?"
     },
     {
         "id": "ms-006",
         "category": "music",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you started a garage band with three friends, what absurd band name do you pick?"
+        "level": "beginner",
+        "text": "What song always makes you want to dance?"
     },
     {
         "id": "ms-007",
         "category": "music",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a song with an air-guitar riff or drum solo you always act out?"
+        "level": "beginner",
+        "text": "Live concert or listening at home with headphones?"
     },
     {
         "id": "ms-008",
         "category": "music",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could play one song on giant loudspeakers across your whole city at noon, what plays?"
+        "level": "beginner",
+        "text": "What happens when you hear a song from your childhood?"
     },
     {
         "id": "ms-009",
         "category": "music",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a cheesy pop song from the 2000s or 90s that you secretly know every lyric to?"
+        "level": "beginner",
+        "text": "Do you ever dance alone in your bedroom? Why?"
     },
     {
         "id": "ms-010",
         "category": "music",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could instantly play any instrument like a rockstar for 24 hours, which instrument?"
+        "level": "beginner",
+        "text": "If you started a band, what instrument would you play?"
     },
     {
         "id": "ms-011",
         "category": "music",
         "mood": "fun",
         "level": "beginner",
-        "text": "What is a music video you remember as hilariously weird or creative?"
+        "text": "What is one famous dance song from your country?"
     },
     {
         "id": "ms-012",
         "category": "music",
         "mood": "fun",
         "level": "beginner",
-        "text": "Have you ever misheard a famous song lyric for years before learning the real words?"
+        "text": "Would you rather sing on stage or dance on TV?"
     },
     {
         "id": "ms-013",
         "category": "music",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a song that gets every single generation onto the dance floor at weddings?"
+        "level": "beginner",
+        "text": "From 1 to 10, how much do you enjoy karaoke?"
     },
     {
         "id": "ms-014",
         "category": "music",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could pick a walk-out song like a pro boxer before entering a meeting, what plays?"
+        "level": "beginner",
+        "text": "What cartoon song did you love as a kid?"
     },
     {
         "id": "ms-015",
         "category": "music",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a mashup or remix that somehow works way better than it has any right to?"
+        "level": "beginner",
+        "text": "Pop music or rock music? Which is better?"
     },
     {
         "id": "ms-016",
         "category": "music",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you had to survive on a desert island with only one upbeat party album, which one?"
+        "level": "beginner",
+        "text": "Do you sing along when driving or riding a bus?"
     },
     {
         "id": "ms-017",
         "category": "music",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a funny or poetic song title that sounds hilarious out of context?"
+        "level": "beginner",
+        "text": "What do you do when a shop plays your favorite song?"
     },
     {
         "id": "ms-018",
         "category": "music",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Do you enjoy 'guess that song in three seconds' trivia games?"
+        "level": "intermediate",
+        "text": "Would you rather only listen to one band or never hear live music again?"
     },
     {
         "id": "ms-019",
         "category": "music",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is an instrument you would love to pull out at a campfire just to surprise everyone?"
+        "text": "What do you do when a funny song gets stuck inside your head all day?"
     },
     {
         "id": "ms-020",
         "category": "music",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If animals could form a choir, which animal has the best lead vocals?"
+        "text": "In your country, what songs do people always play at big happy weddings?"
     },
     {
         "id": "ms-021",
         "category": "music",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a song that makes driving down an open road feel like an action movie?"
+        "text": "From 1 to 10, how fast do you skip songs you do not like?"
     },
     {
         "id": "ms-022",
         "category": "music",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Have you ever sung along in traffic and realized the person in the next car was watching?"
+        "text": "If you could sing one song with a famous singer, who would you pick?"
     },
     {
         "id": "ms-023",
         "category": "music",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a guilty-pleasure playlist theme you would be embarrassed—or proud—to share?"
+        "level": "intermediate",
+        "text": "Do you prefer singing songs in English or in your own language? Why?"
     },
     {
         "id": "ms-024",
         "category": "music",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could erase your memory of one iconic song just to hear that drop for the first time again, which?"
+        "level": "intermediate",
+        "text": "Have you ever sung the wrong lyrics loudly in front of your friends?"
     },
     {
         "id": "ms-025",
         "category": "music",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a cartoon or video game theme song that goes way harder than expected?"
+        "text": "Big outdoor music festival or small indoor club show? Which sounds more fun?"
     },
     {
         "id": "ms-026",
         "category": "music",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could duet with any singer in history for fun, who is holding the other mic?"
+        "text": "What silly song from primary school can you still sing from start to end?"
     },
     {
         "id": "ms-027",
         "category": "music",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a dance craze or viral song step you secretly tried learning at home?"
+        "text": "Would you rather wake up to drums every day or trumpet music at night?"
     },
     {
         "id": "ms-028",
         "category": "music",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a song you always speed-walk faster to when it comes on shuffle?"
+        "text": "Do you make special playlists for road trips, parties, or workout mornings? Why?"
     },
     {
         "id": "ms-029",
         "category": "music",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If your pet or favorite animal had a theme song, what would it sound like?"
+        "text": "Have you ever danced at home and seen someone watching you?"
     },
     {
         "id": "ms-030",
         "category": "music",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a festival costume or concert memory that still makes you grin?"
+        "level": "advanced",
+        "text": "If your life played background music whenever you walked into a room, what would play?"
     },
     {
         "id": "ms-031",
         "category": "music",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Have you ever bought a concert tee you wore until it practically fell apart?"
+        "level": "advanced",
+        "text": "What happens in your car when your friend picks a song you do not know?"
     },
     {
         "id": "ms-032",
         "category": "music",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could invent a brand-new musical instrument combining two existing ones, what is it?"
+        "level": "advanced",
+        "text": "Would you rather perform a dance in front of strangers or sing karaoke at work?"
     },
     {
         "id": "ms-033",
         "category": "music",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is a song that instantly turns kitchen dishwashing into a concert?"
+        "level": "advanced",
+        "text": "In your country, what old song do both grandparents and teenagers still happily sing together?"
     },
     {
         "id": "ms-034",
         "category": "music",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you had to pick one song to wake up sleepy Monday commuters, what plays?"
+        "level": "advanced",
+        "text": "From 1 to 10, how confident are you when you pretend to know a song's words?"
     },
     {
         "id": "ms-035",
         "category": "music",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What was the very first album, CD, or playlist you ever saved for yourself?"
+        "level": "beginner",
+        "text": "Music or podcasts when you walk outside? Why?"
     },
     {
         "id": "ms-036",
         "category": "music",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What kind of music do you put on when you are cooking, reading, or winding down?"
+        "level": "beginner",
+        "text": "What song helps you relax after school or work?"
     },
     {
         "id": "ms-037",
         "category": "music",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer listening to full albums from start to finish or curated playlists?"
+        "text": "Do you listen to music before going to sleep?"
     },
     {
         "id": "ms-038",
         "category": "music",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a song that always reminds you of warm summer evenings?"
+        "text": "Big over-ear headphones or tiny wireless earbuds?"
     },
     {
         "id": "ms-039",
         "category": "music",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy lo-fi, jazz, classical, or acoustic music when you need to focus?"
+        "text": "From 1 to 10, how much do you like radio?"
     },
     {
         "id": "ms-040",
         "category": "music",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a soundtrack from a movie or game that you listen to regularly?"
+        "level": "beginner",
+        "text": "Can you play any musical instrument right now?"
     },
     {
         "id": "ms-041",
         "category": "music",
         "mood": "chill",
-        "level": "advanced",
-        "text": "How do you usually discover new music—friends, radio, algorithms, or cozy cafes?"
+        "level": "beginner",
+        "text": "What kind of music plays in cafes in your country?"
     },
     {
         "id": "ms-042",
         "category": "music",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a local band, singer, or traditional style from your country you love?"
+        "level": "beginner",
+        "text": "Piano music or guitar music? Which feels calmer?"
     },
     {
         "id": "ms-043",
         "category": "music",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer acoustic, stripped-down tracks or lush studio productions?"
+        "text": "Do you wear headphones on the bus or train?"
     },
     {
         "id": "ms-044",
         "category": "music",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a song you never skip when it comes on shuffle?"
+        "text": "If you could learn one instrument, which one?"
     },
     {
         "id": "ms-045",
         "category": "music",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer listening on headphones or filling the room with speakers?"
+        "text": "What is your favorite kind of podcast to hear?"
     },
     {
         "id": "ms-046",
         "category": "music",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a song that feels rainy, cozy, and reflective?"
+        "text": "Do you remember the first song you really loved?"
     },
     {
         "id": "ms-047",
         "category": "music",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you listen to soft music before falling asleep or prefer total silence?"
+        "text": "Soft rain sounds or calm piano for studying?"
     },
     {
         "id": "ms-048",
         "category": "music",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a decade of music—70s, 80s, 90s, 2000s—you gravitate toward most?"
+        "text": "How many hours of music do you hear daily?"
     },
     {
         "id": "ms-049",
         "category": "music",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you like curating playlists for friends or different seasons of the year?"
+        "text": "From 1 to 10, how much do you like jazz?"
     },
     {
         "id": "ms-050",
         "category": "music",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a song that reminds you of a specific trip or city you visited?"
+        "level": "beginner",
+        "text": "Would you rather listen to stories or music on trips?"
     },
     {
         "id": "ms-051",
         "category": "music",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer upbeat music in the morning or gentle acoustic songs?"
+        "text": "Do you like quiet mornings or morning music? Why?"
     },
     {
         "id": "ms-052",
         "category": "music",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What is an instrument—like cello, piano, or acoustic guitar—whose sound relaxes you?"
+        "level": "intermediate",
+        "text": "How do you usually discover new songs or interesting podcasts to listen to?"
     },
     {
         "id": "ms-053",
         "category": "music",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy live radio DJs who tell stories between tracks?"
+        "level": "intermediate",
+        "text": "Do you prefer listening to songs with words or music with only instruments? Why?"
     },
     {
         "id": "ms-054",
         "category": "music",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a cover version of a song you actually prefer over the original?"
+        "text": "In your country, what traditional instrument has a sound that you really enjoy?"
     },
     {
         "id": "ms-055",
         "category": "music",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy vinyl records, high-res audio, or simple streaming?"
+        "level": "intermediate",
+        "text": "What is a great song to play during a quiet rainy afternoon indoors?"
     },
     {
         "id": "ms-056",
         "category": "music",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What is a street performance—subway saxophonist or plaza guitarist—you stopped to enjoy?"
+        "level": "intermediate",
+        "text": "When you were younger, did your family play music on car rides or at home?"
     },
     {
         "id": "ms-057",
         "category": "music",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you like ambient nature sounds mixed with soft instrumental music?"
+        "level": "intermediate",
+        "text": "Would you rather listen to one full album or shuffle many random songs?"
     },
     {
         "id": "ms-058",
         "category": "music",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a song you associate with Friday afternoons and the start of the weekend?"
+        "text": "From 1 to 10, how much does cafe music help you focus when reading?"
     },
     {
         "id": "ms-059",
         "category": "music",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy choir, vocal harmony, or folk acoustic groups?"
+        "level": "intermediate",
+        "text": "What do you do if you leave home and realize you forgot your headphones?"
     },
     {
         "id": "ms-060",
         "category": "music",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a genre you did not care for years ago that you genuinely enjoy now?"
+        "text": "If you started your own calm podcast, what everyday topic would you talk about?"
     },
     {
         "id": "ms-061",
         "category": "music",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you pay attention to lyrics first, or to the melody and rhythm?"
+        "level": "intermediate",
+        "text": "Are music records or CDs still popular in shops near you? Why?"
     },
     {
         "id": "ms-062",
         "category": "music",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a quiet café playlist vibe you could sit and read to for hours?"
+        "text": "Morning radio news or calm evening playlists? Which fits your daily schedule best?"
     },
     {
         "id": "ms-063",
         "category": "music",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Have you ever gone back and listened to the top songs from the year you were born?"
+        "level": "advanced",
+        "text": "Why do you think listening to podcasts has become so popular during daily walks and trips?"
     },
     {
         "id": "ms-064",
         "category": "music",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a traditional instrument from another culture whose sound you love?"
+        "level": "advanced",
+        "text": "If you could attend one cozy outdoor concert anywhere this summer, who would you see?"
     },
     {
         "id": "ms-065",
         "category": "music",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer studio recordings or warm live-session versions?"
+        "level": "advanced",
+        "text": "How has the way people buy and share music changed in your country over time?"
     },
     {
         "id": "ms-066",
         "category": "music",
         "mood": "chill",
         "level": "advanced",
-        "text": "What is a song you heard playing in a shop or film and had to look up right away?"
+        "text": "Do you prefer listening to familiar old songs or searching for fresh singers every week? Why?"
     },
     {
         "id": "ms-067",
         "category": "music",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is one artist or song you recommend everyone here listen to tonight?"
+        "level": "advanced",
+        "text": "Would you rather spend an evening reading quietly or listening to a live guitar player?"
     },
     {
         "id": "ms-068",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a song that helped you through a really difficult or uncertain season of life?"
+        "level": "beginner",
+        "text": "What song always makes you feel happy inside?"
     },
     {
         "id": "ms-069",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a song lyric that stayed with you as genuinely wise or comforting?"
+        "level": "beginner",
+        "text": "Can music help when you have a hard day? Why?"
     },
     {
         "id": "ms-070",
         "category": "music",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "Have you ever bonded deeply with someone from another country purely over music?"
+        "level": "beginner",
+        "text": "Great beat or meaningful words? Which matters more?"
     },
     {
         "id": "ms-071",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a live concert moment—like thousands singing together—that gave you chills?"
+        "level": "beginner",
+        "text": "From 1 to 10, how important is music to you?"
     },
     {
         "id": "ms-072",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think music connects people across language barriers faster than words?"
+        "level": "beginner",
+        "text": "What song reminds you of a happy family trip?"
     },
     {
         "id": "ms-073",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is the earliest memory you have of music playing in your childhood home?"
+        "level": "beginner",
+        "text": "Do you share special songs with people you love?"
     },
     {
         "id": "ms-074",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever listened to a song for years before finally looking up its deeper meaning?"
+        "level": "beginner",
+        "text": "What movie song makes you smile every single time?"
     },
     {
         "id": "ms-075",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a song or piece of music that can move you to tears without a single lyric?"
+        "level": "beginner",
+        "text": "In your country, do people sing together on holidays?"
     },
     {
         "id": "ms-076",
         "category": "music",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "How has your taste in music evolved as you have grown older?"
+        "level": "beginner",
+        "text": "Would you rather hear music forever or read forever?"
     },
     {
         "id": "ms-077",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a traditional folk song or lullaby from your heritage that carries deep emotion?"
+        "level": "beginner",
+        "text": "Can you love a song without knowing the words?"
     },
     {
         "id": "ms-078",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think songs belong to the artist who wrote them, or to the listener's own memories?"
+        "level": "beginner",
+        "text": "If you could hear one live concert free, which one?"
     },
     {
         "id": "ms-079",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever learned new words or feelings in another language through its music?"
+        "level": "beginner",
+        "text": "Does your music taste change with your mood?"
     },
     {
         "id": "ms-080",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a musical artist whose courage to reinvent their sound you deeply admire?"
+        "level": "beginner",
+        "text": "What soft song did your parents sing at bedtime?"
     },
     {
         "id": "ms-081",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Why do you think a three-minute song can unlock a memory from ten years ago instantly?"
+        "level": "beginner",
+        "text": "From 1 to 10, how much can songs lift your mood?"
     },
     {
         "id": "ms-082",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a song you would play to introduce your country's soul to a stranger?"
+        "level": "beginner",
+        "text": "Do you listen to music from other countries? Why?"
     },
     {
         "id": "ms-083",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever written lyrics, poetry, or a melody just to process how you felt?"
+        "level": "beginner",
+        "text": "Old classic songs or brand new songs? Why?"
     },
     {
         "id": "ms-084",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think music today is more personal or more manufactured than in the past?"
+        "level": "intermediate",
+        "text": "Why do you think a simple song can bring back a clear childhood memory?"
     },
     {
         "id": "ms-085",
         "category": "music",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is a duet or collaboration that felt like two worlds meeting beautifully?"
+        "text": "Do you think music helps people from different countries feel like friends faster? Why?"
     },
     {
         "id": "ms-086",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you could travel back in time to witness any concert in history, which night?"
+        "level": "intermediate",
+        "text": "What is one song you would share with a friend who needs a smile?"
     },
     {
         "id": "ms-087",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a song that makes you feel hopeful about humanity or the future?"
+        "level": "intermediate",
+        "text": "In your country, how does traditional music teach young people about history and home?"
     },
     {
         "id": "ms-088",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How does music change the mood of a silent room or a long journey?"
+        "level": "intermediate",
+        "text": "If you could write a song for your hometown, what happy things would you mention?"
     },
     {
         "id": "ms-089",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever made a custom playlist as a heartfelt gift for someone you love?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how much did listening to songs help you practice English words?"
     },
     {
         "id": "ms-090",
         "category": "music",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is a classic piece of music that proves great art outlives centuries?"
+        "text": "Have you ever heard a song that made you think of home?"
     },
     {
         "id": "ms-091",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think learning an instrument teaches patience in a way nothing else does?"
+        "level": "intermediate",
+        "text": "Singing together with a crowd or listening alone quietly? Which touches your heart more?"
     },
     {
         "id": "ms-092",
         "category": "music",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is a song you associate with someone you miss or admire?"
+        "text": "Is there a singer or band whose songs always make you feel hopeful?"
     },
     {
         "id": "ms-093",
         "category": "music",
         "mood": "deep",
         "level": "intermediate",
-        "text": "How do protests, celebrations, and milestones around the world all rely on song?"
+        "text": "What childhood concert, school show, or family song night do you still smile about?"
     },
     {
         "id": "ms-094",
         "category": "music",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a concert or show you missed that you still wish you had seen?"
+        "level": "intermediate",
+        "text": "Would you rather have a great voice or write songs that make millions smile?"
     },
     {
         "id": "ms-095",
         "category": "music",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Do you think sad songs actually make us feel less alone?"
+        "text": "Why do you think people keep playing the same songs for twenty or thirty years?"
     },
     {
         "id": "ms-096",
         "category": "music",
         "mood": "deep",
         "level": "advanced",
-        "text": "If you could ask any songwriter one question about why they wrote a track, who?"
+        "text": "If you could save three songs for future families, which ones would you pick?"
     },
     {
         "id": "ms-097",
         "category": "music",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is a small sonic detail—like vinyl crackle or breath before a note—that feels human?"
+        "text": "How does sharing a favorite song with someone feel like sharing a small piece of yourself?"
     },
     {
         "id": "ms-098",
         "category": "music",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "How does live music in a room feel fundamentally different from headphones?"
+        "level": "advanced",
+        "text": "What traditional song from your country makes you feel proud every time you hear it played?"
     },
     {
         "id": "ms-099",
         "category": "music",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What makes a song truly timeless across three or four generations?"
+        "level": "advanced",
+        "text": "Do you think learning an instrument as a child teaches patience and teamwork?"
     },
     {
         "id": "ms-100",
         "category": "music",
         "mood": "deep",
         "level": "advanced",
-        "text": "If you could pick one song to represent who you are right now, what is it and why?"
+        "text": "Why can we enjoy a song's feeling even in a language we do not know?"
     },
     {
         "id": "fd-001",
         "category": "food",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is the weirdest food combination you genuinely enjoy that makes friends question you?"
+        "level": "beginner",
+        "text": "Spicy food or mild food? Why?"
     },
     {
         "id": "fd-002",
         "category": "food",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you opened a tiny food truck tomorrow with one chaotic signature item, what are you selling?"
+        "level": "beginner",
+        "text": "What is your favorite midnight snack?"
     },
     {
         "id": "fd-003",
         "category": "food",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is the spiciest thing you ever ate, and did you regret it five seconds later?"
+        "level": "beginner",
+        "text": "Do you put ketchup on almost everything?"
     },
     {
         "id": "fd-004",
         "category": "food",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you had to eat only one fruit for an entire year, which fruit survives the challenge?"
+        "level": "beginner",
+        "text": "Would you rather give up cheese or chocolate forever?"
     },
     {
         "id": "fd-005",
         "category": "food",
         "mood": "fun",
         "level": "beginner",
-        "text": "Have you ever had a hilarious kitchen disaster that somehow turned out edible anyway?"
+        "text": "From 1 to 10, how spicy do you like noodles?"
     },
     {
         "id": "fd-006",
         "category": "food",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a food you hated as a kid that you now eat like it is gourmet?"
+        "level": "beginner",
+        "text": "Rice or bread? Which do you eat more?"
     },
     {
         "id": "fd-007",
         "category": "food",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could teleport one fresh bakery item onto your desk right now, what appears?"
+        "level": "beginner",
+        "text": "What is the best street food in your town?"
     },
     {
         "id": "fd-008",
         "category": "food",
         "mood": "fun",
-        "level": "advanced",
-        "text": "Are leftovers better cold straight from the fridge at midnight, or properly reheated?"
+        "level": "beginner",
+        "text": "Do you like pineapple on pizza? Yes or no?"
     },
     {
         "id": "fd-009",
         "category": "food",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a snack you could finish an entire family-size bag of without noticing?"
+        "level": "beginner",
+        "text": "What do you do when you burn your toast?"
     },
     {
         "id": "fd-010",
         "category": "food",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you were a judge on a cooking show, what tiny mistake would make you laugh?"
+        "level": "beginner",
+        "text": "If you opened a food truck, what would you sell?"
     },
     {
         "id": "fd-011",
         "category": "food",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Do you eat pizza crust first, fold the slice, or—controversially—use a fork?"
+        "level": "beginner",
+        "text": "What sweet snack did you love after school?"
     },
     {
         "id": "fd-012",
         "category": "food",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a dish from your country with a funny name when translated into English?"
+        "level": "beginner",
+        "text": "From 1 to 10, how good is your cooking?"
     },
     {
         "id": "fd-013",
         "category": "food",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could ban one overrated food trend forever, what disappears?"
+        "level": "beginner",
+        "text": "Would you rather eat tacos or sushi every Friday?"
     },
     {
         "id": "fd-014",
         "category": "food",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Have you ever ordered something in another language by pointing randomly and gotten a wild surprise?"
+        "level": "beginner",
+        "text": "Ice cream in a cup or a crunchy cone?"
     },
     {
         "id": "fd-015",
         "category": "food",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is the messiest food that is 100% worth getting on your shirt?"
+        "level": "beginner",
+        "text": "What do you do when your food is way too spicy?"
     },
     {
         "id": "fd-016",
         "category": "food",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you had to survive a week on only convenience-store snacks, what is your top pick?"
+        "level": "beginner",
+        "text": "In your country, what snack do kids buy most?"
     },
     {
         "id": "fd-017",
         "category": "food",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Crunchy peanut butter, smooth peanut butter, or neither?"
+        "level": "beginner",
+        "text": "What is one food you could eat twice daily?"
     },
     {
         "id": "fd-018",
         "category": "food",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a childhood snack you wish still tasted the exact same today?"
+        "text": "Would you rather eat cold pizza for breakfast or warm pancakes for dinner?"
     },
     {
         "id": "fd-019",
         "category": "food",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could give a Michelin star to one humble street cart or grandma's kitchen, who wins?"
+        "text": "What do you do when a waiter brings food that looks even better next door?"
     },
     {
         "id": "fd-020",
         "category": "food",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Do you enjoy sweet-and-salty combos like fries dipped in ice cream or mango with chili?"
+        "level": "intermediate",
+        "text": "In your country, what popular street snack should every visitor try at least once?"
     },
     {
         "id": "fd-021",
         "category": "food",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a dessert you could eat for breakfast without a shred of guilt?"
+        "text": "From 1 to 10, how fast do you eat your favorite dessert when hungry?"
     },
     {
         "id": "fd-022",
         "category": "food",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Have you ever tried a daring food on a dare and actually liked it?"
+        "level": "intermediate",
+        "text": "Have you ever cooked a new dish and forgotten something important?"
     },
     {
         "id": "fd-023",
         "category": "food",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you had to cook a three-course meal using only a microwave and a toaster, what happens?"
+        "text": "If a chef offered to make any meal for you tonight, what would you ask?"
     },
     {
         "id": "fd-024",
         "category": "food",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is the best ice cream or gelato flavor combo ever invented?"
+        "level": "intermediate",
+        "text": "Do you eat the best bite on your plate first or save it for last?"
     },
     {
         "id": "fd-025",
         "category": "food",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Do you steal the crispy burnt cheese edges off lasagna and baked potatoes?"
+        "text": "Chocolate cake or fruit pie? Which dessert wins at a birthday party?"
     },
     {
         "id": "fd-026",
         "category": "food",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you invited three friends to a blind taste-test party, what weird foods are on the table?"
+        "text": "What funny food rule did you follow when you were a small child?"
     },
     {
         "id": "fd-027",
         "category": "food",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a condiment or hot sauce you would put on almost anything?"
+        "text": "Would you rather have free coffee for life or free ice cream every summer?"
     },
     {
         "id": "fd-028",
         "category": "food",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Have you ever entered a friendly bake-off or chili cook-off?"
+        "level": "intermediate",
+        "text": "What snack do you always hide in the kitchen so nobody else takes it?"
     },
     {
         "id": "fd-029",
         "category": "food",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could eliminate one kitchen chore forever—chopping onions or washing greasy pans—which one?"
+        "level": "intermediate",
+        "text": "In your country, what sweet drink is super popular on hot sunny afternoons?"
     },
     {
         "id": "fd-030",
         "category": "food",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a dish you refuse to cook at home because it destroys every pot in the kitchen?"
+        "level": "advanced",
+        "text": "What happens when you try copying a video recipe for the first time?"
     },
     {
         "id": "fd-031",
         "category": "food",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Do you eat cereal crunchy fast or let it soften?"
+        "level": "advanced",
+        "text": "Would you rather judge a fun cake contest or cook in a busy street food stall?"
     },
     {
         "id": "fd-032",
         "category": "food",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a food mascot or snack commercial from childhood you still remember?"
+        "level": "advanced",
+        "text": "If every day of the week had to match one dish, what would Sunday taste like?"
     },
     {
         "id": "fd-033",
         "category": "food",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could eat breakfast food at 11 p.m. every night, what is on the plate?"
+        "level": "advanced",
+        "text": "From 1 to 10, how brave are you when ordering food you cannot read?"
     },
     {
         "id": "fd-034",
         "category": "food",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What are you craving right now after talking about all this food?"
+        "level": "advanced",
+        "text": "What is one funny combination of foods that you enjoy even though friends laugh at it?"
     },
     {
         "id": "fd-035",
         "category": "food",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is the best meal you have eaten in the last month?"
+        "text": "What do you usually eat for breakfast?"
     },
     {
         "id": "fd-036",
         "category": "food",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a simple comfort dish from your childhood that always tastes like home?"
+        "text": "Hot soup or cold salad for lunch?"
     },
     {
         "id": "fd-037",
         "category": "food",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy cooking from exact recipes or improvising with whatever is in the fridge?"
+        "text": "Do you cook at home every day? Why?"
     },
     {
         "id": "fd-038",
         "category": "food",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Are you team sweet breakfast, savory breakfast, or coffee-only?"
+        "level": "beginner",
+        "text": "What is your favorite drink with dinner?"
     },
     {
         "id": "fd-039",
         "category": "food",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a street food you could happily eat every week?"
+        "text": "From 1 to 10, how much do you like tea?"
     },
     {
         "id": "fd-040",
         "category": "food",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a quick 10-minute meal you rely on when you are tired after a long day?"
+        "level": "beginner",
+        "text": "What fresh fruit tastes best in summer?"
     },
     {
         "id": "fd-041",
         "category": "food",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer homemade soup, pasta, rice bowls, or sandwiches on weeknights?"
+        "text": "Home cooking or eating at a restaurant?"
     },
     {
         "id": "fd-042",
         "category": "food",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a dessert from your country that visitors always fall in love with?"
+        "level": "beginner",
+        "text": "What time do families eat dinner in your country?"
     },
     {
         "id": "fd-043",
         "category": "food",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer tea, coffee, hot chocolate, or fresh juice in the afternoon?"
+        "text": "Do you drink coffee in the morning?"
     },
     {
         "id": "fd-044",
         "category": "food",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a fruit you look forward to most when it is perfectly ripe in season?"
+        "level": "beginner",
+        "text": "What meal did your mom cook best?"
     },
     {
         "id": "fd-045",
         "category": "food",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy browsing grocery stores and farmers' markets, or rushing in and out?"
+        "text": "If you feel hungry right now, what sounds good?"
     },
     {
         "id": "fd-046",
         "category": "food",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a cozy winter drink—spiced chai, hot cocoa, cider—you love?"
+        "text": "Do you prefer eating alone or with others? Why?"
     },
     {
         "id": "fd-047",
         "category": "food",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer thin crispy pizza or thick fluffy pan pizza?"
+        "text": "Would you rather bake bread or make fresh soup?"
     },
     {
         "id": "fd-048",
         "category": "food",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a savory pastry—croissant, samosa, empanada, or pie—you love?"
+        "level": "beginner",
+        "text": "From 1 to 10, how much do you enjoy grocery shopping?"
     },
     {
         "id": "fd-049",
         "category": "food",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "If you were packing a casual park picnic for friends, what three items go in the basket?"
+        "level": "beginner",
+        "text": "What warm food feels best on rainy days?"
     },
     {
         "id": "fd-050",
         "category": "food",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer eating outside on a patio when the weather is mild?"
+        "text": "Do you pack lunch or buy it outside?"
     },
     {
         "id": "fd-051",
         "category": "food",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a kitchen tool or mug you use almost every single day?"
+        "text": "Big breakfast or just a light snack?"
     },
     {
         "id": "fd-052",
         "category": "food",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Do you like sharing appetizers at the center of the table or ordering your own plate?"
+        "text": "What is one simple meal you can cook well in under twenty minutes?"
     },
     {
         "id": "fd-053",
         "category": "food",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a soup or stew that warms you right up on a rainy evening?"
+        "text": "In your country, what do people typically eat and drink for a weekend breakfast?"
     },
     {
         "id": "fd-054",
         "category": "food",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer sparkling water or still water with meals?"
+        "level": "intermediate",
+        "text": "Do you enjoy trying dishes from other countries when you eat out? Why?"
     },
     {
         "id": "fd-055",
         "category": "food",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a spice or herb you always keep stocked in your kitchen?"
+        "level": "intermediate",
+        "text": "What kitchen smell immediately makes you feel hungry and happy at home?"
     },
     {
         "id": "fd-056",
         "category": "food",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy weekend brunch as a slow ritual?"
+        "level": "intermediate",
+        "text": "Would you rather shop at a sunny outdoor market or a big quiet supermarket?"
     },
     {
         "id": "fd-057",
         "category": "food",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a snack you always pack for a long train ride or hike?"
+        "text": "From 1 to 10, how neat do you keep the kitchen while cooking dinner?"
     },
     {
         "id": "fd-058",
         "category": "food",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Have you ever grown your own basil, tomatoes, or herbs on a windowsill?"
+        "level": "intermediate",
+        "text": "Do you prefer following a recipe step by step or cooking by taste? Why?"
     },
     {
         "id": "fd-059",
         "category": "food",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a dish that actually tastes even better as leftovers the next day?"
+        "text": "What do you usually make when you open the fridge and see almost nothing inside?"
     },
     {
         "id": "fd-060",
         "category": "food",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer mild, medium, or fiery heat in your meals?"
+        "level": "intermediate",
+        "text": "If you could take a cooking class in one country, where would you go?"
     },
     {
         "id": "fd-061",
         "category": "food",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a simple salad or side dish that quietly steals the show?"
+        "level": "intermediate",
+        "text": "When you were a child, what vegetable did you dislike that you enjoy now?"
     },
     {
         "id": "fd-062",
         "category": "food",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy watching calm cooking videos before bed?"
+        "level": "intermediate",
+        "text": "Cooking a slow Sunday stew or making fresh sandwiches? Which sounds nicer?"
     },
     {
         "id": "fd-063",
         "category": "food",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is the best cookie or biscuit to dip in tea or coffee?"
+        "level": "advanced",
+        "text": "How does eating a quiet meal with no phone nearby feel different from rushing lunch?"
     },
     {
         "id": "fd-064",
         "category": "food",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a recipe you have memorized completely without checking notes?"
+        "level": "advanced",
+        "text": "In your country, how does food change from the summer months to the cold winter months?"
     },
     {
         "id": "fd-065",
         "category": "food",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer rice, potatoes, bread, or pasta as your favorite comfort base?"
+        "level": "advanced",
+        "text": "If you could have your own small kitchen garden, what fresh herbs and plants would grow?"
     },
     {
         "id": "fd-066",
         "category": "food",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a restaurant you visited years ago that you still remember fondly?"
+        "level": "advanced",
+        "text": "Do you like learning the story behind a dish before you taste it? Why?"
     },
     {
         "id": "fd-067",
         "category": "food",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is one dish from your country you could teach anyone here to cook?"
+        "level": "advanced",
+        "text": "Would you rather have a neighbor who bakes warm bread or grows sweet tomatoes?"
     },
     {
         "id": "fd-068",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What makes a meal truly unforgettable—the flavors, the place, or the people around the table?"
+        "level": "beginner",
+        "text": "What homemade meal tastes like home to you?"
     },
     {
         "id": "fd-069",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever learned a family recipe from a parent or grandparent, and what memories live in it?"
+        "level": "beginner",
+        "text": "Is sharing dinner a way to show love? Why?"
     },
     {
         "id": "fd-070",
         "category": "food",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "How does food express love and hospitality in your culture without needing words?"
+        "level": "beginner",
+        "text": "Who taught you how to cook your first dish?"
     },
     {
         "id": "fd-071",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a traditional holiday dish in your family that connects generations?"
+        "level": "beginner",
+        "text": "Fancy dinner out or mom's home cooking? Why?"
     },
     {
         "id": "fd-072",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever bonded deeply with a stranger from another country purely by sharing a meal?"
+        "level": "beginner",
+        "text": "From 1 to 10, how happy does good food make you?"
     },
     {
         "id": "fd-073",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How has the way you eat or cook changed since you started living independently?"
+        "level": "beginner",
+        "text": "What special dish brings your whole family together?"
     },
     {
         "id": "fd-074",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think slowing down to cook from scratch changes how you treat yourself?"
+        "level": "beginner",
+        "text": "Do you remember a happy picnic from your childhood?"
     },
     {
         "id": "fd-075",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a dish you tried while traveling that opened your eyes to a whole culture?"
+        "level": "beginner",
+        "text": "What holiday food do people love in your country?"
     },
     {
         "id": "fd-076",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Why do you think sharing bread or a meal together is universal in every human society?"
+        "level": "beginner",
+        "text": "If you cooked for someone special, what would you make?"
     },
     {
         "id": "fd-077",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a smell from a kitchen that instantly transports you back to childhood?"
+        "level": "beginner",
+        "text": "Do you like baking sweets for people you care about?"
     },
     {
         "id": "fd-078",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think modern fast delivery makes life easier, or makes us miss the ritual of cooking?"
+        "level": "beginner",
+        "text": "What do you do to cheer up a hungry friend?"
     },
     {
         "id": "fd-079",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a celebratory food eaten for good luck or blessings in your heritage?"
+        "level": "beginner",
+        "text": "Would you rather share your last cookie or eat it?"
     },
     {
         "id": "fd-080",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever cooked a meal for someone going through a hard time, and how did it feel?"
+        "level": "beginner",
+        "text": "From 1 to 10, how important is family dinner time?"
     },
     {
         "id": "fd-081",
         "category": "food",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a food tradition from your hometown you hope never disappears?"
+        "level": "beginner",
+        "text": "What sweet treat reminds you of your grandparents?"
     },
     {
         "id": "fd-082",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do family dinners—with or without phones—shape how close a household feels?"
+        "level": "beginner",
+        "text": "Is cooking together fun or hard for you? Why?"
     },
     {
         "id": "fd-083",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a meal you ate during a tough season that still comforts you today?"
+        "level": "beginner",
+        "text": "What one dish makes you proud of your country?"
     },
     {
         "id": "fd-084",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think reducing food waste is one of the easiest ways people can care for the planet?"
+        "level": "intermediate",
+        "text": "Why do you think food made by family often tastes better than restaurant food?"
     },
     {
         "id": "fd-085",
         "category": "food",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is a dish that taught you patience because it cannot be rushed?"
+        "text": "What is one old family recipe you want to learn and pass down someday?"
     },
     {
         "id": "fd-086",
         "category": "food",
         "mood": "deep",
         "level": "intermediate",
-        "text": "How does regional climate and geography shape what your country eats?"
+        "text": "In your country, how do people show kindness to neighbors using food or sweets?"
     },
     {
         "id": "fd-087",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever been invited to a local family dinner abroad, and what did it teach you?"
+        "level": "intermediate",
+        "text": "Do you believe sitting around one table helps people talk more openly? Why?"
     },
     {
         "id": "fd-088",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a humble, inexpensive meal that deserves just as much respect as fine dining?"
+        "level": "intermediate",
+        "text": "What is a happy childhood memory connected to helping someone cook in the kitchen?"
     },
     {
         "id": "fd-089",
         "category": "food",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Do you think eating together in person builds trust faster than any meeting?"
+        "text": "If you could invite three guests from any country for dinner, what would you serve?"
     },
     {
         "id": "fd-090",
         "category": "food",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is a food memory connected to someone you love and miss?"
+        "text": "A meal cooked with care or a gift wrapped in ribbon? Which means more?"
     },
     {
         "id": "fd-091",
         "category": "food",
         "mood": "deep",
         "level": "intermediate",
-        "text": "How do street markets keep a neighborhood's culture and community alive?"
+        "text": "From 1 to 10, how strongly does a taste or smell bring back old memories?"
     },
     {
         "id": "fd-092",
         "category": "food",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is a lesson about generosity you learned at a family dinner table?"
+        "text": "What do you say when someone shares their favorite food from home with you?"
     },
     {
         "id": "fd-093",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think knowing where our food comes from changes how grateful we feel?"
+        "level": "intermediate",
+        "text": "Would you rather eat a simple meal with good company or fancy food alone?"
     },
     {
         "id": "fd-094",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a fermented or slow-crafted food from your culture that carries centuries of wisdom?"
+        "level": "intermediate",
+        "text": "Do you think learning to cook simple healthy meals should start in school? Why?"
     },
     {
         "id": "fd-095",
         "category": "food",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you could recreate one meal from your childhood exactly as it tasted, which meal?"
+        "level": "intermediate",
+        "text": "What is the nicest meal someone ever cooked for you when you felt tired?"
     },
     {
         "id": "fd-096",
         "category": "food",
         "mood": "deep",
         "level": "advanced",
-        "text": "How do different cultures use tea, coffee, or meals to mark peace and friendship?"
+        "text": "If you could cook one childhood dish for the whole world, what would it be?"
     },
     {
         "id": "fd-097",
         "category": "food",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is a dish you took for granted growing up that you deeply appreciate now?"
+        "text": "How does eating food from home help people feel close to family far away?"
     },
     {
         "id": "fd-098",
         "category": "food",
         "mood": "deep",
         "level": "advanced",
-        "text": "Do you think cooking for others is one of the purest everyday acts of care?"
+        "text": "What lesson about sharing or patience did you learn around your family dining table?"
     },
     {
         "id": "fd-099",
         "category": "food",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "If you could invite anyone—past or present—to share one simple home-cooked meal, who?"
+        "level": "advanced",
+        "text": "Do you think trying someone's homemade food is a warm way to show respect? Why?"
     },
     {
         "id": "fd-100",
         "category": "food",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is one tradition around food that you want to pass on?"
+        "level": "advanced",
+        "text": "If you could taste one family meal again, which special dish would you choose?"
     },
     {
         "id": "tc-001",
         "category": "tech",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is the funniest autocorrect fail or voice-assistant misunderstanding you ever saw?"
+        "level": "beginner",
+        "text": "Big phone screen or small phone screen? Why?"
     },
     {
         "id": "tc-002",
         "category": "tech",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "How many browser tabs do you have open right now—under 5 or over 30?"
+        "level": "beginner",
+        "text": "Would you rather lose your phone or your wallet?"
     },
     {
         "id": "tc-003",
         "category": "tech",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could invent one tiny silly gadget for a minor daily annoyance, what does it do?"
+        "level": "beginner",
+        "text": "What app do you close first at 2 percent battery?"
     },
     {
         "id": "tc-004",
         "category": "tech",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a retro piece of tech—like flip phones, iPods, or GameBoys—you miss purely for the vibe?"
+        "level": "beginner",
+        "text": "From 1 to 10, how messy is your photo album?"
     },
     {
         "id": "tc-005",
         "category": "tech",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If your phone could talk back when you doomscroll at 2 a.m., what would it say?"
+        "level": "beginner",
+        "text": "Voice message or short text message? Which is better?"
     },
     {
         "id": "tc-006",
         "category": "tech",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a sci-fi gadget from movies—like teleportation or food replicators—you want today?"
+        "level": "beginner",
+        "text": "Would you rather have a flying car or smart glasses?"
     },
     {
         "id": "tc-007",
         "category": "tech",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Have you ever yelled 'Can you hear me now?!' on a call in the funniest place?"
+        "level": "beginner",
+        "text": "What is the funniest video you watched online recently?"
     },
     {
         "id": "tc-008",
         "category": "tech",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you had a friendly household robot that could only do ONE chore, which chore?"
+        "level": "beginner",
+        "text": "Do you ever talk to your phone like a person?"
     },
     {
         "id": "tc-009",
         "category": "tech",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a keyboard shortcut—like Ctrl+Z undo—you desperately wish existed in real life?"
+        "level": "beginner",
+        "text": "From 1 to 10, how many open tabs do you keep?"
     },
     {
         "id": "tc-010",
         "category": "tech",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What was the slowest internet or funniest dial-up/buffering memory you survived?"
+        "level": "beginner",
+        "text": "Would you rather own a talking fridge or singing mirror?"
     },
     {
         "id": "tc-011",
         "category": "tech",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could delete one annoying app feature or popup forever, what disappears?"
+        "level": "beginner",
+        "text": "What game on your phone do you enjoy most?"
     },
     {
         "id": "tc-012",
         "category": "tech",
         "mood": "fun",
-        "level": "advanced",
-        "text": "Have you ever fixed a broken gadget by turning it off and on—or gently tapping it—and felt like a genius?"
+        "level": "beginner",
+        "text": "Have you ever sent a text to the wrong chat?"
     },
     {
         "id": "tc-013",
         "category": "tech",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a futuristic prediction from an old 1990s movie that turned out hilariously wrong?"
+        "level": "beginner",
+        "text": "Do you take lots of photos of your meals?"
     },
     {
         "id": "tc-014",
         "category": "tech",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you had to use a 2005 flip phone for a whole month for $1,000, do you survive?"
+        "level": "beginner",
+        "text": "Fast laptop or huge TV screen? Which wins?"
     },
     {
         "id": "tc-015",
         "category": "tech",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is an old sound—like dial-up tone, MSN nudge, or floppy disk—that lives in your brain?"
+        "level": "beginner",
+        "text": "What was the very first phone you ever owned?"
     },
     {
         "id": "tc-016",
         "category": "tech",
         "mood": "fun",
         "level": "beginner",
-        "text": "If you could rename Bluetooth something normal, what would you call it?"
+        "text": "What funny phone stickers are popular in your country?"
     },
     {
         "id": "tc-017",
         "category": "tech",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is an emoji or GIF that never fails to make your group chat laugh?"
+        "level": "beginner",
+        "text": "What do you do when Wi-Fi stops during a video?"
     },
     {
         "id": "tc-018",
         "category": "tech",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Have you ever accidentally left your mic unmuted or camera on at a funny moment?"
+        "level": "intermediate",
+        "text": "Would you rather give up music apps or video apps for one week?"
     },
     {
         "id": "tc-019",
         "category": "tech",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If your fridge sent you push notifications, what would it complain about?"
+        "text": "Have you ever dropped your phone on your face while lying in bed?"
     },
     {
         "id": "tc-020",
         "category": "tech",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is a weird browser extension or fun website you stumbled across?"
+        "level": "intermediate",
+        "text": "Would you pick a smart watch that jokes or shoes that tie themselves?"
     },
     {
         "id": "tc-021",
         "category": "tech",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could give your pet a translation collar for 10 minutes, what is the first thing they say?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how often do you fix tech by restarting it?"
     },
     {
         "id": "tc-022",
         "category": "tech",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Do you name your Wi-Fi network something clever or leave it as Router_8492?"
+        "text": "What food delivery app do most people in your city like to use?"
     },
     {
         "id": "tc-023",
         "category": "tech",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is the oldest still-working gadget sitting in a drawer in your house?"
+        "text": "What funny typo or wrong text made your friends laugh this year?"
     },
     {
         "id": "tc-024",
         "category": "tech",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could time-travel back to 1999 with your current smartphone for one hour, who do you amaze?"
+        "text": "Would you rather use a 1995 phone or jump ahead fifty years?"
     },
     {
         "id": "tc-025",
         "category": "tech",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a tech fail during a school or work presentation that is hilarious now?"
+        "text": "What was the coolest video game or electronic toy you wanted as a kid?"
     },
     {
         "id": "tc-026",
         "category": "tech",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Do you clear every red notification badge immediately, or live with 14,000 unread emails?"
+        "text": "If you could build one silly robot helper at home, what would it do?"
     },
     {
         "id": "tc-027",
         "category": "tech",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could design a custom phone lock screen button that does anything, what happens?"
+        "text": "Which cartoon robot or movie computer would make the best everyday friend?"
     },
     {
         "id": "tc-028",
         "category": "tech",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a smart gadget you bought thinking it was futuristic and used twice?"
+        "text": "Do you check your phone right away every time a sound wakes it up?"
     },
     {
         "id": "tc-029",
         "category": "tech",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If AI wrote a sitcom about your daily browser history, what is the genre?"
+        "text": "What happens when your headphones stop working right before a long bus trip?"
     },
     {
         "id": "tc-030",
         "category": "tech",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a video call background fail—like a cat walking across the keyboard—you witnessed?"
+        "level": "advanced",
+        "text": "If every home gets one smart AI robot next year, what chores should it do?"
     },
     {
         "id": "tc-031",
         "category": "tech",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Do you trust GPS when it tells you to turn down a suspiciously tiny alley?"
+        "level": "advanced",
+        "text": "Would you rather let AI pick your weekend plans or your clothes every morning?"
     },
     {
         "id": "tc-032",
         "category": "tech",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could teleport one piece of 2050 technology into your room tonight, what do you pick?"
+        "level": "advanced",
+        "text": "How do you explain a simple phone update to a grandparent without getting lost?"
     },
     {
         "id": "tc-033",
         "category": "tech",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a tech habit your parents or grandparents do that makes you smile?"
+        "level": "advanced",
+        "text": "What new app or online trend is making everyone laugh in your country right now?"
     },
     {
         "id": "tc-034",
         "category": "tech",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If smartphones suddenly turned into bricks for one weekend, what is the first thing you do?"
+        "level": "advanced",
+        "text": "Is it more fun to try new gadgets right away or wait for lower prices?"
     },
     {
         "id": "tc-035",
         "category": "tech",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is an app on your phone you genuinely appreciate every single day?"
+        "text": "What app do you open first every morning?"
     },
     {
         "id": "tc-036",
         "category": "tech",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer dark mode or light mode on your phone and laptop?"
+        "text": "How many hours do you use your phone each day?"
     },
     {
         "id": "tc-037",
         "category": "tech",
         "mood": "chill",
         "level": "beginner",
-        "text": "What was the very first computer, phone, or console you ever used?"
+        "text": "Laptop or tablet for watching movies? Why?"
     },
     {
         "id": "tc-038",
         "category": "tech",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer digital notes and calendars or a paper notebook on your desk?"
+        "text": "Do you use dark mode on your phone?"
     },
     {
         "id": "tc-039",
         "category": "tech",
         "mood": "chill",
         "level": "beginner",
-        "text": "How do you use technology to help practice languages or learn new hobbies?"
+        "text": "Which chat app is most popular where you live?"
     },
     {
         "id": "tc-040",
         "category": "tech",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer wireless earbuds or classic wired headphones?"
+        "text": "From 1 to 10, how clean is your email inbox?"
     },
     {
         "id": "tc-041",
         "category": "tech",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What is a simple digital habit—like muting notifications—that gave you calmer days?"
+        "level": "beginner",
+        "text": "Do you charge your phone next to your bed?"
     },
     {
         "id": "tc-042",
         "category": "tech",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer video calls, voice calls, or relaxed text messages?"
+        "text": "What kind of short videos do you like to watch?"
     },
     {
         "id": "tc-043",
         "category": "tech",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a website or online community that taught you something genuinely useful?"
+        "level": "beginner",
+        "text": "Headphones or phone speaker when relaxing at home?"
     },
     {
         "id": "tc-044",
         "category": "tech",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer typing on a laptop keyboard, mechanical keyboard, or phone screen?"
+        "text": "Do you like smart home lights? Why or why not?"
     },
     {
         "id": "tc-045",
         "category": "tech",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a smart home or kitchen gadget that actually turned out to be super helpful?"
+        "level": "beginner",
+        "text": "What computer class activity did you enjoy in school?"
     },
     {
         "id": "tc-046",
         "category": "tech",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy smartwatches and step counters, or prefer a classic analog watch?"
+        "text": "How often do you delete old photos from your phone?"
     },
     {
         "id": "tc-047",
         "category": "tech",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a free tool or open-source app you think deserves more love?"
+        "text": "Which music app feels easiest for you to use?"
     },
     {
         "id": "tc-048",
         "category": "tech",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer reading long articles on paper, an e-reader, or a tablet?"
+        "text": "Do people pay with their phones often in your country?"
     },
     {
         "id": "tc-049",
         "category": "tech",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a small design detail in an app that feels smooth and satisfying?"
+        "level": "beginner",
+        "text": "From 1 to 10, how fast can you type on a phone?"
     },
     {
         "id": "tc-050",
         "category": "tech",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Do you back up your photos neatly or keep thousands sitting in one camera roll?"
+        "level": "beginner",
+        "text": "Do you watch cooking or travel videos before sleep?"
     },
     {
         "id": "tc-051",
         "category": "tech",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What is a comfortable desk item—lamp, monitor stand, mouse—that upgraded your setup?"
+        "level": "beginner",
+        "text": "What small gadget would make your kitchen easier to use?"
     },
     {
         "id": "tc-052",
         "category": "tech",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer organizing files in neat folders or relying on search?"
+        "level": "intermediate",
+        "text": "How do you usually keep track of birthdays, plans, and daily shopping lists?"
     },
     {
         "id": "tc-053",
         "category": "tech",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a peaceful online channel or podcast you watch to learn slowly?"
+        "level": "intermediate",
+        "text": "Do you prefer paying in cash or tapping your phone at small local shops?"
     },
     {
         "id": "tc-054",
         "category": "tech",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you like upgrading devices early or using your old phone until it truly retires?"
+        "level": "intermediate",
+        "text": "How do older people in your family usually stay in touch using phones?"
     },
     {
         "id": "tc-055",
         "category": "tech",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What is a translation or subtitle tool that made international content accessible to you?"
+        "level": "intermediate",
+        "text": "Do you remember the first website or game you loved on a computer?"
     },
     {
         "id": "tc-056",
         "category": "tech",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer minimal, quiet apps or feature-packed power tools?"
+        "level": "intermediate",
+        "text": "Do you turn off app alerts when you want quiet time in the evening?"
     },
     {
         "id": "tc-057",
         "category": "tech",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a battery-saving or cable-organizing trick you swear by?"
+        "text": "Which helpful phone feature saves you the most time during a normal week?"
     },
     {
         "id": "tc-058",
         "category": "tech",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Do you enjoy listening to calm ambient livestreams—like train rides or rainy cafes?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how tidy are the apps on your home screen?"
     },
     {
         "id": "tc-059",
         "category": "tech",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a tech skill—like video editing, coding, or 3D printing—you want to try?"
+        "text": "Do you prefer learning a recipe from a video or a written page?"
     },
     {
         "id": "tc-060",
         "category": "tech",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer dual big monitors or one lightweight laptop anywhere in the house?"
+        "level": "intermediate",
+        "text": "What simple invention would make your morning bus or train ride nicer?"
     },
     {
         "id": "tc-061",
         "category": "tech",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a digital subscription that genuinely feels worth every penny?"
+        "text": "Are shared bikes or scooters easy to rent in your town using an app?"
     },
     {
         "id": "tc-062",
         "category": "tech",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Do you turn your computer completely off at night or sleep it for weeks?"
+        "text": "How did your family take photos together before everyone had a phone camera?"
     },
     {
         "id": "tc-063",
         "category": "tech",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a hardware feature—like a physical mute switch or headphone jack—you miss?"
+        "level": "advanced",
+        "text": "What small habit helps you spend less time scrolling on your phone before bed?"
     },
     {
         "id": "tc-064",
         "category": "tech",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy buying refurbished electronics to save money and reduce waste?"
+        "level": "advanced",
+        "text": "Do you think smart devices help people rest more or actually keep us busier?"
     },
     {
         "id": "tc-065",
         "category": "tech",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is the first setting you tweak when setting up a brand-new phone?"
+        "level": "advanced",
+        "text": "What tiring part of travel would you love future technology to make calm and smooth?"
     },
     {
         "id": "tc-066",
         "category": "tech",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer checking the weather app each morning or looking out the window?"
+        "level": "advanced",
+        "text": "When choosing a new laptop or phone, do you care more about battery or camera?"
     },
     {
         "id": "tc-067",
         "category": "tech",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a piece of everyday tech you hope stays simple forever?"
+        "level": "advanced",
+        "text": "Which older piece of tech from your childhood do you still miss using today?"
     },
     {
         "id": "tc-068",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is one way technology helped you connect with someone you never would have met otherwise?"
+        "level": "beginner",
+        "text": "Can you enjoy one full day without the internet?"
     },
     {
         "id": "tc-069",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think smartphones have made travel safer and easier, or taken away real spontaneity?"
+        "level": "beginner",
+        "text": "What future invention do you hope doctors make soon?"
     },
     {
         "id": "tc-070",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you think AI tools will reshape creative work—helping artists or crowding them out?"
+        "level": "beginner",
+        "text": "Who do you call most often on your phone?"
     },
     {
         "id": "tc-071",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think social media algorithms should be optional so people choose chronological feeds?"
+        "level": "beginner",
+        "text": "Meet a friend in person or video call? Why?"
     },
     {
         "id": "tc-072",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How has remote-work and video-call technology changed friendships and families across borders?"
+        "level": "beginner",
+        "text": "How has the internet changed shopping in your hometown?"
     },
     {
         "id": "tc-073",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What piece of technology in healthcare, accessibility, or clean energy gives you the most hope?"
+        "level": "beginner",
+        "text": "What old photo on your phone makes you smile?"
     },
     {
         "id": "tc-074",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think we will ever stop using cash completely, and who gets left behind if we do?"
+        "level": "beginner",
+        "text": "From 1 to 10, how much do you trust AI today?"
     },
     {
         "id": "tc-075",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How can people protect their attention span in a world built to keep us scrolling?"
+        "level": "beginner",
+        "text": "Do video calls help you feel close to faraway family?"
     },
     {
         "id": "tc-076",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think digital convenience makes us less patient with slow, real-world processes?"
+        "level": "beginner",
+        "text": "What online video taught you something useful this year?"
     },
     {
         "id": "tc-077",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is an online privacy habit you think everyone should learn early?"
+        "level": "beginner",
+        "text": "What kind of robot could help older people at home?"
     },
     {
         "id": "tc-078",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you enjoy going completely offline in a cabin for a week, or feel anxious?"
+        "level": "beginner",
+        "text": "Do you put your phone away during family dinner?"
     },
     {
         "id": "tc-079",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think live translation earbuds will bring cultures closer or reduce motivation to learn languages?"
+        "level": "beginner",
+        "text": "Would you rather have fast internet or quiet green streets?"
     },
     {
         "id": "tc-080",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do we make sure new technologies benefit everyday workers rather than widening inequality?"
+        "level": "beginner",
+        "text": "Do schools in your country use tablets or mostly paper?"
     },
     {
         "id": "tc-081",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think driverless cars will make streets safer or feel too strange for humans to trust?"
+        "level": "beginner",
+        "text": "How do you feel when your phone breaks for two days?"
     },
     {
         "id": "tc-082",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is an invention from centuries ago—like the printing press or compass—that rivals modern tech?"
+        "level": "beginner",
+        "text": "What is the best gift technology gave your family?"
     },
     {
         "id": "tc-083",
         "category": "tech",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "How can parents and schools help kids build a healthy relationship with screens?"
+        "level": "beginner",
+        "text": "From 1 to 10, how happy are you with online life?"
     },
     {
         "id": "tc-084",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think physical books and vinyl records survived digital tech because humans miss touch?"
+        "level": "intermediate",
+        "text": "Do smartphones bring friends closer together or make meals quieter than before?"
     },
     {
         "id": "tc-085",
         "category": "tech",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What does 'good, respectful technology' look like to you?"
+        "text": "If AI could translate every language right away, where would you travel first?"
     },
     {
         "id": "tc-086",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How has instant messaging changed what we expect from friends' response times?"
+        "level": "intermediate",
+        "text": "What simple safety tip about the internet would you teach a young child?"
     },
     {
         "id": "tc-087",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think virtual reality will ever feel like real presence, or always stay a novelty?"
+        "level": "intermediate",
+        "text": "How did online classes or video calls change life in your country recently?"
     },
     {
         "id": "tc-088",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a job or human skill that you believe technology will never truly replace?"
+        "level": "intermediate",
+        "text": "How do you check whether a photo or story online is truly real?"
     },
     {
         "id": "tc-089",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you balance sharing life online with keeping precious moments private?"
+        "level": "intermediate",
+        "text": "Do you prefer keeping family photos in printed albums or saved safely online?"
     },
     {
         "id": "tc-090",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think open-source software proves strangers can build amazing things together kindly?"
+        "level": "intermediate",
+        "text": "Would you rather learn a skill from a human teacher or smart computer?"
     },
     {
         "id": "tc-091",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What tech breakthrough do you think historians will say defined this decade?"
+        "level": "intermediate",
+        "text": "What everyday problem in your city do you wish a smart invention fixed?"
     },
     {
         "id": "tc-092",
         "category": "tech",
         "mood": "deep",
         "level": "intermediate",
-        "text": "How does constant GPS navigation change our mental map of our own cities?"
+        "text": "From 1 to 10, how well do you balance screen time and outdoor time?"
     },
     {
         "id": "tc-093",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think coding and digital ethics should be taught together in schools?"
+        "level": "intermediate",
+        "text": "If your whole town lost power for one weekend, what would people do together?"
     },
     {
         "id": "tc-094",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a piece of technology that promised to save us time, yet somehow made us busier?"
+        "level": "intermediate",
+        "text": "What is the kindest message or comment a stranger ever wrote to you online?"
     },
     {
         "id": "tc-095",
         "category": "tech",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How can cities use technology—like smart grids or transit—without turning into surveillance zones?"
+        "level": "intermediate",
+        "text": "How did you learn to use a computer, and who helped you start?"
     },
     {
         "id": "tc-096",
         "category": "tech",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "Do you think people are more honest or harsher behind screens than face-to-face?"
+        "level": "advanced",
+        "text": "In twenty years, what simple thing about home life do you hope never disappears?"
     },
     {
         "id": "tc-097",
         "category": "tech",
         "mood": "deep",
         "level": "advanced",
-        "text": "If you could ask a tech pioneer from any era one question, who and what would you ask?"
+        "text": "Do you think people can stay close friends if they only ever meet online?"
     },
     {
         "id": "tc-098",
         "category": "tech",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What happens to human memory when every photo and answer is instantly searchable?"
+        "level": "advanced",
+        "text": "What kind of free online learning tool would help most people in your country?"
     },
     {
         "id": "tc-099",
         "category": "tech",
         "mood": "deep",
         "level": "advanced",
-        "text": "How do you decide when a new tool is genuinely improving your life versus just adding noise?"
+        "text": "Would you rather live in a smart home or control everything by hand yourself?"
     },
     {
         "id": "tc-100",
         "category": "tech",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What kind of future technology would genuinely make the world kinder?"
+        "level": "advanced",
+        "text": "When helping someone who struggles with phones, what makes them feel relaxed and safe?"
     },
     {
         "id": "bk-001",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a book that made you laugh out loud in a quiet room or on public transit?"
+        "level": "beginner",
+        "text": "Funny comic books or exciting adventure stories? Why?"
     },
     {
         "id": "bk-002",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could steal one fictional item from any book—like an invisibility cloak or magic map—what?"
+        "level": "beginner",
+        "text": "Would you rather live inside a fairy tale or space story?"
     },
     {
         "id": "bk-003",
         "category": "books",
         "mood": "fun",
         "level": "beginner",
-        "text": "Have you ever judged a book completely by its cover and actually been right?"
+        "text": "From 1 to 10, how often do you judge a book cover?"
     },
     {
         "id": "bk-004",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a children's book or comic strip you still think is hilarious as an adult?"
+        "level": "beginner",
+        "text": "Do you smell new books inside a bookshop?"
     },
     {
         "id": "bk-005",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could invite three fictional book characters to a chaotic dinner party, who gets invited?"
+        "level": "beginner",
+        "text": "Who is your favorite cartoon or comic book hero?"
     },
     {
         "id": "bk-006",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Do you organize your bookshelf neatly, by color, or in chaotic 'wherever it fits' stacks?"
+        "level": "beginner",
+        "text": "Would you rather read one huge book or ten tiny ones?"
     },
     {
         "id": "bk-007",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a bookmark you used recently that was definitely not a bookmark—like a receipt or sock?"
+        "level": "beginner",
+        "text": "What happens when you fall asleep holding a book?"
     },
     {
         "id": "bk-008",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Have you ever stayed up until 3 a.m. saying 'just one more chapter' five times in a row?"
+        "level": "beginner",
+        "text": "Short funny stories or long mystery novels? Why?"
     },
     {
         "id": "bk-009",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If your life right now had a dramatic book title, what would it be called?"
+        "level": "beginner",
+        "text": "Do you ever buy books and never open them?"
     },
     {
         "id": "bk-010",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a fantasy creature or magical pet from a book you would adopt immediately?"
+        "level": "beginner",
+        "text": "From 1 to 10, how big is your unread book pile?"
     },
     {
         "id": "bk-011",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Do you ever peek at the very last sentence of a book first, or is that a crime?"
+        "level": "beginner",
+        "text": "What cute thing do you use as a bookmark?"
     },
     {
         "id": "bk-012",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a funny scene from a book you still quote to friends?"
+        "level": "beginner",
+        "text": "Do you ever peek at the last page of a story?"
     },
     {
         "id": "bk-013",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could trap a friend inside any book world for 24 hours as a prank, which world?"
+        "level": "beginner",
+        "text": "What funny story from childhood do you still love?"
     },
     {
         "id": "bk-014",
         "category": "books",
         "mood": "fun",
-        "level": "advanced",
-        "text": "Have you ever bought a book purely because the title sounded ridiculously intriguing?"
+        "level": "beginner",
+        "text": "Which famous comic book is huge in your country?"
     },
     {
         "id": "bk-015",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a fictional villain in a book who had terrible plans but great style?"
+        "level": "beginner",
+        "text": "Would you rather write a funny book or draw a comic?"
     },
     {
         "id": "bk-016",
         "category": "books",
         "mood": "fun",
         "level": "beginner",
-        "text": "If you opened a tiny quirky bookstore, what would you name it?"
+        "text": "Do you fold page corners or use a real bookmark?"
     },
     {
         "id": "bk-017",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Do you collect way more unread books than you could ever finish in a year?"
+        "level": "beginner",
+        "text": "What movie made you want to read the book?"
     },
     {
         "id": "bk-018",
         "category": "books",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a comic book, manga, or graphic novel that hooked you on page one?"
+        "text": "Would you rather swap lives with a magic wizard or a clever detective?"
     },
     {
         "id": "bk-019",
         "category": "books",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Have you ever watched the movie adaptation of a book and yelled 'that is NOT what happened!'?"
+        "text": "Have you ever laughed out loud while reading a book on a quiet bus?"
     },
     {
         "id": "bk-020",
         "category": "books",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you wrote a comedy cookbook or absurd survival guide, what is chapter one?"
+        "text": "Which animal in a children's story would make the funniest roommate for you?"
     },
     {
         "id": "bk-021",
         "category": "books",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a plot twist in a mystery novel that fooled you completely?"
+        "text": "If you forgot your bookmark at home, what strange object would you use instead?"
     },
     {
         "id": "bk-022",
         "category": "books",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Do you secretly sniff brand-new books or old used books?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how often do you walk into a bookstore just to look?"
     },
     {
         "id": "bk-023",
         "category": "books",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a funny note, doodle, or old postcard you found inside a secondhand book?"
+        "text": "Do you like guessing who did it before the end of a mystery story?"
     },
     {
         "id": "bk-024",
         "category": "books",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could give your pet or friend a classic novel title as their nickname, which book?"
+        "text": "What popular children's book or comic from your country should every visitor read?"
     },
     {
         "id": "bk-025",
         "category": "books",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a book series where you finished the last page and immediately felt lost?"
+        "text": "Would you rather own a bookstore with a cafe or a cozy treehouse library?"
     },
     {
         "id": "bk-026",
         "category": "books",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Have you ever read a book in public while trying not to grin like a fool?"
+        "text": "If someone turned your week into a comic strip, what would be the title?"
     },
     {
         "id": "bk-027",
         "category": "books",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If every book came with a matching snack suggestion on the back cover, what pairs with mystery novels?"
+        "text": "Do you prefer reading books full of pictures or imagining every face by yourself?"
     },
     {
         "id": "bk-028",
         "category": "books",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a book character you disagreed with every single page, yet loved watching?"
+        "text": "Have you ever stayed up way too late because one more chapter turned into ten?"
     },
     {
         "id": "bk-029",
         "category": "books",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could erase one terrible ending from a book and rewrite it yourself, which book?"
+        "text": "What is the funniest gift book or joke book you ever gave a friend?"
     },
     {
         "id": "bk-030",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Do you fold page corners or treat every paper page like a museum artifact?"
+        "level": "advanced",
+        "text": "If you could invite one book character over for dinner, who would you pick?"
     },
     {
         "id": "bk-031",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a riddle, pun, or clever line from a book that lives rent-free in your head?"
+        "level": "advanced",
+        "text": "Have you ever read a book after seeing the movie and been surprised by it?"
     },
     {
         "id": "bk-032",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you had to survive in a library overnight, which section are you sleeping in?"
+        "level": "advanced",
+        "text": "Would you rather meet the writer of your favorite story or visit the town inside it?"
     },
     {
         "id": "bk-033",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a wildly specific non-fiction book—like the history of salt or maps—that surprised you?"
+        "level": "advanced",
+        "text": "How would you tell your favorite book's whole story in just ten short seconds?"
     },
     {
         "id": "bk-034",
         "category": "books",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could make any author write one more funny spin-off about a side character, who?"
+        "level": "advanced",
+        "text": "What kind of playful surprise makes a light comic or adventure novel hard to put down?"
     },
     {
         "id": "bk-035",
         "category": "books",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a book you finished recently—or years ago—that you still think about fondly?"
+        "level": "beginner",
+        "text": "Paper books or reading on your phone? Why?"
     },
     {
         "id": "bk-036",
         "category": "books",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer paper books, e-readers, or listening to audiobooks?"
+        "text": "Where is your favorite quiet place to read?"
     },
     {
         "id": "bk-037",
         "category": "books",
         "mood": "chill",
         "level": "beginner",
-        "text": "What was the first book that made you fall in love with reading?"
+        "text": "Do you like reading before you go to sleep?"
     },
     {
         "id": "bk-038",
         "category": "books",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Do you prefer fiction novels or non-fiction like history, science, and memoirs?"
+        "level": "beginner",
+        "text": "What drink tastes best while reading a good book?"
     },
     {
         "id": "bk-039",
         "category": "books",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a cozy childhood story or fairy tale you remember reading over and over?"
+        "level": "beginner",
+        "text": "Library or cozy bookshop? Which do you like more?"
     },
     {
         "id": "bk-040",
         "category": "books",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Have you ever visited a bookstore or library so peaceful you could have stayed all day?"
+        "level": "beginner",
+        "text": "How many pages do you usually read at once?"
     },
     {
         "id": "bk-041",
         "category": "books",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer reading one book at a time or switching between two or three?"
+        "text": "Do you enjoy listening to audio books while walking?"
     },
     {
         "id": "bk-042",
         "category": "books",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a book set in a specific city that made you feel like you walked its streets?"
+        "level": "beginner",
+        "text": "From 1 to 10, how much do you like libraries?"
     },
     {
         "id": "bk-043",
         "category": "books",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer reading in the morning with coffee, on transit, or right before sleep?"
+        "text": "What kind of story helps you relax after school?"
     },
     {
         "id": "bk-044",
         "category": "books",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a cozy mystery or lighthearted story you pick up when you need a break?"
+        "level": "beginner",
+        "text": "Are public libraries easy to find in your city?"
     },
     {
         "id": "bk-045",
         "category": "books",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Do you enjoy buying books to keep on a home shelf or borrowing from the library?"
+        "level": "beginner",
+        "text": "Do you read magazines, newspapers, or books more often?"
     },
     {
         "id": "bk-046",
         "category": "books",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a short-story collection or essay book you enjoyed dipping into slowly?"
+        "level": "beginner",
+        "text": "Morning reading or rainy Sunday afternoon reading? Which one?"
     },
     {
         "id": "bk-047",
         "category": "books",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer big thick hardcovers or lightweight paperbacks you can toss in a bag?"
+        "text": "What was the last book or story you finished?"
     },
     {
         "id": "bk-048",
         "category": "books",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a travel book or adventure memoir that gave you wanderlust?"
+        "text": "Do you like reading on the bus or train?"
     },
     {
         "id": "bk-049",
         "category": "books",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Do you enjoy reading outside on a sunny park bench or curled up indoors during rain?"
+        "level": "beginner",
+        "text": "From 1 to 10, how fast do you read English?"
     },
     {
         "id": "bk-050",
         "category": "books",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a book you picked up by pure chance and ended up loving?"
+        "level": "beginner",
+        "text": "What simple English book would you like to try?"
     },
     {
         "id": "bk-051",
         "category": "books",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy listening to an author narrate their own audiobook?"
+        "text": "Did you have a small library at your school?"
     },
     {
         "id": "bk-052",
         "category": "books",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a quiet, comforting book you would recommend to someone feeling stressed?"
+        "text": "Do you prefer borrowing books from friends or buying your own copy to keep?"
     },
     {
         "id": "bk-053",
         "category": "books",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you like books with maps printed on the inside cover?"
+        "level": "intermediate",
+        "text": "What time of day feels easiest for you to sit still and read quietly?"
     },
     {
         "id": "bk-054",
         "category": "books",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a bookshop—local or famous—that you would love to browse?"
+        "level": "intermediate",
+        "text": "Do you like writing notes or drawing tiny stars under lines in your books?"
     },
     {
         "id": "bk-055",
         "category": "books",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer fast-paced plots or slow, atmospheric descriptions?"
+        "level": "intermediate",
+        "text": "Is there a famous street or neighborhood full of bookshops in your home country?"
     },
     {
         "id": "bk-056",
         "category": "books",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a favorite library memory from when you were young?"
+        "level": "intermediate",
+        "text": "What was your favorite book corner or reading spot when you were a child?"
     },
     {
         "id": "bk-057",
         "category": "books",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy reading translated novels from different parts of the world?"
+        "level": "intermediate",
+        "text": "Do you like having soft rain sounds or total quiet while you are reading?"
     },
     {
         "id": "bk-058",
         "category": "books",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a book about nature, animals, or the ocean that stayed with you?"
+        "text": "From 1 to 10, how nice is reading outside on sunny park grass?"
     },
     {
         "id": "bk-059",
         "category": "books",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer reading in total silence or with soft rain or instrumental music?"
+        "level": "intermediate",
+        "text": "Do you prefer fiction stories made up for fun or true books about real people?"
     },
     {
         "id": "bk-060",
         "category": "books",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a book you discovered through a friend's shelf or recommendation?"
+        "text": "How do you usually pick your next book when you finish a good one?"
     },
     {
         "id": "bk-061",
         "category": "books",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you like sharing book clubs and discussions, or keeping reading a quiet solo ritual?"
+        "level": "intermediate",
+        "text": "Would you rather read one chapter every night or finish a book on Sunday?"
     },
     {
         "id": "bk-062",
         "category": "books",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a book from your own country that makes a great introduction for international readers?"
+        "text": "What kind of cozy dream home bookshelf would you build if you had space?"
     },
     {
         "id": "bk-063",
         "category": "books",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Do you track the books you read each year or just read at your own pace?"
+        "level": "advanced",
+        "text": "How does reading a book in English feel different from reading in your first language?"
     },
     {
         "id": "bk-064",
         "category": "books",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a book that makes a wonderful gift for almost anyone?"
+        "level": "advanced",
+        "text": "When you start a book and stop liking it, do you quit or finish anyway?"
     },
     {
         "id": "bk-065",
         "category": "books",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Have you ever traded books at a little neighborhood street-library box?"
+        "level": "advanced",
+        "text": "Do you think local libraries are still important places for neighbors to meet and rest?"
     },
     {
         "id": "bk-066",
         "category": "books",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a book you are reading right now or excited to start next?"
+        "level": "advanced",
+        "text": "Would you enjoy joining a small friendly book club that meets once every month?"
     },
     {
         "id": "bk-067",
         "category": "books",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "If you could save three books from your shelf, which three come with you?"
+        "level": "advanced",
+        "text": "How do people in your country usually find calm reading time during busy work weeks?"
     },
     {
         "id": "bk-068",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a book that genuinely changed how you look at life, people, or an everyday topic?"
+        "level": "beginner",
+        "text": "What book taught you a kind lesson about life?"
     },
     {
         "id": "bk-069",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a quote from a book that you wrote down and still return to?"
+        "level": "beginner",
+        "text": "Who read bedtime stories to you as a child?"
     },
     {
         "id": "bk-070",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever read a book that helped you through a lonely or difficult chapter?"
+        "level": "beginner",
+        "text": "Do you like happy endings or surprise endings more?"
     },
     {
         "id": "bk-071",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a fictional character who felt so real you wondered what happened to them after the end?"
+        "level": "beginner",
+        "text": "What book do you want to read again someday?"
     },
     {
         "id": "bk-072",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever read a full book in a second language, and what did finishing it mean to you?"
+        "level": "beginner",
+        "text": "Which old folk story is famous in your country?"
     },
     {
         "id": "bk-073",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a book that taught you deep empathy for someone whose life looks nothing like yours?"
+        "level": "beginner",
+        "text": "Can one good book cheer you up on hard days?"
     },
     {
         "id": "bk-074",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a classic novel you avoided for years, then found surprisingly honest once you read it?"
+        "level": "beginner",
+        "text": "What do you prefer to learn from books today?"
     },
     {
         "id": "bk-075",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever read a book twice at different ages and felt like it became a completely different book?"
+        "level": "beginner",
+        "text": "From 1 to 10, how much do books help you?"
     },
     {
         "id": "bk-076",
         "category": "books",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a biography or memoir whose honesty surprised or inspired you?"
+        "level": "beginner",
+        "text": "Would you rather write a love story or life story?"
     },
     {
         "id": "bk-077",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think stories teach us truths about human nature that facts alone cannot?"
+        "level": "beginner",
+        "text": "What book would you gift to your best friend?"
     },
     {
         "id": "bk-078",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a book that challenged an assumption you held for years?"
+        "level": "beginner",
+        "text": "Do you share good quotes with friends and family?"
     },
     {
         "id": "bk-079",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you could sit down for tea with any author—living or historical—what would you ask?"
+        "level": "beginner",
+        "text": "True life story or magical dream world? Why?"
     },
     {
         "id": "bk-080",
         "category": "books",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a book whose ending felt bittersweet, true, and impossible to shake?"
+        "level": "beginner",
+        "text": "Have you ever cried happy tears from a story?"
     },
     {
         "id": "bk-081",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think physical books will always carry a kind of permanence screens cannot match?"
+        "level": "beginner",
+        "text": "What famous writer comes from your country or city?"
     },
     {
         "id": "bk-082",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a poem, fable, or short book under 150 pages that changed how you think?"
+        "level": "beginner",
+        "text": "From 1 to 10, how important is reading for kids?"
     },
     {
         "id": "bk-083",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever given a book to a friend because you felt it said something you could not?"
+        "level": "beginner",
+        "text": "What story from school do you still remember clearly?"
     },
     {
         "id": "bk-084",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a book about history that made an entire era feel human instead of like dry dates?"
+        "level": "intermediate",
+        "text": "What old tale from your country teaches children to be brave and kind?"
     },
     {
         "id": "bk-085",
         "category": "books",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Do you prefer stories with hopeful endings or realistic, unresolved endings?"
+        "text": "If you wrote a short book about your life so far, what would it teach?"
     },
     {
         "id": "bk-086",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a self-reflection or philosophy book that gave you one practical habit you kept?"
+        "level": "intermediate",
+        "text": "Which book helped you understand a friend, parent, or new country a little better?"
     },
     {
         "id": "bk-087",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How does reading slowly in a world of 15-second clips change how your mind works?"
+        "level": "intermediate",
+        "text": "Do you think reading stories makes people gentler listeners when talking with others?"
     },
     {
         "id": "bk-088",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a book where the setting—a house, an island, a city—felt like a living character?"
+        "level": "intermediate",
+        "text": "What simple skill from a how-to book helped you in your real daily life?"
     },
     {
         "id": "bk-089",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever read a book while visiting the exact city or landscape where it takes place?"
+        "level": "intermediate",
+        "text": "Would you rather remember every fact you read or feel every story deeply?"
     },
     {
         "id": "bk-090",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think banning or censoring books ever works, or does curiosity always win?"
+        "level": "intermediate",
+        "text": "Who was the first person who gave you a book you truly treasured?"
     },
     {
         "id": "bk-091",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a book you read in school that you want to revisit with adult eyes?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how much do stories shape our dreams for the future?"
     },
     {
         "id": "bk-092",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you wrote one book in your lifetime, what story or message would you want to leave?"
+        "level": "intermediate",
+        "text": "Do you think reading printed books with children creates warmer memories than using screens?"
     },
     {
         "id": "bk-093",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a science or psychology book that explained human behavior in an eye-opening way?"
+        "level": "intermediate",
+        "text": "What happens in your mind when you read a really warm and hopeful chapter?"
     },
     {
         "id": "bk-094",
         "category": "books",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think people can understand another culture deeply just by reading its literature?"
+        "level": "intermediate",
+        "text": "Is there one small sentence from a book that stayed in your heart forever?"
     },
     {
         "id": "bk-095",
         "category": "books",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is a book that made you cry when you least expected it?"
+        "text": "Which book or topic do you dream about reading once you have more free time?"
     },
     {
         "id": "bk-096",
         "category": "books",
         "mood": "deep",
         "level": "advanced",
-        "text": "Why do you think humans have told myths and stories around fires and pages for thousands of years?"
+        "text": "Why do you think people from different countries still love the exact same fairy tales?"
     },
     {
         "id": "bk-097",
         "category": "books",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is a lesson from a childhood story that turns out to be even truer for adults?"
+        "text": "What is one book from your home culture you hope the whole world gets to read?"
     },
     {
         "id": "bk-098",
         "category": "books",
         "mood": "deep",
         "level": "advanced",
-        "text": "Do you finish books out of loyalty even when they are not working, or let them go?"
+        "text": "If you could keep only three books on your shelf forever, what kinds would you choose?"
     },
     {
         "id": "bk-099",
         "category": "books",
         "mood": "deep",
         "level": "advanced",
-        "text": "What makes a sentence or paragraph feel unforgettable years after closing the cover?"
+        "text": "What do you think young people learn from telling stories aloud that videos cannot give?"
     },
     {
         "id": "bk-100",
         "category": "books",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is one book you believe everyone in this room would gain something from reading?"
+        "text": "When you finish a truly moving book, how do you like to carry its message forward?"
     },
     {
         "id": "wk-001",
         "category": "career",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What did you want to be when you were eight years old, and how wild was that plan?"
+        "level": "beginner",
+        "text": "Would you rather be a baker or an airplane pilot?"
     },
     {
         "id": "wk-002",
         "category": "career",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is the funniest or most awkward moment you survived on a video call or in class?"
+        "level": "beginner",
+        "text": "What fun job did you want when you were eight?"
     },
     {
         "id": "wk-003",
         "category": "career",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could shadow ANY random job for one day—zookeeper, chocolate taster, astronaut—which one?"
+        "level": "beginner",
+        "text": "Morning shift or night shift? Which fits you better?"
     },
     {
         "id": "wk-004",
         "category": "career",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a tiny workplace perk—like free endless snacks or office dogs—that would win your loyalty instantly?"
+        "level": "beginner",
+        "text": "From 1 to 10, how neat is your desk today?"
     },
     {
         "id": "wk-005",
         "category": "career",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If your daily job or studies had a funny movie title, what is it called?"
+        "level": "beginner",
+        "text": "What snack keeps you awake while studying English?"
     },
     {
         "id": "wk-006",
         "category": "career",
         "mood": "fun",
         "level": "beginner",
-        "text": "What is the weirdest part-time job or odd gig you or a friend ever worked?"
+        "text": "Do you doodle small pictures in your notebook during class?"
     },
     {
         "id": "wk-007",
         "category": "career",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could permanently ban one corporate buzzword or meeting phrase, which word dies today?"
+        "level": "beginner",
+        "text": "What happens when you forget to mute yourself on a call?"
     },
     {
         "id": "wk-008",
         "category": "career",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a tiny desk toy, mug, or sticky-note doodle that keeps you sane?"
+        "level": "beginner",
+        "text": "Work in pajamas or wear fancy suits? Which one?"
     },
     {
         "id": "wk-009",
         "category": "career",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you got paid $100 an hour to do one weirdly specific harmless task, what would you pick?"
+        "level": "beginner",
+        "text": "Would you rather test ice cream or test video games?"
     },
     {
         "id": "wk-010",
         "category": "career",
         "mood": "fun",
         "level": "beginner",
-        "text": "Have you ever accidentally hit 'Reply All' or sent a message to the wrong chat?"
+        "text": "What was the funniest rule at your old school?"
     },
     {
         "id": "wk-011",
         "category": "career",
         "mood": "fun",
         "level": "beginner",
-        "text": "What is a meeting that definitely could have been a two-sentence email?"
+        "text": "From 1 to 10, how sleepy are you on Mondays?"
     },
     {
         "id": "wk-012",
         "category": "career",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you had to give a 5-minute presentation right now on a topic you know nothing about, how do you bluff?"
+        "level": "beginner",
+        "text": "What is your favorite fun word in English so far?"
     },
     {
         "id": "wk-013",
         "category": "career",
         "mood": "fun",
         "level": "beginner",
-        "text": "What is the funniest excuse someone gave for being late to work or school?"
+        "text": "Do you ever make funny mistakes when speaking English?"
     },
     {
         "id": "wk-014",
         "category": "career",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If Monday mornings came with a mandatory free pastry delivery, how much happier is the world?"
+        "level": "beginner",
+        "text": "Which holiday break from school do kids love most?"
     },
     {
         "id": "wk-015",
         "category": "career",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a job from a movie that looks super glamorous until you think about the paperwork?"
+        "level": "beginner",
+        "text": "Small cozy cafe or giant bright office building? Why?"
     },
     {
         "id": "wk-016",
         "category": "career",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Have you ever dressed professionally from the waist up for a video call while wearing sweatpants?"
+        "level": "beginner",
+        "text": "What do you do during a boring five-minute meeting?"
     },
     {
         "id": "wk-017",
         "category": "career",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could automate one annoying task at work or school with a magic button, which task?"
+        "level": "beginner",
+        "text": "Would you rather skip exams forever or skip homework forever?"
     },
     {
         "id": "wk-018",
         "category": "career",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is the best lunch-break story or office potluck moment you remember?"
+        "level": "intermediate",
+        "text": "Have you ever waved back at a teacher who was waving behind you?"
     },
     {
         "id": "wk-019",
         "category": "career",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If your computer could sigh out loud every time you opened 40 tabs, how tired would it sound?"
+        "text": "If you could open a cute little shop on your street, what would you sell?"
     },
     {
         "id": "wk-020",
         "category": "career",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a funny skill you put on a resume—or wish you could—like 'elite snack finder'?"
+        "text": "Would you rather work four long days or five short sunny days every week?"
     },
     {
         "id": "wk-021",
         "category": "career",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you swapped jobs with your boss or teacher for just one afternoon, what is your first rule?"
+        "text": "What silly nickname did your classmates give a teacher or subject at school?"
     },
     {
         "id": "wk-022",
         "category": "career",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a fictional workplace from TV—like a cozy bakery or chaotic office—you would join?"
+        "text": "From 1 to 10, how loud is lunchtime at work or school back home?"
     },
     {
         "id": "wk-023",
         "category": "career",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Have you ever tried to look super busy when someone walked past your desk?"
+        "level": "intermediate",
+        "text": "Have you ever studied the wrong page the night before a big class quiz?"
     },
     {
         "id": "wk-024",
         "category": "career",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If every Friday afternoon ended at 2 p.m. by law, what is your 2:05 p.m. plan?"
+        "text": "Would you rather work with cute dogs all day or travel to new hotels?"
     },
     {
         "id": "wk-025",
         "category": "career",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is the funniest misunderstanding with a client, customer, or classmate?"
+        "level": "intermediate",
+        "text": "What happens in your mind five minutes before a lunch break finally starts?"
     },
     {
         "id": "wk-026",
         "category": "career",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could add a slide or ping-pong table to your school or office, does productivity go up or down?"
+        "level": "intermediate",
+        "text": "Which funny English word sounds completely different from how it is spelled?"
     },
     {
         "id": "wk-027",
         "category": "career",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a bizarre job from 200 years ago—like human alarm clock—that cracks you up?"
+        "text": "Do you take lots of neat colored notes or scribble messily on scrap paper?"
     },
     {
         "id": "wk-028",
         "category": "career",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you won a tiny trophy for a weirdly specific office habit, what is written on it?"
+        "text": "What fun office snack or drink tradition do coworkers share in your country?"
     },
     {
         "id": "wk-029",
         "category": "career",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Do you hoard fancy pens and fresh notebooks you are almost afraid to write in?"
+        "text": "If you could swap jobs with a movie star for one day, what comes first?"
     },
     {
         "id": "wk-030",
         "category": "career",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is the strangest thing you have ever eaten at your desk?"
+        "level": "advanced",
+        "text": "If you won enough money to stop working, what fun job would you do anyway?"
     },
     {
         "id": "wk-031",
         "category": "career",
         "mood": "fun",
         "level": "advanced",
-        "text": "If you had to work from a treehouse, a train, or a quiet beach cafe for a week, which spot?"
+        "text": "What funny rule would you add right away if you became the school principal tomorrow?"
     },
     {
         "id": "wk-032",
         "category": "career",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a funny typo you caught right before hitting send—or right after?"
+        "level": "advanced",
+        "text": "Would you rather teach a classroom full of tiny kids or playful tired adults?"
     },
     {
         "id": "wk-033",
         "category": "career",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could take a 20-minute afternoon nap break without anyone judging, would you take it?"
+        "level": "advanced",
+        "text": "What happens during a video work call that secretly makes everyone smile at their desk?"
     },
     {
         "id": "wk-034",
         "category": "career",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is a job you think you would be hilariously terrible at?"
+        "level": "advanced",
+        "text": "Which cool skill that is not taught in school would make life way more fun?"
     },
     {
         "id": "wk-035",
         "category": "career",
         "mood": "chill",
         "level": "beginner",
-        "text": "What was your very first job—paid or volunteer—and what was it like?"
+        "text": "Work from home or go to an office? Why?"
     },
     {
         "id": "wk-036",
         "category": "career",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Do you prefer working independently in quiet or collaborating closely with a team?"
+        "level": "beginner",
+        "text": "What was your favorite subject when you were in school?"
     },
     {
         "id": "wk-037",
         "category": "career",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer remote work from home, an office with coworkers, or a hybrid mix?"
+        "text": "How do you usually practice speaking English each week?"
     },
     {
         "id": "wk-038",
         "category": "career",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a small habit that keeps you organized during a busy week?"
+        "text": "Study alone in silence or study with good friends?"
     },
     {
         "id": "wk-039",
         "category": "career",
         "mood": "chill",
         "level": "beginner",
-        "text": "How do you usually celebrate finishing a big project, deadline, or exam?"
+        "text": "Do you like drinking coffee or tea while working?"
     },
     {
         "id": "wk-040",
         "category": "career",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Do you prefer starting early in the morning or hitting your focus stride later in the day?"
+        "level": "beginner",
+        "text": "What time do most workplaces open in your country?"
     },
     {
         "id": "wk-041",
         "category": "career",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a workspace item—a good lamp, chair, mug, or plant—that makes your day nicer?"
+        "level": "beginner",
+        "text": "From 1 to 10, how hard is English pronunciation?"
     },
     {
         "id": "wk-042",
         "category": "career",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer keeping a paper planner, a digital task app, or simple sticky notes?"
+        "text": "Do you prefer listening to podcasts or watching lessons?"
     },
     {
         "id": "wk-043",
         "category": "career",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "How do you unplug and stop thinking about work or studies once the day ends?"
+        "level": "beginner",
+        "text": "What is one new English word you learned today?"
     },
     {
         "id": "wk-044",
         "category": "career",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy working in cafes or libraries sometimes for a change of scenery?"
+        "text": "Do students wear uniforms in schools in your country?"
     },
     {
         "id": "wk-045",
         "category": "career",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a small morning routine that sets up your workday smoothly?"
+        "text": "How long does it take you to reach work?"
     },
     {
         "id": "wk-046",
         "category": "career",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer tackling the hardest task first or warming up with two easy wins?"
+        "text": "What kind of pen or notebook do you love?"
     },
     {
         "id": "wk-047",
         "category": "career",
         "mood": "chill",
         "level": "beginner",
-        "text": "How do you recharge your brain during a mid-afternoon slump?"
+        "text": "Do you like taking short breaks while studying? Why?"
     },
     {
         "id": "wk-048",
         "category": "career",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer short focused sprints of work or long uninterrupted blocks?"
+        "text": "From 1 to 10, how calm is your typical morning?"
     },
     {
         "id": "wk-049",
         "category": "career",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What is a team ritual—like Friday coffee or shout-outs—that makes work pleasant?"
+        "level": "beginner",
+        "text": "What hobby skill would you love to learn next?"
     },
     {
         "id": "wk-050",
         "category": "career",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer communicating via quick messages, emails, or a two-minute call?"
+        "text": "Writing with a pen or typing on a keyboard?"
     },
     {
         "id": "wk-051",
         "category": "career",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a practical tip you use to stay calm before an interview, test, or presentation?"
+        "level": "beginner",
+        "text": "Did you enjoy school field trips as a kid?"
     },
     {
         "id": "wk-052",
         "category": "career",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy learning new software and tools, or sticking with simple reliable ones?"
+        "level": "intermediate",
+        "text": "What is your favorite quiet place to sit down and study on a weekend?"
     },
     {
         "id": "wk-053",
         "category": "career",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a subject or workshop you would love to take purely out of interest?"
+        "text": "Do you prefer learning by watching videos, reading steps, or trying things by hand?"
     },
     {
         "id": "wk-054",
         "category": "career",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer a steady, predictable schedule or every week bringing variety?"
+        "level": "intermediate",
+        "text": "How long is a normal lunch break for workers or students in your country?"
     },
     {
         "id": "wk-055",
         "category": "career",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is the best lunch-break routine you have ever had?"
+        "level": "intermediate",
+        "text": "What small daily study habit helped you improve your English the most so far?"
     },
     {
         "id": "wk-056",
         "category": "career",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you like listening to music while working, or do you need complete silence?"
+        "level": "intermediate",
+        "text": "Do you like listening to soft music without words while you read or study?"
     },
     {
         "id": "wk-057",
         "category": "career",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What is a hobby skill—like writing, organizing, or patience—that secretly helps your work?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how helpful are study to-do lists for finishing your daily tasks?"
     },
     {
         "id": "wk-058",
         "category": "career",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer dressing neatly to feel in work mode or wearing comfy casual clothes?"
+        "level": "intermediate",
+        "text": "What job did your parents or grandparents do when you were growing up?"
     },
     {
         "id": "wk-059",
         "category": "career",
         "mood": "chill",
-        "level": "beginner",
-        "text": "How do you keep your desk or desktop from turning into clutter?"
+        "level": "intermediate",
+        "text": "Would you rather have a short walk to work or a higher-paying job far away?"
     },
     {
         "id": "wk-060",
         "category": "career",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a book, talk, or podcast about work or learning you genuinely liked?"
+        "text": "What cozy lunch do people usually bring to work or school in your country?"
     },
     {
         "id": "wk-061",
         "category": "career",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer four longer workdays a week or five shorter days?"
+        "level": "intermediate",
+        "text": "Do you remember the very first money you ever earned from doing a small job?"
     },
     {
         "id": "wk-062",
         "category": "career",
         "mood": "chill",
         "level": "intermediate",
-        "text": "How do you decide what to tackle first when five tasks feel equally urgent?"
+        "text": "What easy tip would you give a friend who feels shy starting English chats?"
     },
     {
         "id": "wk-063",
         "category": "career",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a small act of kindness from a coworker or classmate you never forgot?"
+        "level": "advanced",
+        "text": "How do you decide what new habit or skill deserves your evening time after work?"
     },
     {
         "id": "wk-064",
         "category": "career",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy teaching or onboarding beginners when someone new joins?"
+        "level": "advanced",
+        "text": "When you work with teammates, what makes a normal day feel relaxed and smooth?"
     },
     {
         "id": "wk-065",
         "category": "career",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a certification, language test, or milestone you felt good about earning?"
+        "level": "advanced",
+        "text": "Would you rather stay great at one familiar job or try three different careers?"
     },
     {
         "id": "wk-066",
         "category": "career",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a realistic skill you want to practice over the next six months?"
+        "level": "advanced",
+        "text": "What simple thing about school days back in your country do you remember most warmly?"
     },
     {
         "id": "wk-067",
         "category": "career",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a small win from this week—big or tiny—that deserves credit?"
+        "level": "advanced",
+        "text": "How has learning English opened up small everyday joys like movies, music, or new friends?"
     },
     {
         "id": "wk-068",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What makes a manager, teacher, or leader someone people genuinely respect and trust?"
+        "level": "beginner",
+        "text": "Who was a kind teacher you will always remember?"
     },
     {
         "id": "wk-069",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If money were already taken care of, what kind of work or project would you still do?"
+        "level": "beginner",
+        "text": "What is one dream job you still hope for?"
     },
     {
         "id": "wk-070",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is the best piece of career or life advice anyone ever gave you?"
+        "level": "beginner",
+        "text": "Do you feel proud when you speak English well?"
     },
     {
         "id": "wk-071",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think passion creates mastery, or does getting really good at something create passion?"
+        "level": "beginner",
+        "text": "What skill do you hope to learn next year?"
     },
     {
         "id": "wk-072",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a mistake early in your studies or career that taught you an unforgettable lesson?"
+        "level": "beginner",
+        "text": "Kind boss or high pay? Which matters more?"
     },
     {
         "id": "wk-073",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever had a mentor who believed in you before you believed in yourself?"
+        "level": "beginner",
+        "text": "Why do you want to speak English better?"
     },
     {
         "id": "wk-074",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a job in society that deserves way more respect and fair pay than it receives?"
+        "level": "beginner",
+        "text": "From 1 to 10, how excited are you to learn new things?"
     },
     {
         "id": "wk-075",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever changed direction completely in your studies or career, and what gave you courage?"
+        "level": "beginner",
+        "text": "Which job helps people most in your hometown?"
     },
     {
         "id": "wk-076",
         "category": "career",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "How do you avoid burnout when a demanding season stretches on for months?"
+        "level": "beginner",
+        "text": "What made you feel happy on your first job?"
     },
     {
         "id": "wk-077",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How has speaking another language opened doors—or perspectives—in your work or learning?"
+        "level": "beginner",
+        "text": "Do you like helping new friends learn something?"
     },
     {
         "id": "wk-078",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What makes a workplace or classroom feel genuinely safe for people to share honest ideas?"
+        "level": "beginner",
+        "text": "Would you rather lead a team or help quietly?"
     },
     {
         "id": "wk-079",
         "category": "career",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "How do you handle imposter syndrome when stepping into something unfamiliar?"
+        "level": "beginner",
+        "text": "What good advice did your parents give about work?"
     },
     {
         "id": "wk-080",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a skill that feels rare today—like deep focus or calm listening—that matters hugely?"
+        "level": "beginner",
+        "text": "Is English an important skill in your country?"
     },
     {
         "id": "wk-081",
         "category": "career",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "How do you balance personal ambition with actually enjoying your life right now?"
+        "level": "beginner",
+        "text": "From 1 to 10, how confident are you speaking English?"
     },
     {
         "id": "wk-082",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is something in your field or industry that outsiders completely misunderstand?"
+        "level": "beginner",
+        "text": "What happens when you learn from a small mistake?"
     },
     {
         "id": "wk-083",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you take tough constructive feedback without letting it crush your confidence?"
+        "level": "beginner",
+        "text": "What kind of work makes you feel truly useful?"
     },
     {
         "id": "wk-084",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a project that failed or got canceled, yet taught you something priceless?"
+        "level": "intermediate",
+        "text": "What is one kind thing a coworker or classmate did that really helped you?"
     },
     {
         "id": "wk-085",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you make sure quieter voices in a meeting or classroom actually get heard?"
+        "level": "intermediate",
+        "text": "Do you think students in your country have too much homework or just enough?"
     },
     {
         "id": "wk-086",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is something you wish schools taught everyone before entering the working world?"
+        "level": "intermediate",
+        "text": "What keeps you trying when learning a new language feels slow or tiring?"
     },
     {
         "id": "wk-087",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think work-life balance is a daily boundary or something that shifts by season?"
+        "level": "intermediate",
+        "text": "If you could teach one useful class to teenagers, what would you choose?"
     },
     {
         "id": "wk-088",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a moment in your work or studies when helping someone else succeed felt amazing?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how good is the work-and-rest balance where you live today?"
     },
     {
         "id": "wk-089",
         "category": "career",
         "mood": "deep",
         "level": "intermediate",
-        "text": "How do you keep your curiosity alive when daily work starts feeling repetitive?"
+        "text": "What made you feel proudest about something you finished at school or work?"
     },
     {
         "id": "wk-090",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What does 'meaningful work' look like to you beyond a paycheck?"
+        "level": "intermediate",
+        "text": "Would you rather have lots of free time or build a big business someday?"
     },
     {
         "id": "wk-091",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you navigate working closely with someone whose style is the total opposite of yours?"
+        "level": "intermediate",
+        "text": "Who outside of school taught you a life lesson you still use every day?"
     },
     {
         "id": "wk-092",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think curiosity is the single most valuable career skill anyone can cultivate?"
+        "level": "intermediate",
+        "text": "What job do you respect the most even if people forget to say thank you?"
     },
     {
         "id": "wk-093",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you keep learning and growing once you are no longer in formal school?"
+        "level": "intermediate",
+        "text": "Do you think making mistakes aloud is actually the fastest way to learn English?"
     },
     {
         "id": "wk-094",
         "category": "career",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a tough decision you made between safety and growth, and what did it teach you?"
+        "level": "intermediate",
+        "text": "What small goal would make you smile warmly at the end of this year?"
     },
     {
         "id": "wk-095",
         "category": "career",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Do you think taking real, unplugged vacations makes people better at their work?"
+        "text": "How do you cheer yourself up when a busy work day does not go right?"
     },
     {
         "id": "wk-096",
         "category": "career",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is one piece of honest advice you would give someone just starting out in your path?"
+        "text": "What qualities turn a regular teacher into someone students remember kindly for thirty years?"
     },
     {
         "id": "wk-097",
         "category": "career",
         "mood": "deep",
         "level": "advanced",
-        "text": "How has your definition of a 'successful career' changed over the last five years?"
+        "text": "If you could give one warm piece of advice to your teenage self, what is it?"
     },
     {
         "id": "wk-098",
         "category": "career",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is a company, studio, or organization whose values and mission you genuinely admire?"
+        "text": "How can a workplace make shy new workers feel welcome during their very first week?"
     },
     {
         "id": "wk-099",
         "category": "career",
         "mood": "deep",
         "level": "advanced",
-        "text": "If you could take a paid three-month sabbatical to study anything, what would you dive into?"
+        "text": "Do you think people can keep learning brand-new skills happily at any age in life?"
     },
     {
         "id": "wk-100",
         "category": "career",
         "mood": "deep",
         "level": "advanced",
-        "text": "What kind of work makes you feel like your time on Earth genuinely mattered?"
+        "text": "What kind of everyday work makes you feel like you helped someone else's day?"
     },
     {
         "id": "md-001",
         "category": "mindset",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a silly pep talk or hype phrase you say to yourself in the mirror before something big?"
+        "level": "beginner",
+        "text": "Dance to loud music or sing in the shower?"
     },
     {
         "id": "md-002",
         "category": "mindset",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If your overthinking brain were a cartoon character, what would it look like?"
+        "level": "beginner",
+        "text": "What small thing makes you laugh almost every day?"
     },
     {
         "id": "md-003",
         "category": "mindset",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a weird little reward—like fancy ice cream or a new pen—you bribe yourself with to finish chores?"
+        "level": "beginner",
+        "text": "Would you rather have more energy or more sleep?"
     },
     {
         "id": "md-004",
         "category": "mindset",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could press a magic 'mute' button on one annoying worry for a week, which worry?"
+        "level": "beginner",
+        "text": "From 1 to 10, how happy are you right now?"
     },
     {
         "id": "md-005",
         "category": "mindset",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a funny bad habit you have—like hitting snooze four times—that you have made peace with?"
+        "level": "beginner",
+        "text": "Do you ever smile at dogs walking on the street?"
     },
     {
         "id": "md-006",
         "category": "mindset",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If your inner critic had a goofy squeaky voice, would it be easier to ignore?"
+        "level": "beginner",
+        "text": "What fun treat cheers you up in five minutes?"
     },
     {
         "id": "md-007",
         "category": "mindset",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a tiny irrational superstition—like knocking on wood or avoiding cracks—you still catch yourself doing?"
+        "level": "beginner",
+        "text": "Sunny beach day or cool rainy movie day? Why?"
     },
     {
         "id": "md-008",
         "category": "mindset",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could bottle one feeling—like Friday at 5 p.m.—and sell it in a jar, what is the label?"
+        "level": "beginner",
+        "text": "What happens when you wake up ten minutes late?"
     },
     {
         "id": "md-009",
         "category": "mindset",
         "mood": "fun",
         "level": "beginner",
-        "text": "What is the funniest way you have ever procrastinated when avoiding a serious task?"
+        "text": "Are you a happy morning person or night owl?"
     },
     {
         "id": "md-010",
         "category": "mindset",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If your mood had a battery percentage right now, what percent are you at?"
+        "level": "beginner",
+        "text": "What silly song always puts you in a good mood?"
     },
     {
         "id": "md-011",
         "category": "mindset",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a childish, playful thing—like swinging on swings or jumping in puddles—you still enjoy?"
+        "level": "beginner",
+        "text": "From 1 to 10, how easy is it to make you smile?"
     },
     {
         "id": "md-012",
         "category": "mindset",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could swap brains with a carefree golden retriever for just 30 minutes, what do you do?"
+        "level": "beginner",
+        "text": "Would you rather stay forever curious or always calm?"
     },
     {
         "id": "md-013",
         "category": "mindset",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a silly rule you made up for yourself—like 'no checking work email in pajamas'?"
+        "level": "beginner",
+        "text": "Do you talk to yourself when looking for your keys?"
     },
     {
         "id": "md-014",
         "category": "mindset",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Have you ever given yourself a dramatic slow clap after finally doing one tiny overdue errand?"
+        "level": "beginner",
+        "text": "What funny family saying makes people laugh back home?"
     },
     {
         "id": "md-015",
         "category": "mindset",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a funny piece of 'terrible advice' that somehow worked out for you?"
+        "level": "beginner",
+        "text": "What simple game made you happiest as a young kid?"
     },
     {
         "id": "md-016",
         "category": "mindset",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If your brain had a 'clear cache' button like a browser, when would you mash it?"
+        "level": "beginner",
+        "text": "How do you celebrate finishing a small daily goal?"
     },
     {
         "id": "md-017",
         "category": "mindset",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a song that instantly turns your grumpy mood around in ten seconds?"
+        "level": "beginner",
+        "text": "What fun weekend wish do you have for next month?"
     },
     {
         "id": "md-018",
         "category": "mindset",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you had to write a hilarious disclaimer on your forehead on Monday mornings, what does it say?"
+        "text": "Would you rather have an extra hour of weekend or always find green lights?"
     },
     {
         "id": "md-019",
         "category": "mindset",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a weird comfort activity—like reorganizing a drawer or watching power-washing videos—that calms you?"
+        "level": "intermediate",
+        "text": "What happens when you try to stay serious while your best friend is laughing?"
     },
     {
         "id": "md-020",
         "category": "mindset",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If stress burned calories, how rich in fitness would you be right now?"
+        "text": "From 1 to 10, how good are you at saying yes to fun last-minute plans?"
     },
     {
         "id": "md-021",
         "category": "mindset",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is a tiny victory today that deserves a marching band?"
+        "level": "intermediate",
+        "text": "What small win made you do a little happy dance inside your head lately?"
     },
     {
         "id": "md-022",
         "category": "mindset",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Do you talk out loud to yourself when figuring out a tricky problem?"
+        "text": "Do you like trying funny new hobbies even if you are terrible at first?"
     },
     {
         "id": "md-023",
         "category": "mindset",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could send a friendly high-five back in time to yourself last week, why?"
+        "text": "If you could turn one boring chore into a fun party, which chore wins?"
     },
     {
         "id": "md-024",
         "category": "mindset",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a funny 'future me' problem you happily push off by ten minutes?"
+        "text": "Which playful habit from your childhood do you secretly still love doing today?"
     },
     {
         "id": "md-025",
         "category": "mindset",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If patience were a video game skill bar, what level are you on today?"
+        "text": "What happy greeting or lucky wish do people say to each other in your country?"
     },
     {
         "id": "md-026",
         "category": "mindset",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a harmless daydream you escape into while stuck in a boring line?"
+        "text": "Would you rather be super brave for one day or super lucky for a week?"
     },
     {
         "id": "md-027",
         "category": "mindset",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could adopt a wise, sarcastic parrot to sit on your shoulder, what would it remind you?"
+        "text": "What tiny thing instantly turns a slow sleepy afternoon into a much better day?"
     },
     {
         "id": "md-028",
         "category": "mindset",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a funny realization you had way too late in life—like realizing adults just wing it too?"
+        "text": "How do you usually reward yourself after finishing a big job you disliked doing?"
     },
     {
         "id": "md-029",
         "category": "mindset",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If your cozy blanket had a superhero name, what would it be called?"
+        "text": "If your mood today were a type of weather, what would the sky look like?"
     },
     {
         "id": "md-030",
         "category": "mindset",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a silly thing that always restores your mood faster than serious advice?"
+        "level": "advanced",
+        "text": "If you could keep one cheerful superpower just for everyday life, what would you pick?"
     },
     {
         "id": "md-031",
         "category": "mindset",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Do you celebrate finishing half a to-do list by immediately taking a nap?"
+        "level": "advanced",
+        "text": "What is one silly mistake you made years ago that you laugh about happily now?"
     },
     {
         "id": "md-032",
         "category": "mindset",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could replace one stressful daily thought with a cute dog picture, which thought?"
+        "level": "advanced",
+        "text": "Would you rather spend one free day trying ten small things or mastering one skill?"
     },
     {
         "id": "md-033",
         "category": "mindset",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a goofy laugh or smile trigger that works on you every time?"
+        "level": "advanced",
+        "text": "What fun way do friends in your country cheer each other up after bad news?"
     },
     {
         "id": "md-034",
         "category": "mindset",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could pick a fun word as your personal motto for this month, what word?"
+        "level": "advanced",
+        "text": "If you could build a tiny joy box for tired days, what three things go inside?"
     },
     {
         "id": "md-035",
         "category": "mindset",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a simple morning habit—like making tea or opening curtains—that anchors your day?"
+        "text": "How do you relax after a very busy day?"
     },
     {
         "id": "md-036",
         "category": "mindset",
         "mood": "chill",
         "level": "beginner",
-        "text": "How do you usually recharge when your social battery hits low?"
+        "text": "Quiet walk in nature or warm nap at home?"
     },
     {
         "id": "md-037",
         "category": "mindset",
         "mood": "chill",
         "level": "beginner",
-        "text": "What does a calm, satisfying 'good day' look like on an ordinary Wednesday?"
+        "text": "What sound helps you feel calm and peaceful?"
     },
     {
         "id": "md-038",
         "category": "mindset",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Do you journal, go for walks, listen to music, or talk things out when your mind feels full?"
+        "level": "beginner",
+        "text": "Do you like slow mornings with coffee or tea?"
     },
     {
         "id": "md-039",
         "category": "mindset",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a tiny everyday joy—like fresh sheets or warm sunlight—that never gets old?"
+        "level": "beginner",
+        "text": "From 1 to 10, how peaceful is your weekend?"
     },
     {
         "id": "md-040",
         "category": "mindset",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a sound, view, or activity that instantly lowers your shoulders?"
+        "text": "What is one simple habit you love every morning?"
     },
     {
         "id": "md-041",
         "category": "mindset",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer quiet solitude early in the morning or peaceful late nights?"
+        "text": "What nice smell reminds you of calm, happy days?"
     },
     {
         "id": "md-042",
         "category": "mindset",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a calming screen-free hour in your day that you enjoy protecting?"
+        "text": "Do you drink enough water during a busy day?"
     },
     {
         "id": "md-043",
         "category": "mindset",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a physical activity—walking, stretching, swimming—that clears mental fog fastest?"
+        "level": "beginner",
+        "text": "Warm bath at night or fresh walk outside?"
     },
     {
         "id": "md-044",
         "category": "mindset",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "How do you create a relaxed mood on Sunday evenings before a new week begins?"
+        "level": "beginner",
+        "text": "How do people relax on Sundays in your country?"
     },
     {
         "id": "md-045",
         "category": "mindset",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a small change in your room—plants, soft light, tidy desk—that lifts your mood?"
+        "level": "beginner",
+        "text": "What quiet corner in your home feels most peaceful?"
     },
     {
         "id": "md-046",
         "category": "mindset",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Do you prefer focusing on one calm task at a time or switching between a few?"
+        "level": "beginner",
+        "text": "Do you feel better after talking to a friend?"
     },
     {
         "id": "md-047",
         "category": "mindset",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a gentle way you get yourself back on track after breaking a routine?"
+        "level": "beginner",
+        "text": "What calm memory from last summer makes you smile?"
     },
     {
         "id": "md-048",
         "category": "mindset",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy writing down thoughts on paper to clear your head?"
+        "text": "From 1 to 10, how well do you sleep usually?"
     },
     {
         "id": "md-049",
         "category": "mindset",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a small comfort you turn to when you feel tired or homesick?"
+        "level": "beginner",
+        "text": "What small goal do you want to finish tomorrow?"
     },
     {
         "id": "md-050",
         "category": "mindset",
         "mood": "chill",
         "level": "beginner",
-        "text": "How do you slow down when everything around you feels rushed?"
+        "text": "Slow walk by water or sitting in a park?"
     },
     {
         "id": "md-051",
         "category": "mindset",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Do you prefer planning a few months ahead or taking life one season at a time?"
+        "level": "beginner",
+        "text": "Do you like keeping a short notebook before bed?"
     },
     {
         "id": "md-052",
         "category": "mindset",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a soothing routine before bed that helps you sleep well?"
+        "level": "intermediate",
+        "text": "What simple thing do you do when you notice your mind feels too busy?"
     },
     {
         "id": "md-053",
         "category": "mindset",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What is something simple in nature—clouds, trees, rain—that reminds you to breathe?"
+        "level": "intermediate",
+        "text": "Which time of year makes you feel the calmest and happiest where you live?"
     },
     {
         "id": "md-054",
         "category": "mindset",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Do you find it easy to say 'no' politely when your schedule gets too full?"
+        "text": "Do you like cleaning your room to clear your head after a long week?"
     },
     {
         "id": "md-055",
         "category": "mindset",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a distraction you turned off that gave you peaceful hours back?"
+        "level": "intermediate",
+        "text": "How do you usually spend an easy Sunday afternoon when you have no plans?"
     },
     {
         "id": "md-056",
         "category": "mindset",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer celebrating small daily steps or big finish lines?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how easily can you rest without feeling bad about it?"
     },
     {
         "id": "md-057",
         "category": "mindset",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a gentle reminder you like keeping on your phone lock screen or desk?"
+        "text": "What calm evening habit in your country helps families slow down after dinner together?"
     },
     {
         "id": "md-058",
         "category": "mindset",
         "mood": "chill",
-        "level": "beginner",
-        "text": "How do you deal with waiting in lines or traffic without getting annoyed?"
+        "level": "intermediate",
+        "text": "Do you prefer planning every hour ahead or keeping your weekends open and light?"
     },
     {
         "id": "md-059",
         "category": "mindset",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is something you used to rush through that you now enjoy doing slowly?"
+        "text": "What simple outdoor place from childhood still makes you feel safe when visiting it?"
     },
     {
         "id": "md-060",
         "category": "mindset",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy quiet reflection once a week or quick five-minute check-ins daily?"
+        "level": "intermediate",
+        "text": "What healthy small habit would you like to add slowly over the next month?"
     },
     {
         "id": "md-061",
         "category": "mindset",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a simple way you practice gratitude on ordinary days?"
+        "level": "intermediate",
+        "text": "Would you rather have a quiet cabin in trees or a sunny balcony near water?"
     },
     {
         "id": "md-062",
         "category": "mindset",
         "mood": "chill",
-        "level": "beginner",
-        "text": "How do you make Monday mornings feel a little softer?"
+        "level": "intermediate",
+        "text": "What kind of music helps your shoulders relax and your mood feel light again?"
     },
     {
         "id": "md-063",
         "category": "mindset",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a relaxing hobby or walk route you turn to after a long week?"
+        "level": "advanced",
+        "text": "What small pause in the middle of a busy afternoon helps you feel calm again?"
     },
     {
         "id": "md-064",
         "category": "mindset",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer tackling things calmly today or waiting for the perfect mood?"
+        "level": "advanced",
+        "text": "How do you remind yourself to take small steps instead of rushing through life?"
     },
     {
         "id": "md-065",
         "category": "mindset",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is one thing in your life right now going smoother than you expected?"
+        "level": "advanced",
+        "text": "Would you rather live in a very fast exciting city or a slow friendly town?"
     },
     {
         "id": "md-066",
         "category": "mindset",
         "mood": "chill",
-        "level": "beginner",
-        "text": "How do you protect your energy when everyone around you is stressed?"
+        "level": "advanced",
+        "text": "When life feels noisy for a few days, what gentle change brings peace back quickly?"
     },
     {
         "id": "md-067",
         "category": "mindset",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What makes you feel calm, safe, and unhurried?"
+        "level": "advanced",
+        "text": "What is one simple everyday moment that people in your home country really slow down for?"
     },
     {
         "id": "md-068",
         "category": "mindset",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a mindset shift that genuinely changed how you experience everyday life?"
+        "level": "beginner",
+        "text": "What are three small things you feel thankful for?"
     },
     {
         "id": "md-069",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How has your definition of 'a successful life' changed over the last five years?"
+        "level": "beginner",
+        "text": "Who makes you feel safe and loved every day?"
     },
     {
         "id": "md-070",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a lesson you learned the hard way that you are actually grateful for now?"
+        "level": "beginner",
+        "text": "What kind word made you smile warmly this week?"
     },
     {
         "id": "md-071",
         "category": "mindset",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a personal boundary that dramatically improved your peace of mind?"
+        "level": "beginner",
+        "text": "Being right or being kind? Which matters more?"
     },
     {
         "id": "md-072",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you separate what you can control from what you simply have to accept?"
+        "level": "beginner",
+        "text": "From 1 to 10, how kind are you to yourself?"
     },
     {
         "id": "md-073",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a fear or self-doubt you pushed past that changed how you see yourself?"
+        "level": "beginner",
+        "text": "Do you like giving nice compliments to other people?"
     },
     {
         "id": "md-074",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you stop comparing your behind-the-scenes life to everyone else's highlight reel?"
+        "level": "beginner",
+        "text": "What small goal makes you feel proud of yourself?"
     },
     {
         "id": "md-075",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a core value—like honesty, kindness, or freedom—that guides your toughest choices?"
+        "level": "beginner",
+        "text": "How do you show love to your family members?"
     },
     {
         "id": "md-076",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is something your younger self would be genuinely proud to see you doing today?"
+        "level": "beginner",
+        "text": "What nice act did a stranger do for you?"
     },
     {
         "id": "md-077",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you bounce back with kindness toward yourself after a disappointing setback?"
+        "level": "beginner",
+        "text": "Would you rather have more time or more money?"
     },
     {
         "id": "md-078",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a belief about life you held strongly five years ago that you completely changed?"
+        "level": "beginner",
+        "text": "What happy habit do you want to keep forever?"
     },
     {
         "id": "md-079",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you stay hopeful and grounded during uncertain seasons when the next step is unclear?"
+        "level": "beginner",
+        "text": "Who taught you the best lesson about being kind?"
     },
     {
         "id": "md-080",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a personal strength you did not realize you had until life tested you?"
+        "level": "beginner",
+        "text": "How do people show respect to elders in your country?"
     },
     {
         "id": "md-081",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think forgiveness is more for the other person or for freeing your own mind?"
+        "level": "beginner",
+        "text": "From 1 to 10, how brave do you feel lately?"
     },
     {
         "id": "md-082",
         "category": "mindset",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "How do you take honest criticism without letting it define your self-worth?"
+        "level": "beginner",
+        "text": "What happens when you forgive someone and move on?"
     },
     {
         "id": "md-083",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a goal you outgrew, and why was letting go the wisest choice?"
+        "level": "beginner",
+        "text": "What makes a good friend easy to trust?"
     },
     {
         "id": "md-084",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think discomfort is usually a warning to stop or a sign you are growing?"
+        "level": "intermediate",
+        "text": "What small kind thing can you do tomorrow to make a friend's day brighter?"
     },
     {
         "id": "md-085",
         "category": "mindset",
         "mood": "deep",
         "level": "intermediate",
-        "text": "How do you practice genuine self-respect without becoming selfish?"
+        "text": "How do you help yourself feel brave right before trying something brand new?"
     },
     {
         "id": "md-086",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a quiet victory nobody else saw that meant the world to you?"
+        "level": "intermediate",
+        "text": "What is one way you grew stronger or wiser compared to two years ago?"
     },
     {
         "id": "md-087",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you keep your mind open when meeting someone whose worldview clashes with yours?"
+        "level": "intermediate",
+        "text": "Do you think saying sorry first gets easier or harder as we grow older?"
     },
     {
         "id": "md-088",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think asking for help is harder for people than offering help, and why?"
+        "level": "intermediate",
+        "text": "What simple family memory from childhood still gives you warm comfort even today?"
     },
     {
         "id": "md-089",
         "category": "mindset",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is a memory that reminds you how resilient you actually are?"
+        "text": "Would you rather have one very close friend or a big circle of neighbors?"
     },
     {
         "id": "md-090",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How can someone be both deeply ambitious and genuinely content at the same time?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how comfortable are you asking others for help when needed?"
     },
     {
         "id": "md-091",
         "category": "mindset",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is a piece of conventional wisdom you think is completely wrong?"
+        "text": "What is one simple hope you are carrying in your heart for next year?"
     },
     {
         "id": "md-092",
         "category": "mindset",
         "mood": "deep",
         "level": "intermediate",
-        "text": "How do you notice early warning signs of burnout before hitting a wall?"
+        "text": "How do neighbors in your country look out for each other in daily life?"
     },
     {
         "id": "md-093",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What does 'being authentic' mean to you when social pressure pushes you to fit in?"
+        "level": "intermediate",
+        "text": "What kind of honest compliment from someone stays with you for a long time?"
     },
     {
         "id": "md-094",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think happiness is something we chase, or something that grows from meaning?"
+        "level": "intermediate",
+        "text": "What happens when you stop comparing your daily life to other people online?"
     },
     {
         "id": "md-095",
         "category": "mindset",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a book, quote, or conversation that permanently shifted your perspective?"
+        "level": "intermediate",
+        "text": "Which daily promise to yourself makes you feel the proudest when you keep it?"
     },
     {
         "id": "md-096",
         "category": "mindset",
         "mood": "deep",
         "level": "advanced",
-        "text": "How do you stay kind and generous in a world that often rewards cynicism?"
+        "text": "What does a truly happy and simple life look like to you five years ahead?"
     },
     {
         "id": "md-097",
         "category": "mindset",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is one honest truth you wish you had believed about yourself earlier?"
+        "level": "advanced",
+        "text": "How do you stay gentle with yourself when you learn slowly or make honest mistakes?"
     },
     {
         "id": "md-098",
         "category": "mindset",
         "mood": "deep",
         "level": "advanced",
-        "text": "How do you decide which opinions of others deserve your attention and which do not?"
+        "text": "What warm piece of advice about living happily is often shared in your home country?"
     },
     {
         "id": "md-099",
         "category": "mindset",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is a quiet promise to yourself that you want to honor this year?"
+        "text": "When a close friend feels worried or tired, how do you best listen and help?"
     },
     {
         "id": "md-100",
         "category": "mindset",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is one encouraging truth you would share with someone silently struggling today?"
+        "text": "If you wrote a short thank-you note to yourself today, what would it say?"
     },
     {
         "id": "nt-001",
         "category": "nature",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is the funniest or boldest wild animal encounter—like a food-stealing seagull or squirrel—you ever had?"
+        "level": "beginner",
+        "text": "Beach or mountains? Which one do you like more?"
     },
     {
         "id": "nt-002",
         "category": "nature",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could shrink any wild animal—elephant, whale, bear—to puppy size as a house pet, which one?"
+        "level": "beginner",
+        "text": "What is the funniest animal you have ever seen?"
     },
     {
         "id": "nt-003",
         "category": "nature",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Have you ever tried camping and realized nature had way more bugs than the brochure showed?"
+        "level": "beginner",
+        "text": "Cats or dogs? Why do you pick that one?"
     },
     {
         "id": "nt-004",
         "category": "nature",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is an animal species whose weird survival trick sounds totally made up?"
+        "level": "beginner",
+        "text": "Do you like sunny days or snowy days more?"
     },
     {
         "id": "nt-005",
         "category": "nature",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If clouds were flavored like cotton candy, what weather would be your favorite?"
+        "level": "beginner",
+        "text": "Would you rather have a pet monkey or a pet panda?"
     },
     {
         "id": "nt-006",
         "category": "nature",
         "mood": "fun",
         "level": "beginner",
-        "text": "Have you ever been caught in a sudden downpour with zero umbrella and just laughed?"
+        "text": "From 1 to 10, how much do you like spiders?"
     },
     {
         "id": "nt-007",
         "category": "nature",
         "mood": "fun",
         "level": "beginner",
-        "text": "What is the weirdest looking sea creature, insect, or bird you have ever seen?"
+        "text": "What do you do when you step in a big puddle?"
     },
     {
         "id": "nt-008",
         "category": "nature",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If trees could gossip about the people walking underneath them, what would your street's trees say?"
+        "level": "beginner",
+        "text": "Would you rather talk to birds or talk to fish?"
     },
     {
         "id": "nt-009",
         "category": "nature",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Have you ever tried growing a plant that refused to survive no matter how nicely you watered it?"
+        "level": "beginner",
+        "text": "Do you run or walk when light rain starts?"
     },
     {
         "id": "nt-010",
         "category": "nature",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a hilarious animal video that never fails to cheer you up?"
+        "level": "beginner",
+        "text": "What is your favorite fruit to eat in summer?"
     },
     {
         "id": "nt-011",
         "category": "nature",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could breathe underwater for one afternoon just to eavesdrop on fish, where are you diving?"
+        "level": "beginner",
+        "text": "Did you ever chase a butterfly as a child?"
     },
     {
         "id": "nt-012",
         "category": "nature",
         "mood": "fun",
         "level": "beginner",
-        "text": "Have you ever built an overly ambitious sandcastle, snowman, or stone tower?"
+        "text": "Would you rather ride a camel or ride an elephant?"
     },
     {
         "id": "nt-013",
         "category": "nature",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is an outdoor sound—like loud cicadas or frogs—that sounds like an alien choir at night?"
+        "level": "beginner",
+        "text": "From 1 to 10, how fast do you run from bees?"
     },
     {
         "id": "nt-014",
         "category": "nature",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you had to live in a cozy treehouse, a cave house, or a floating lilypad, which one?"
+        "level": "beginner",
+        "text": "Do you like to jump in dry leaves in autumn?"
     },
     {
         "id": "nt-015",
         "category": "nature",
         "mood": "fun",
         "level": "beginner",
-        "text": "Have you ever gotten playfully chased by a goose, swan, or rooster?"
+        "text": "What animal makes the silliest sound to you?"
     },
     {
         "id": "nt-016",
         "category": "nature",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a fruit or vegetable you picked straight off a plant and ate on the spot?"
+        "level": "beginner",
+        "text": "If you were a bird, where would you fly first?"
     },
     {
         "id": "nt-017",
         "category": "nature",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could control just ONE tiny weather effect—like personal shade cloud—for summer, what?"
+        "level": "beginner",
+        "text": "From 1 to 10, how happy do cute street dogs make you?"
     },
     {
         "id": "nt-018",
         "category": "nature",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Have you ever spotted a funny shape in the clouds and convinced everyone else to see it too?"
+        "text": "What do you do when it starts to rain and you have no umbrella?"
     },
     {
         "id": "nt-019",
         "category": "nature",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is an animal you think looks permanently grumpy or permanently thrilled?"
+        "level": "intermediate",
+        "text": "Would you rather swim with playful dolphins or walk with friendly penguins?"
     },
     {
         "id": "nt-020",
         "category": "nature",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If your city replaced half its parking lots with wildflower meadows and goats, how would that go?"
+        "text": "What funny story do you have about a pet or a wild animal?"
     },
     {
         "id": "nt-021",
         "category": "nature",
         "mood": "fun",
-        "level": "advanced",
-        "text": "Have you ever woken up in a tent to mysterious footsteps outside—only to find a tiny hedgehog or squirrel?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how brave are you around big bugs in your house?"
     },
     {
         "id": "nt-022",
         "category": "nature",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is the muddiest or wildest hike you ever survived?"
+        "level": "intermediate",
+        "text": "What do people in your country usually do on the first hot sunny day?"
     },
     {
         "id": "nt-023",
         "category": "nature",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could ask a migrating bird one question about its travel route, what?"
+        "text": "Do you take a lot of photos of clouds, sunsets, or cute street pets?"
     },
     {
         "id": "nt-024",
         "category": "nature",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Have you ever tried skipping flat stones across a lake and kept score?"
+        "level": "intermediate",
+        "text": "What happens in your town when the wind gets strong and blows umbrellas inside out?"
     },
     {
         "id": "nt-025",
         "category": "nature",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a plant or flower with a hilarious common name in your language?"
+        "text": "Which animal in your country do tourists always stop to take pictures of?"
     },
     {
         "id": "nt-026",
         "category": "nature",
         "mood": "fun",
-        "level": "beginner",
-        "text": "If ocean waves had subtitles, what would they be saying?"
+        "level": "intermediate",
+        "text": "Would you rather camp in a tiny tent or sleep under the stars outside?"
     },
     {
         "id": "nt-027",
         "category": "nature",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Have you ever seen fireflies for the first time and felt like you were in a movie?"
+        "text": "What is the funniest thing you ever did at a beach or park?"
     },
     {
         "id": "nt-028",
         "category": "nature",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a weird weather day—like sun shining while pouring rain—you remember clearly?"
+        "level": "intermediate",
+        "text": "If animals could send text messages, which animal would text you the most?"
     },
     {
         "id": "nt-029",
         "category": "nature",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could be a bird for just two hours to fly over your hometown, where do you swoop first?"
+        "level": "intermediate",
+        "text": "When you see a dog outside, do you ask to pet it?"
     },
     {
         "id": "nt-030",
         "category": "nature",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Have you ever fed ducks or squirrels and suddenly felt surrounded by an army?"
+        "level": "advanced",
+        "text": "If you could be any wild animal for one sunny weekend, which one would you pick and why?"
     },
     {
         "id": "nt-031",
         "category": "nature",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a camping snack—like toasted marshmallows—that tastes 10x better outdoors?"
+        "level": "advanced",
+        "text": "What funny rule would you make if you were in charge of the weather in your city?"
     },
     {
         "id": "nt-032",
         "category": "nature",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could name a newly discovered island, what fun name are you picking?"
+        "level": "advanced",
+        "text": "How do people in your country complain about the weather, and what jokes do they make?"
     },
     {
         "id": "nt-033",
         "category": "nature",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is an animal you would totally trust to lead a hiking tour?"
+        "level": "advanced",
+        "text": "When did rain or wind ruin your plans in a funny way?"
     },
     {
         "id": "nt-034",
         "category": "nature",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could teleport to any beach or mountain peak for 20 minutes right now, where?"
+        "level": "advanced",
+        "text": "If every park had to add one fun free thing for adults, what should it be?"
     },
     {
         "id": "nt-035",
         "category": "nature",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Do you feel most at peace near the ocean, in the mountains, in a forest, or in open plains?"
+        "level": "beginner",
+        "text": "What is your favorite season of the year?"
     },
     {
         "id": "nt-036",
         "category": "nature",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is your favorite kind of weather—crisp autumn air, warm sun, gentle rain, or snow?"
+        "text": "How often do you go for a walk outside?"
     },
     {
         "id": "nt-037",
         "category": "nature",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy watching sunrises, sunsets, or starry night skies most?"
+        "text": "Sunrise or sunset? Which one is prettier to you?"
     },
     {
         "id": "nt-038",
         "category": "nature",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a sound in nature—ocean waves, rain on leaves, wind, crickets—that calms you instantly?"
+        "level": "beginner",
+        "text": "Do you like the sound of rain at night?"
     },
     {
         "id": "nt-039",
         "category": "nature",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a local park, river, or trail near you that you love walking through?"
+        "level": "beginner",
+        "text": "What is your favorite flower or tree?"
     },
     {
         "id": "nt-040",
         "category": "nature",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you keep houseplants or herbs at home, and how are they doing?"
+        "text": "Is there a nice park near your home?"
     },
     {
         "id": "nt-041",
         "category": "nature",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer swimming in the sea, a calm lake, a river, or a pool?"
+        "text": "Forest walk or beach walk? Why do you choose it?"
     },
     {
         "id": "nt-042",
         "category": "nature",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a natural scent—pine trees, wet pavement after rain, sea salt, jasmine—you love?"
+        "level": "beginner",
+        "text": "Do you have any green plants in your room?"
     },
     {
         "id": "nt-043",
         "category": "nature",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer early morning walks when air is cool or gentle twilight strolls?"
+        "text": "What is the weather like in your city today?"
     },
     {
         "id": "nt-044",
         "category": "nature",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a flower, tree, or plant that reminds you of home?"
+        "text": "From 1 to 10, how much do you like cold weather?"
     },
     {
         "id": "nt-045",
         "category": "nature",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy visiting botanical gardens and glasshouses when visiting cities?"
+        "text": "Do you like looking at the moon and stars?"
     },
     {
         "id": "nt-046",
         "category": "nature",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a favorite outdoor picnic or bonfire memory?"
+        "text": "Morning breeze or warm afternoon sun? Which feels better?"
     },
     {
         "id": "nt-047",
         "category": "nature",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer gentle coastal paths or quiet forest trails?"
+        "text": "What animal did you love when you were little?"
     },
     {
         "id": "nt-048",
         "category": "nature",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a river, lake, or waterfall you remember visiting as a kid?"
+        "text": "Do you enjoy sitting on grass in a park?"
     },
     {
         "id": "nt-049",
         "category": "nature",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy birdwatching or noticing seasonal birds in your neighborhood?"
+        "text": "What month has the best weather in your country?"
     },
     {
         "id": "nt-050",
         "category": "nature",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is the clearest night sky full of stars you have ever seen?"
+        "text": "Would you rather live by a lake or by hills?"
     },
     {
         "id": "nt-051",
         "category": "nature",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer wooden cabins, canvas tents, or cozy countryside cottages?"
+        "text": "From 1 to 10, how much do you love picnics?"
     },
     {
         "id": "nt-052",
         "category": "nature",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a tree in your neighborhood or childhood yard that you remember fondly?"
+        "text": "What kind of weather makes you feel the most calm and happy at home?"
     },
     {
         "id": "nt-053",
         "category": "nature",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy reading or listening to music outside under a shady tree?"
+        "level": "intermediate",
+        "text": "When you sit in a park, what do you like to drink or do there?"
     },
     {
         "id": "nt-054",
         "category": "nature",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a season of the year that smells the best outdoors?"
+        "level": "intermediate",
+        "text": "What natural place in your country should every visitor see at least once?"
     },
     {
         "id": "nt-055",
         "category": "nature",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you keep a window open just to hear outside wind or rain?"
+        "level": "intermediate",
+        "text": "Did you have a favorite tree, yard, or park where you played as a kid?"
     },
     {
         "id": "nt-056",
         "category": "nature",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a coastal town, island, or mountain valley you dream of visiting?"
+        "level": "intermediate",
+        "text": "Do you prefer waking up to bird songs or to the sound of ocean waves?"
     },
     {
         "id": "nt-057",
         "category": "nature",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer sleeping in total darkness or waking up with natural morning sunlight?"
+        "level": "intermediate",
+        "text": "How do you usually spend a quiet Sunday afternoon when the weather is perfect?"
     },
     {
         "id": "nt-058",
         "category": "nature",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a natural material—wood, stone, wool, linen—you love having around your home?"
+        "text": "Would you rather have a flower balcony or a yard with one tree?"
     },
     {
         "id": "nt-059",
         "category": "nature",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer watching waves crash on rocks or gentle ripples on a calm lake?"
+        "level": "intermediate",
+        "text": "Do you like walking alone in nature or walking with a close friend?"
     },
     {
         "id": "nt-060",
         "category": "nature",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a favorite memory of playing in autumn leaves, snow, or summer rain?"
+        "text": "What smell from nature do you love most, like fresh rain or warm grass?"
     },
     {
         "id": "nt-061",
         "category": "nature",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy cycling along rivers, lakes, or quiet country roads?"
+        "level": "intermediate",
+        "text": "If you could wake up to any mountain or sea view, which one?"
     },
     {
         "id": "nt-062",
         "category": "nature",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a wild animal you would love to see peacefully in its natural habitat?"
+        "text": "From 1 to 10, how peaceful does a quiet rainy afternoon feel?"
     },
     {
         "id": "nt-063",
         "category": "nature",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer crisp, cool mountain air or warm tropical breezes?"
+        "level": "advanced",
+        "text": "How does each season change the way you eat, dress, and relax during the year?"
     },
     {
         "id": "nt-064",
         "category": "nature",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a national park or natural wonder anywhere in the world on your bucket list?"
+        "level": "advanced",
+        "text": "Can you describe the calmest outdoor place you have ever visited and what it looked like?"
     },
     {
         "id": "nt-065",
         "category": "nature",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Have you ever taken a ferry or boat ride purely to enjoy the water view?"
+        "level": "advanced",
+        "text": "If you designed a small garden just for resting, what plants and seats would you put there?"
     },
     {
         "id": "nt-066",
         "category": "nature",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is one simple outdoor activity you want to do more of this year?"
+        "level": "advanced",
+        "text": "What is one simple outdoor habit you enjoy that costs nothing and makes your day better?"
     },
     {
         "id": "nt-067",
         "category": "nature",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is your favorite outdoor memory of all time?"
+        "level": "advanced",
+        "text": "How do people in your hometown spend warm evenings outside when work and school finish?"
     },
     {
         "id": "nt-068",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is the most breathtaking natural sight you have ever seen with your own eyes?"
+        "level": "beginner",
+        "text": "Does being outside help you feel calm when you worry?"
     },
     {
         "id": "nt-069",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever had a moment in nature where you felt wonderfully small in a peaceful way?"
+        "level": "beginner",
+        "text": "What outdoor memory with your family makes you smile?"
     },
     {
         "id": "nt-070",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How does spending just twenty minutes outdoors change your perspective on daily stress?"
+        "level": "beginner",
+        "text": "Do you like to share nature trips with people you love?"
     },
     {
         "id": "nt-071",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think humans feel calmer near water and trees because of evolution or memory?"
+        "level": "beginner",
+        "text": "What animal reminds you of being kind and gentle?"
     },
     {
         "id": "nt-072",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a natural landmark or ecosystem in your country that urgently deserves protection?"
+        "level": "beginner",
+        "text": "From 1 to 10, how important is fresh air to you?"
     },
     {
         "id": "nt-073",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever watched an eclipse, northern lights, or meteor shower and felt pure awe?"
+        "level": "beginner",
+        "text": "Do you think kids today play outside enough?"
     },
     {
         "id": "nt-074",
         "category": "nature",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What lesson about life, change, or patience do seasons and tides teach us?"
+        "level": "beginner",
+        "text": "What place in nature makes you feel safe and peaceful?"
     },
     {
         "id": "nt-075",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think spending time in nature makes people care more deeply about protecting Earth?"
+        "level": "beginner",
+        "text": "Did a pet ever teach you how to be caring?"
     },
     {
         "id": "nt-076",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a wildlife rescue or conservation success story that gave you genuine hope?"
+        "level": "beginner",
+        "text": "Why do people like to plant trees for the future?"
     },
     {
         "id": "nt-077",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How has climate or weather in your hometown changed noticeably since you were a kid?"
+        "level": "beginner",
+        "text": "City life or village life? Which feels healthier to you?"
     },
     {
         "id": "nt-078",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think modern cities forget how deeply humans need green spaces, sunlight, and quiet?"
+        "level": "beginner",
+        "text": "What is one small thing you do to keep parks clean?"
     },
     {
         "id": "nt-079",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a documentary about oceans, forests, or wildlife that changed how you see the planet?"
+        "level": "beginner",
+        "text": "Do you feel closer to friends after a long walk together?"
     },
     {
         "id": "nt-080",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever planted a tree or helped restore a beach, park, or trail, and how did it feel?"
+        "level": "beginner",
+        "text": "Which season feels like a fresh new start to you?"
     },
     {
         "id": "nt-081",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Why do you think sitting outside without a phone feels uncomfortable at first, then deeply healing?"
+        "level": "beginner",
+        "text": "If you could protect one animal forever, which one?"
     },
     {
         "id": "nt-082",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a natural phenomenon—volcanoes, glaciers, coral reefs—that reminds you Earth is alive?"
+        "level": "beginner",
+        "text": "What beauty in nature do you feel thankful for today?"
     },
     {
         "id": "nt-083",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think every child should grow up learning how to grow food and care for soil?"
+        "level": "beginner",
+        "text": "Do people in your country care a lot about clean streets?"
     },
     {
         "id": "nt-084",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a small, realistic daily habit that reduces waste and respects the natural world?"
+        "level": "intermediate",
+        "text": "Why do you think a short walk outside can fix a bad mood so fast?"
     },
     {
         "id": "nt-085",
         "category": "nature",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Have you ever walked through an ancient forest or touched a centuries-old tree?"
+        "text": "What happy childhood memory do you have of playing outside with neighbors or cousins?"
     },
     {
         "id": "nt-086",
         "category": "nature",
         "mood": "deep",
         "level": "intermediate",
-        "text": "How do different cultures honor mountains, rivers, or harvests as sacred?"
+        "text": "How do pets help people feel less lonely during busy or quiet weeks?"
     },
     {
         "id": "nt-087",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a quiet moment in nature you wish you could bottle and return to anytime?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how much do you care about keeping rivers and beaches clean?"
     },
     {
         "id": "nt-088",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think technology can ever replicate the feeling of fresh mountain or ocean air?"
+        "level": "intermediate",
+        "text": "What outdoor trip would you love to take with your family or friends?"
     },
     {
         "id": "nt-089",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is one wild habitat—rainforests, reefs, wetlands—you would protect forever if you could?"
+        "level": "intermediate",
+        "text": "In your country, how has the weather changed compared to when you were a kid?"
     },
     {
         "id": "nt-090",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do animals in your region adapt with resilience to harsh winters or intense summers?"
+        "level": "intermediate",
+        "text": "Should every school have a small garden for kids to care for?"
     },
     {
         "id": "nt-091",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever gotten slightly lost on a trail and discovered a calmer rhythm instead of panicking?"
+        "level": "intermediate",
+        "text": "When life feels too fast, what simple thing in nature helps you slow down?"
     },
     {
         "id": "nt-092",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What does our relationship with animals teach us about empathy?"
+        "level": "intermediate",
+        "text": "If you could show a friend from another country one sunset, where would you go?"
     },
     {
         "id": "nt-093",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think urban design should put parks and clean rivers ahead of highways?"
+        "level": "intermediate",
+        "text": "Do you like to put your phone away when you go outside for a walk?"
     },
     {
         "id": "nt-094",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a childhood outdoor memory that shaped how you feel about the environment today?"
+        "level": "intermediate",
+        "text": "What small habit helps everyone take better care of trees and water?"
     },
     {
         "id": "nt-095",
         "category": "nature",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How does watching a sunrise or a 100-year-old tree shrink today's worries down to size?"
+        "level": "intermediate",
+        "text": "Would you rather raise a family near green mountains or near a quiet seaside town?"
     },
     {
         "id": "nt-096",
         "category": "nature",
         "mood": "deep",
         "level": "advanced",
-        "text": "Do you think future generations will thank us or question us for how we treat nature today?"
+        "text": "What lesson about patience or calm can people learn just from watching plants grow slowly?"
     },
     {
         "id": "nt-097",
         "category": "nature",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a natural wonder you want to see responsibly without harming it?"
+        "level": "advanced",
+        "text": "Why do you think people from big busy cities dream so much about quiet places in nature?"
     },
     {
         "id": "nt-098",
         "category": "nature",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "How does slowing down outdoors change what you notice—like insects, moss, or wind?"
+        "level": "advanced",
+        "text": "What is one way cities in your country could add more trees and parks for everyone?"
     },
     {
         "id": "nt-099",
         "category": "nature",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is one positive environmental change in your city or country you are proud of?"
+        "text": "Can you remember a walk outside that helped you calm down or think clearly?"
     },
     {
         "id": "nt-100",
         "category": "nature",
         "mood": "deep",
         "level": "advanced",
-        "text": "If Earth could give humanity one gentle reminder, what do you think it would say?"
+        "text": "How would you teach young children to love and respect animals and the earth around them?"
     },
     {
         "id": "sp-001",
         "category": "sports",
         "mood": "fun",
         "level": "beginner",
-        "text": "What is the funniest sports mishap or missed shot you remember from school PE?"
+        "text": "Football or basketball? Which sport is more fun?"
     },
     {
         "id": "sp-002",
         "category": "sports",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you had to compete in one Olympic event tomorrow with zero training, which event do you survive best?"
+        "level": "beginner",
+        "text": "What is the funniest sport to watch on TV?"
     },
     {
         "id": "sp-003",
         "category": "sports",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a sport you are hilariously terrible at yet still have a blast playing?"
+        "level": "beginner",
+        "text": "Can you dance well, or just for fun?"
     },
     {
         "id": "sp-004",
         "category": "sports",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could invent a silly new sport combining two existing ones, what are the rules?"
+        "level": "beginner",
+        "text": "Would you rather play ping pong or jump rope?"
     },
     {
         "id": "sp-005",
         "category": "sports",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a childhood backyard game—like dodgeball or kickball—that felt like the World Cup?"
+        "level": "beginner",
+        "text": "From 1 to 10, how fast can you run?"
     },
     {
         "id": "sp-006",
         "category": "sports",
         "mood": "fun",
         "level": "beginner",
-        "text": "Have you ever celebrated a lucky shot way too hard in a casual game?"
+        "text": "Running or dancing? Which one makes you smile more?"
     },
     {
         "id": "sp-007",
         "category": "sports",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a winter or water sport where falling down is basically 80% of the experience?"
+        "level": "beginner",
+        "text": "Do you shout when your favorite team scores a goal?"
     },
     {
         "id": "sp-008",
         "category": "sports",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If every sport allowed pets on the team, which animal becomes MVP in soccer or basketball?"
+        "level": "beginner",
+        "text": "What game did you love in school PE class?"
     },
     {
         "id": "sp-009",
         "category": "sports",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a sport that looks super graceful on TV until you try it and look like a baby giraffe?"
+        "level": "beginner",
+        "text": "Would you rather try ice skating or roller skating?"
     },
     {
         "id": "sp-010",
         "category": "sports",
         "mood": "fun",
-        "level": "advanced",
-        "text": "Have you ever played ping-pong, foosball, or badminton with friends and gotten ridiculously intense?"
+        "level": "beginner",
+        "text": "From 1 to 10, how much do you like exercise?"
     },
     {
         "id": "sp-011",
         "category": "sports",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you had to pick a funny team name for your friend group's weekend league, what is it?"
+        "level": "beginner",
+        "text": "Do you ever buy gym clothes and stay on the sofa?"
     },
     {
         "id": "sp-012",
         "category": "sports",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a sports rule that confuses newcomers every single time—like offside or cricket scoring?"
+        "level": "beginner",
+        "text": "What is the most popular sport in your country?"
     },
     {
         "id": "sp-013",
         "category": "sports",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Have you ever caught a stray ball or souvenir in the stands—or ducked just in time?"
+        "level": "beginner",
+        "text": "Watch a game or play a game? Why?"
     },
     {
         "id": "sp-014",
         "category": "sports",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could give yourself instant pro skill in one party sport—bowling, darts, or pool—which?"
+        "level": "beginner",
+        "text": "Do you like bowling or mini golf with friends?"
     },
     {
         "id": "sp-015",
         "category": "sports",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a weird or niche sport—like curling, cheese rolling, or sepak takraw—you love watching?"
+        "level": "beginner",
+        "text": "What funny snack do you eat while watching sports?"
     },
     {
         "id": "sp-016",
         "category": "sports",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Have you ever tried a group dance-fitness class and gone the exact opposite direction of everyone?"
+        "level": "beginner",
+        "text": "Would you rather swim fast or jump very high?"
     },
     {
         "id": "sp-017",
         "category": "sports",
         "mood": "fun",
         "level": "beginner",
-        "text": "What is the best post-game snack or reward you ever earned?"
+        "text": "Did you ever fall down while playing a fun game?"
     },
     {
         "id": "sp-018",
         "category": "sports",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If your daily commute were an Olympic race, what obstacles would be on the course?"
+        "text": "What do you do when you trip in public while running for the bus?"
     },
     {
         "id": "sp-019",
         "category": "sports",
         "mood": "fun",
-        "level": "advanced",
-        "text": "Have you ever raced a friend up stairs or to a bus stop and pretended it was no big deal?"
+        "level": "intermediate",
+        "text": "Would you rather join a silly tug-of-war game or a slow bike race?"
     },
     {
         "id": "sp-020",
         "category": "sports",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a trick shot—like tossing paper into a bin across the room—you nailed once with witnesses?"
+        "text": "What is the funniest memory you have from gym or PE class at school?"
     },
     {
         "id": "sp-021",
         "category": "sports",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you had to wear a giant mascot costume at a stadium, what animal are you hyping the crowd as?"
+        "level": "intermediate",
+        "text": "Do you ever do a happy little dance when you finish a good workout?"
     },
     {
         "id": "sp-022",
         "category": "sports",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a sport where the uniforms or gear look unexpectedly cool or funny?"
+        "text": "From 1 to 10, how badly do you want to win fun games?"
     },
     {
         "id": "sp-023",
         "category": "sports",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Have you ever watched a match knowing zero rules and cheered anyway because the crowd cheered?"
+        "text": "What happens in your city when the national team wins a really big match?"
     },
     {
         "id": "sp-024",
         "category": "sports",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could add one trampoline to any professional sport, which sport becomes instant comedy?"
+        "text": "Which sport looks super easy on TV until you actually try it yourself?"
     },
     {
         "id": "sp-025",
         "category": "sports",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a plank challenge, step challenge, or friendly bet you did with friends?"
+        "text": "If you made a sports team with friends, what funny name fits best?"
     },
     {
         "id": "sp-026",
         "category": "sports",
         "mood": "fun",
-        "level": "advanced",
-        "text": "Have you ever tried rollerblading, skateboarding, or surfing and spent more time sitting than standing?"
+        "level": "intermediate",
+        "text": "What do you do when your legs hurt after a gym day?"
     },
     {
         "id": "sp-027",
         "category": "sports",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a sports movie celebration or crowd chant that always pumps you up?"
+        "text": "Would you rather watch a big game outside or on a warm sofa?"
     },
     {
         "id": "sp-028",
         "category": "sports",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could challenge any friend here to one friendly mini-competition right now, what game?"
+        "text": "What song makes you want to move around, dance, or run faster right away?"
     },
     {
         "id": "sp-029",
         "category": "sports",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a traditional playground game from your country that deserves global tournaments?"
+        "level": "intermediate",
+        "text": "Is walking around a giant shopping mall a real sport in your opinion?"
     },
     {
         "id": "sp-030",
         "category": "sports",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Have you ever played sports in pouring rain or mud and felt like a kid again?"
+        "level": "advanced",
+        "text": "If you could invent a brand-new funny sport for the summer games, what would the rules be?"
     },
     {
         "id": "sp-031",
         "category": "sports",
         "mood": "fun",
         "level": "advanced",
-        "text": "If sports commentators narrated you parallel parking or grocery shopping, what would they say?"
+        "text": "What is the funniest excuse you or a friend ever used to skip a workout or run?"
     },
     {
         "id": "sp-032",
         "category": "sports",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a physical trick—like juggling a soccer ball or doing a cartwheel—you still test out?"
+        "level": "advanced",
+        "text": "How do sports fans in your country show excitement when their favorite team plays a big match?"
     },
     {
         "id": "sp-033",
         "category": "sports",
         "mood": "fun",
-        "level": "beginner",
-        "text": "Have you ever cheered for an underdog team purely because you liked their jersey color?"
+        "level": "advanced",
+        "text": "If you could try any sport tomorrow with no fear of falling, what would you pick?"
     },
     {
         "id": "sp-034",
         "category": "sports",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you won a tiny plastic trophy today, what everyday athletic feat is it for?"
+        "level": "advanced",
+        "text": "When did you play a game where everyone laughed more than they cared about winning?"
     },
     {
         "id": "sp-035",
         "category": "sports",
         "mood": "chill",
         "level": "beginner",
-        "text": "What sport or physical activity did you enjoy most growing up?"
+        "text": "How many steps do you try to walk each day?"
     },
     {
         "id": "sp-036",
         "category": "sports",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer playing sports casually, watching live matches, or a mix of both?"
+        "text": "Swimming or cycling? Which one feels more relaxing?"
     },
     {
         "id": "sp-037",
         "category": "sports",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a simple daily movement—walking, cycling, yoga, stretching—that feels great?"
+        "text": "What is your favorite way to move your body?"
     },
     {
         "id": "sp-038",
         "category": "sports",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer morning movement to wake up or evening walks and workouts to unwind?"
+        "text": "Do you prefer morning workouts or evening workouts?"
     },
     {
         "id": "sp-039",
         "category": "sports",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Do you prefer team sports like soccer and basketball or solo sports like swimming and tennis?"
+        "level": "beginner",
+        "text": "Gym or home workout? Which do you like more?"
     },
     {
         "id": "sp-040",
         "category": "sports",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Do you enjoy racket sports like badminton, table tennis, pickleball, or tennis?"
+        "level": "beginner",
+        "text": "Do you like stretching before you go to sleep?"
     },
     {
         "id": "sp-041",
         "category": "sports",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer running outdoors on park paths or indoors on a treadmill?"
+        "text": "How often do you go swimming in summer?"
     },
     {
         "id": "sp-042",
         "category": "sports",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a summer sport you enjoy playing casually at the beach or park?"
+        "level": "beginner",
+        "text": "Do you listen to music when you walk or run?"
     },
     {
         "id": "sp-043",
         "category": "sports",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer quiet workouts with headphones or group classes with friends?"
+        "text": "From 1 to 10, how much do you like hiking?"
     },
     {
         "id": "sp-044",
         "category": "sports",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Do you like tracking your steps and pace on a watch, or just moving by feel?"
+        "level": "beginner",
+        "text": "What shoes do you wear for long walks?"
     },
     {
         "id": "sp-045",
         "category": "sports",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a stretching or posture habit that genuinely helped you feel better?"
+        "level": "beginner",
+        "text": "Do you prefer to exercise alone or with a friend?"
     },
     {
         "id": "sp-046",
         "category": "sports",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer indoor courts or outdoor grass fields in fresh air?"
+        "text": "Yoga or badminton? Which one sounds nicer today?"
     },
     {
         "id": "sp-047",
         "category": "sports",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a healthy snack or drink you enjoy after exercising?"
+        "text": "Did you ride a bicycle a lot as a kid?"
     },
     {
         "id": "sp-048",
         "category": "sports",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy cycling through city paths, parks, or countryside roads?"
+        "text": "How do you feel right after a good stretch?"
     },
     {
         "id": "sp-049",
         "category": "sports",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is the longest scenic walk or hike you have ever done in a day?"
+        "level": "beginner",
+        "text": "What outdoor game do kids play in your country?"
     },
     {
         "id": "sp-050",
         "category": "sports",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you prefer playing for fun without keeping score or keeping friendly score?"
+        "text": "Would you rather walk slowly or ride a scooter?"
     },
     {
         "id": "sp-051",
         "category": "sports",
         "mood": "chill",
         "level": "beginner",
-        "text": "Do you enjoy precision sports like archery, bowling, golf, or billiards?"
+        "text": "From 1 to 10, how active is your week?"
     },
     {
         "id": "sp-052",
         "category": "sports",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a piece of gear—good walking shoes, a bike, a racket—that made moving easier?"
+        "text": "What is your favorite way to stay active without feeling too tired?"
     },
     {
         "id": "sp-053",
         "category": "sports",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer listening to upbeat music or calm podcasts while walking or working out?"
+        "level": "intermediate",
+        "text": "How do you move your body on days spent sitting at a desk?"
     },
     {
         "id": "sp-054",
         "category": "sports",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a winter activity—ice skating, skiing, snowy walks—you enjoy?"
+        "text": "What sport or hobby would you love to learn slowly just for fun this year?"
     },
     {
         "id": "sp-055",
         "category": "sports",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer exercising with a buddy for company or solo in your own rhythm?"
+        "level": "intermediate",
+        "text": "Do you like slow walks while talking with a friend or quiet walks with headphones?"
     },
     {
         "id": "sp-056",
         "category": "sports",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a sport from another country you enjoy tuning into occasionally?"
+        "text": "What morning exercise do older people in your country like to do?"
     },
     {
         "id": "sp-057",
         "category": "sports",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy swimming laps, kayaking, or paddleboarding on calm water?"
+        "level": "intermediate",
+        "text": "Would you rather swim in a warm pool or float calmly in the ocean?"
     },
     {
         "id": "sp-058",
         "category": "sports",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer short 20-minute routines or longer weekend sessions?"
+        "level": "intermediate",
+        "text": "How do you reward yourself after you finish a good week of staying active?"
     },
     {
         "id": "sp-059",
         "category": "sports",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What is a sports documentary or highlight reel you enjoyed watching recently?"
+        "level": "intermediate",
+        "text": "What was your favorite thing to play outside after school when you were young?"
     },
     {
         "id": "sp-060",
         "category": "sports",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy following major global tournaments like the Olympics or World Cup?"
+        "level": "intermediate",
+        "text": "Do you take the stairs or the elevator for just two floors?"
     },
     {
         "id": "sp-061",
         "category": "sports",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you prefer cold water or room-temperature water while active?"
+        "level": "intermediate",
+        "text": "What kind of drink or snack tastes the best right after a long sunny hike?"
     },
     {
         "id": "sp-062",
         "category": "sports",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a childhood neighborhood game you loved playing until dark?"
+        "text": "From 1 to 10, how easy are early morning walks for you?"
     },
     {
         "id": "sp-063",
         "category": "sports",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Do you enjoy bodyweight exercises at home or going to a local gym?"
+        "level": "advanced",
+        "text": "What small daily movement habit has helped your body or sleep feel better over time?"
     },
     {
         "id": "sp-064",
         "category": "sports",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a stadium or arena you would love to visit once just for the atmosphere?"
+        "level": "advanced",
+        "text": "If your dream neighborhood had a perfect path for walking or biking, what would be along it?"
     },
     {
         "id": "sp-065",
         "category": "sports",
         "mood": "chill",
         "level": "advanced",
-        "text": "Do you prefer fast-paced games or strategic, slower-paced sports like baseball or cricket?"
+        "text": "Why do you think gentle habits like walking and stretching are easier to keep than hard workouts?"
     },
     {
         "id": "sp-066",
         "category": "sports",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a gentle physical goal you have for the next three months?"
+        "level": "advanced",
+        "text": "How do people in your country stay active in winter when it is cold or rainy outside?"
     },
     {
         "id": "sp-067",
         "category": "sports",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is your favorite way to stay active without it feeling like a chore?"
+        "level": "advanced",
+        "text": "Can you remember a peaceful afternoon spent swimming, biking, or walking that still feels good?"
     },
     {
         "id": "sp-068",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is the most unforgettable live game, final, or Olympic moment you ever witnessed?"
+        "level": "beginner",
+        "text": "Does moving your body help you feel happier inside?"
     },
     {
         "id": "sp-069",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How does playing a team sport teach lessons about trust and communication off the field?"
+        "level": "beginner",
+        "text": "What sport did your parents or friends teach you first?"
     },
     {
         "id": "sp-070",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is an athlete—past or present—whose humility, grit, or sportsmanship you deeply admire?"
+        "level": "beginner",
+        "text": "Do sports help people make good new friends?"
     },
     {
         "id": "sp-071",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Why do you think sports bring strangers across different languages and countries together so effortlessly?"
+        "level": "beginner",
+        "text": "Is having fun more important than winning the game?"
     },
     {
         "id": "sp-072",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever learned a brand-new sport as an adult, and what did being a beginner teach you?"
+        "level": "beginner",
+        "text": "From 1 to 10, how good does teamwork feel?"
     },
     {
         "id": "sp-073",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a moment of remarkable sportsmanship—like helping an injured rival—that moved you?"
+        "level": "beginner",
+        "text": "What player or athlete do you look up to?"
     },
     {
         "id": "sp-074",
         "category": "sports",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "How does regular movement affect your mental clarity and mood during hard weeks?"
+        "level": "beginner",
+        "text": "Do you like to cheer for other people when they try?"
     },
     {
         "id": "sp-075",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever cheered for an underdog team that pulled off an impossible upset?"
+        "level": "beginner",
+        "text": "Team sports or solo sports? Which helps you grow more?"
     },
     {
         "id": "sp-076",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think youth sports focus too much on winning early instead of lifelong joy of movement?"
+        "level": "beginner",
+        "text": "What sport did your family watch together at home?"
     },
     {
         "id": "sp-077",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a sport where mental calm under pressure matters even more than physical strength?"
+        "level": "beginner",
+        "text": "How do you stay kind when you lose a game?"
     },
     {
         "id": "sp-078",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever watched the Paralympics and felt amazed by what human determination can do?"
+        "level": "beginner",
+        "text": "Do you feel proud when you keep a healthy habit?"
     },
     {
         "id": "sp-079",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you handle losing a close match or missing a personal goal gracefully?"
+        "level": "beginner",
+        "text": "If you could learn one new sport well, which one?"
     },
     {
         "id": "sp-080",
         "category": "sports",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What makes a truly great coach or mentor in sports and in life?"
+        "level": "beginner",
+        "text": "Does a sports game bring your whole town closer?"
     },
     {
         "id": "sp-081",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think rest and recovery are just as important as pushing hard—both in sports and work?"
+        "level": "beginner",
+        "text": "What simple fitness goal makes you excited this month?"
     },
     {
         "id": "sp-082",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a fitness myth you believed for years before learning a healthier approach?"
+        "level": "beginner",
+        "text": "Did a coach or teacher ever cheer you up kindly?"
     },
     {
         "id": "sp-083",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever pushed through a tough physical challenge—like a 5K or steep climb—you doubted you could finish?"
+        "level": "beginner",
+        "text": "From 1 to 10, how much do you respect fair play?"
     },
     {
         "id": "sp-084",
         "category": "sports",
         "mood": "deep",
         "level": "intermediate",
-        "text": "How do local community sports clubs help people feel connected in big cities?"
+        "text": "What is one good lesson about teamwork that you learned from playing games or sports?"
     },
     {
         "id": "sp-085",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think esports and chess require the same mental stamina as traditional athletics?"
+        "level": "intermediate",
+        "text": "How does exercise help you handle a stressful day at work or school?"
     },
     {
         "id": "sp-086",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a sports tradition—like swapping jerseys or shaking hands—that carries real respect?"
+        "level": "intermediate",
+        "text": "What is the best moment of kindness or fair play you have seen in sports?"
     },
     {
         "id": "sp-087",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How has your relationship with exercise changed from school PE to choosing how you move today?"
+        "level": "intermediate",
+        "text": "What healthy habit would you teach a young kid for life?"
     },
     {
         "id": "sp-088",
         "category": "sports",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is a sports movie that captured the real emotional weight of dedication?"
+        "text": "Do you think every town should offer free sports fields and pools for families?"
     },
     {
         "id": "sp-089",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think competing against your own personal best is healthier than comparing to others?"
+        "level": "intermediate",
+        "text": "When did you almost stop an exercise plan but keep going instead?"
     },
     {
         "id": "sp-090",
         "category": "sports",
         "mood": "deep",
         "level": "intermediate",
-        "text": "What is a sport where age matters far less than patience and experience?"
+        "text": "What sport helps bring strangers together fastest in your country or city?"
     },
     {
         "id": "sp-091",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Have you ever helped a kid or friend learn a sport—like riding a bike or swimming—and seen their pride?"
+        "level": "intermediate",
+        "text": "How do you encourage a friend who feels shy about trying a gym or class?"
     },
     {
         "id": "sp-092",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How does a loud stadium or shared watch party create a sense of belonging?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how important is moving your body as you get older?"
     },
     {
         "id": "sp-093",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a rule change or safety improvement in sports that genuinely made a difference?"
+        "level": "intermediate",
+        "text": "Would you rather have a kind coach or a strict winning coach?"
     },
     {
         "id": "sp-094",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Do you think walking 30 minutes a day is one of the most underrated habits for long-term health?"
+        "level": "intermediate",
+        "text": "What happy memory do you have of playing a game with your parents or siblings?"
     },
     {
         "id": "sp-095",
         "category": "sports",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a setback or injury that taught you to listen closely to your body?"
+        "level": "intermediate",
+        "text": "Why do people feel so close when their country plays a world match?"
     },
     {
         "id": "sp-096",
         "category": "sports",
         "mood": "deep",
         "level": "advanced",
-        "text": "How do traditional or indigenous sports preserve cultural history?"
+        "text": "What has playing sports or staying fit taught you about being patient with your own progress?"
     },
     {
         "id": "sp-097",
         "category": "sports",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is a sport you wish had been accessible to everyone regardless of cost?"
+        "text": "How can schools make gym class fun and welcoming for kids who are not fast runners?"
     },
     {
         "id": "sp-098",
         "category": "sports",
         "mood": "deep",
         "level": "advanced",
-        "text": "How do you stay consistent with moving your body when motivation disappears?"
+        "text": "Why do you think a healthy body and a calm mind need each other every single day?"
     },
     {
         "id": "sp-099",
         "category": "sports",
         "mood": "deep",
         "level": "advanced",
-        "text": "If you could thank one coach, teammate, or PE teacher who encouraged you, what would you say?"
+        "text": "If you could watch any big sports event in the world with someone you love, which one?"
     },
     {
         "id": "sp-100",
         "category": "sports",
         "mood": "deep",
         "level": "advanced",
-        "text": "If you could get front-row tickets to any sporting event in history or the future, which one?"
+        "text": "What helps you try again when you feel slow at a sport you love?"
     },
     {
         "id": "wy-001",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather speak every human language fluently or be able to talk with animals?"
+        "level": "beginner",
+        "text": "Would you rather fly like a bird or swim like a fish?"
     },
     {
         "id": "wy-002",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather have a rewind button for awkward moments or a pause button for busy days?"
+        "level": "beginner",
+        "text": "Would you rather eat pizza every day or ice cream every day?"
     },
     {
         "id": "wy-003",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather always get green traffic lights or always find front-row parking?"
+        "level": "beginner",
+        "text": "Would you rather have a pet dragon or a pet unicorn?"
     },
     {
         "id": "wy-004",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather fight one horse-sized duck or fifty duck-sized horses?"
+        "level": "beginner",
+        "text": "Would you rather sing every sentence or dance when you walk?"
     },
     {
         "id": "wy-005",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather have a tiny robot that folds laundry or one that cleans the whole kitchen?"
+        "level": "beginner",
+        "text": "Would you rather always wear giant shoes or always wear a tiny hat?"
     },
     {
         "id": "wy-006",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather only eat breakfast food at midnight or dessert before dinner?"
+        "level": "beginner",
+        "text": "Would you rather jump on clouds or slide down rainbows?"
     },
     {
         "id": "wy-007",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather have your pet understand 50 words or understand what your pet is thinking?"
+        "level": "beginner",
+        "text": "Would you rather be super tiny or be ten feet tall?"
     },
     {
         "id": "wy-008",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather teleport to any cafe for lunch or fly first-class once a month?"
+        "level": "beginner",
+        "text": "Would you rather live in a treehouse or live on a boat?"
     },
     {
         "id": "wy-009",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather sing like a pro in the shower or take magazine-worthy photos every click?"
+        "level": "beginner",
+        "text": "Would you rather only eat sweet food or only eat salty food?"
     },
     {
         "id": "wy-010",
         "category": "wouldyourather",
         "mood": "fun",
         "level": "beginner",
-        "text": "Would you rather live in a giant treehouse or a cozy houseboat?"
+        "text": "Would you rather lose your phone or lose your favorite shoes for a day?"
     },
     {
         "id": "wy-011",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather never burn food when cooking or never spill coffee on a white shirt?"
+        "level": "beginner",
+        "text": "Would you rather hop like a frog or walk backwards for one hour?"
     },
     {
         "id": "wy-012",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather have a secret passage behind a bookshelf or a hidden rooftop garden?"
+        "level": "beginner",
+        "text": "Would you rather have blue hair or bright green hair for a week?"
     },
     {
         "id": "wy-013",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather play every board game at genius level or win every trivia night?"
+        "level": "beginner",
+        "text": "Would you rather laugh like a duck or sneeze very loudly?"
     },
     {
         "id": "wy-014",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather adopt a polite talking parrot or a super-smart golden retriever?"
+        "level": "beginner",
+        "text": "Would you rather sleep in a giant pancake or swim in warm soup?"
     },
     {
         "id": "wy-015",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather breathe underwater or glide smoothly through the air like a flying squirrel?"
+        "level": "beginner",
+        "text": "Would you rather ride a giant turtle or ride a friendly bear?"
     },
     {
         "id": "wy-016",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather have a magic backpack that weighs zero pounds or shoes that never wear out?"
+        "level": "beginner",
+        "text": "Would you rather play with ten puppies or ten tiny kittens?"
     },
     {
         "id": "wy-017",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather always have exact change in your pocket or never lose your keys and phone?"
+        "level": "beginner",
+        "text": "Would you rather skip breakfast forever or skip dinner forever?"
     },
     {
         "id": "wy-018",
         "category": "wouldyourather",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Would you rather be able to turn invisible for 10 minutes a day or jump 20 feet high?"
+        "text": "Would you rather only use chopsticks for every meal or only use a tiny spoon?"
     },
     {
         "id": "wy-019",
         "category": "wouldyourather",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Would you rather live in a world with zero mosquitoes or zero stubbed toes and paper cuts?"
+        "text": "Would you rather have a rewind button for five minutes or a fast-forward button for one hour?"
     },
     {
         "id": "wy-020",
         "category": "wouldyourather",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Would you rather have every plant you touch bloom or every recipe turn out restaurant-grade?"
+        "text": "Would you rather wear bright winter socks at the beach or sunglasses inside a dark mall?"
     },
     {
         "id": "wy-021",
         "category": "wouldyourather",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Would you rather try every street food in Asia or every pastry in Europe?"
+        "text": "Would you rather wake up with a brand-new funny accent or forget how to whisper?"
     },
     {
         "id": "wy-022",
         "category": "wouldyourather",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Would you rather have a personal chef on weekdays or a personal driver everywhere?"
+        "text": "Would you rather travel everywhere on a tiny bicycle or bounce around on a big ball?"
     },
     {
         "id": "wy-023",
         "category": "wouldyourather",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Would you rather wake up knowing a brand-new fun skill every Monday or remember every joke?"
+        "text": "Would you rather have your pet talk for ten minutes or cook dinner for you once?"
     },
     {
         "id": "wy-024",
         "category": "wouldyourather",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Would you rather only use chopsticks for a year or only use a spoon for a year?"
+        "text": "Would you rather forget to bring a jacket in winter or forget your hat in hot sun?"
     },
     {
         "id": "wy-025",
         "category": "wouldyourather",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Would you rather never wait in any checkout line again or never sit in traffic again?"
+        "text": "Would you rather swap homes with a friendly movie star or swap jobs with a baker?"
     },
     {
         "id": "wy-026",
         "category": "wouldyourather",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Would you rather spend a day volunteering at a puppy sanctuary or a chocolate factory?"
+        "text": "Would you rather only take selfies with funny faces or never use filters on any photo?"
     },
     {
         "id": "wy-027",
         "category": "wouldyourather",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Would you rather have super-fast reading speed or effortless calligraphy handwriting?"
+        "text": "Would you rather have free coffee for life or free movie tickets for the next ten years?"
     },
     {
         "id": "wy-028",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "advanced",
-        "text": "Would you rather live next door to your best friend or next door to the best bakery in town?"
+        "level": "intermediate",
+        "text": "Would you rather eat breakfast foods at midnight or eat spicy noodles at seven in the morning?"
     },
     {
         "id": "wy-029",
         "category": "wouldyourather",
         "mood": "fun",
         "level": "intermediate",
-        "text": "Would you rather watch a meteor shower from a desert or northern lights from a glass igloo?"
+        "text": "Would you rather be famous on a cooking show or win a funny dance contest on TV?"
     },
     {
         "id": "wy-030",
         "category": "wouldyourather",
         "mood": "fun",
         "level": "advanced",
-        "text": "Would you rather have unlimited phone battery forever or perfect fast Wi-Fi everywhere?"
+        "text": "Would you rather spend one day inside your favorite video game or inside your favorite cartoon movie?"
     },
     {
         "id": "wy-031",
         "category": "wouldyourather",
         "mood": "fun",
         "level": "advanced",
-        "text": "Would you rather only wear sneakers forever or only wear cozy slippers everywhere?"
+        "text": "Would you rather hear soft music whenever you walk in or see flowers fall when you laugh?"
     },
     {
         "id": "wy-032",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather trade jobs with a museum curator for a week or a wildlife photographer?"
+        "level": "advanced",
+        "text": "Would you rather have a chef cook your favorite meal daily or a robot clean your home?"
     },
     {
         "id": "wy-033",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather hear every favorite song as if for the first time or relive your best meal?"
+        "level": "advanced",
+        "text": "Would you rather go back to try old street food or forward to ride flying cars?"
     },
     {
         "id": "wy-034",
         "category": "wouldyourather",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "Would you rather ask the next question in this room or answer two rapid-fire questions?"
+        "level": "advanced",
+        "text": "Would you rather send zero smiley faces for a year or only funny stickers for a month?"
     },
     {
         "id": "wy-035",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Would you rather always get 10 extra minutes to sleep or 10 extra minutes for morning coffee?"
+        "level": "beginner",
+        "text": "Would you rather drink hot tea or drink iced coffee today?"
     },
     {
         "id": "wy-036",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Would you rather live in a cozy mountain cabin or a bright apartment overlooking the ocean?"
+        "level": "beginner",
+        "text": "Would you rather read a good book or watch a movie?"
     },
     {
         "id": "wy-037",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Would you rather live where it is crisp autumn all year or gentle spring all year?"
+        "level": "beginner",
+        "text": "Would you rather take a long nap or take a warm bath?"
     },
     {
         "id": "wy-038",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Would you rather spend a rainy Sunday reading by a fireplace or baking with friends?"
+        "level": "beginner",
+        "text": "Would you rather stay in bed late or watch the sunrise?"
     },
     {
         "id": "wy-039",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Would you rather never have to do laundry again or never have to wash dishes again?"
+        "level": "beginner",
+        "text": "Would you rather live in a warm town or a cool town?"
     },
     {
         "id": "wy-040",
         "category": "wouldyourather",
         "mood": "chill",
         "level": "beginner",
-        "text": "Would you rather wake up to ocean waves or forest birds every morning?"
+        "text": "Would you rather hear soft piano music or hear soft rain?"
     },
     {
         "id": "wy-041",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Would you rather spend a month on a scenic train across continents or on a calm sailboat?"
+        "level": "beginner",
+        "text": "Would you rather eat breakfast in bed or dinner on a balcony?"
     },
     {
         "id": "wy-042",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Would you rather own a cozy neighborhood bookstore or a quiet corner coffee shop?"
+        "level": "beginner",
+        "text": "Would you rather travel by slow train or travel by car?"
     },
     {
         "id": "wy-043",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Would you rather have a giant sunroom full of plants or a private movie room at home?"
+        "level": "beginner",
+        "text": "Would you rather sit by a fireplace or sit under a tree?"
     },
     {
         "id": "wy-044",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Would you rather always have fresh warm bread at home or fresh ripe fruit?"
+        "level": "beginner",
+        "text": "Would you rather bake cookies at home or visit a bakery?"
     },
     {
         "id": "wy-045",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Would you rather spend a whole day in a giant library or a giant botanical garden?"
+        "level": "beginner",
+        "text": "Would you rather draw with pencils or paint with water colors?"
     },
     {
         "id": "wy-046",
         "category": "wouldyourather",
         "mood": "chill",
         "level": "beginner",
-        "text": "Would you rather work four 10-hour days or five 7-hour days?"
+        "text": "Would you rather wear soft pajamas all day or cozy sweaters?"
     },
     {
         "id": "wy-047",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Would you rather spend New Year's Eve in a snowy chalet or on a warm beach?"
+        "level": "beginner",
+        "text": "Would you rather visit a quiet library or a quiet cafe?"
     },
     {
         "id": "wy-048",
         "category": "wouldyourather",
         "mood": "chill",
         "level": "beginner",
-        "text": "Would you rather host a weekly game night or a weekly potluck dinner?"
+        "text": "Would you rather have a sunny window or a soft big sofa?"
     },
     {
         "id": "wy-049",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Would you rather travel with one light backpack or one organized suitcase?"
+        "level": "beginner",
+        "text": "Would you rather smell fresh bread or smell fresh flowers?"
     },
     {
         "id": "wy-050",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Would you rather have unlimited museum passes worldwide or unlimited national park passes?"
+        "level": "beginner",
+        "text": "Would you rather stay home on Friday or have a calm dinner out?"
     },
     {
         "id": "wy-051",
         "category": "wouldyourather",
         "mood": "chill",
         "level": "beginner",
-        "text": "Would you rather read one amazing 1,000-page novel or ten great 100-page books?"
+        "text": "Would you rather keep a window open or keep a fan on?"
     },
     {
         "id": "wy-052",
         "category": "wouldyourather",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Would you rather listen to one great playlist on a road trip or have calm conversation?"
+        "text": "Would you rather spend a rainy weekend baking warm bread or watching old favorite movies?"
     },
     {
         "id": "wy-053",
         "category": "wouldyourather",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Would you rather never run out of hot water in the shower or always have cool pillows?"
+        "text": "Would you rather have a four-day work week or have longer summer holidays every year?"
     },
     {
         "id": "wy-054",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "advanced",
-        "text": "Would you rather spend a week offline in a quiet cabin or a week exploring a lively new city?"
+        "level": "intermediate",
+        "text": "Would you rather live in a sunny flat near shops or a peaceful cabin by a river?"
     },
     {
         "id": "wy-055",
         "category": "wouldyourather",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Would you rather have a week off every three months or one full month off every year?"
+        "text": "Would you rather always find the best window seat on trains or always have green lights?"
     },
     {
         "id": "wy-056",
         "category": "wouldyourather",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Would you rather live in a walkable historic old town or a sleek modern neighborhood?"
+        "text": "Would you rather spend a calm evening chatting around a campfire or playing simple board games?"
     },
     {
         "id": "wy-057",
         "category": "wouldyourather",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Would you rather experience zero jet lag when traveling or always get free window seats?"
+        "text": "Would you rather have fresh sheets every single night or a perfect warm cup of tea waiting?"
     },
     {
         "id": "wy-058",
         "category": "wouldyourather",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Would you rather only drink water and tea forever or only drink water and coffee forever?"
+        "text": "Would you rather visit a cozy flower market in the morning or a quiet night market?"
     },
     {
         "id": "wy-059",
         "category": "wouldyourather",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Would you rather give up cheese for a year or give up chocolate for a year?"
+        "text": "Would you rather always have ten extra minutes in the morning or fall asleep in two minutes?"
     },
     {
         "id": "wy-060",
         "category": "wouldyourather",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Would you rather fall asleep in 60 seconds every night or wake up instantly refreshed?"
+        "text": "Would you rather take slow photo walks in a new town or sit at cafes and watch people?"
     },
     {
         "id": "wy-061",
         "category": "wouldyourather",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Would you rather have an extra hour every evening or an extra weekend day once a month?"
+        "text": "Would you rather own a tiny cozy bookstore or own a small sunny cafe near the park?"
     },
     {
         "id": "wy-062",
         "category": "wouldyourather",
         "mood": "chill",
         "level": "intermediate",
-        "text": "Would you rather learn to sail a small boat or learn to paint landscapes well?"
+        "text": "Would you rather listen to one calm song on repeat or listen to new music every week?"
     },
     {
         "id": "wy-063",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Would you rather visit Antarctica for a week or the Amazon rainforest for a week?"
+        "level": "advanced",
+        "text": "Would you rather live somewhere where it feels like mild spring all year or enjoy four clear seasons?"
     },
     {
         "id": "wy-064",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "beginner",
-        "text": "Would you rather keep a paper travel journal or a digital photo album?"
+        "level": "advanced",
+        "text": "Would you rather enjoy a quiet weekend with no phone or take a fun trip with friends?"
     },
     {
         "id": "wy-065",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Would you rather eat only savory meals for a week or only sweet treats for a week?"
+        "level": "advanced",
+        "text": "Would you rather work in a sunny home room or work in a quiet cafe every day?"
     },
     {
         "id": "wy-066",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Would you rather live in a bustling city center with zero commute or a quiet village nearby?"
+        "level": "advanced",
+        "text": "Would you rather cook one big homemade dinner for a few friends or order tasty takeout and relax?"
     },
     {
         "id": "wy-067",
         "category": "wouldyourather",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "Would you rather have your home always stay tidy or your fridge always stocked with fresh food?"
+        "level": "advanced",
+        "text": "Would you rather rest in a quiet village or visit a bright little town by the sea?"
     },
     {
         "id": "wy-068",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather travel 100 years into the past to observe or 100 years into the future?"
+        "level": "beginner",
+        "text": "Would you rather give a big hug or hear kind words?"
     },
     {
         "id": "wy-069",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather talk with your 10-year-old self for 15 minutes or your 80-year-old self?"
+        "level": "beginner",
+        "text": "Would you rather have one best friend or five good friends?"
     },
     {
         "id": "wy-070",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather be famous for inventing something useful or quietly wealthy with total privacy?"
+        "level": "beginner",
+        "text": "Would you rather get a handwritten letter or a surprise phone call?"
     },
     {
         "id": "wy-071",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather always know when someone is telling the truth or always give wise advice?"
+        "level": "beginner",
+        "text": "Would you rather help a friend move or cook them dinner?"
     },
     {
         "id": "wy-072",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "Would you rather have a great sense of humor or endless patience?"
+        "level": "beginner",
+        "text": "Would you rather always tell the truth or always stay polite?"
     },
     {
         "id": "wy-073",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather master every musical instrument or master every language on Earth?"
+        "level": "beginner",
+        "text": "Would you rather be very smart or be very kind?"
     },
     {
         "id": "wy-074",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather always know the right comforting thing to say or always pick the perfect gift?"
+        "level": "beginner",
+        "text": "Would you rather visit your past or meet your future self?"
     },
     {
         "id": "wy-075",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather write a novel that changes how people think or compose a timeless symphony?"
+        "level": "beginner",
+        "text": "Would you rather teach children or help take care of animals?"
     },
     {
         "id": "wy-076",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather spend a year traveling solo learning about yourself or in one city building deep community?"
+        "level": "beginner",
+        "text": "Would you rather share your time or share your favorite things?"
     },
     {
         "id": "wy-077",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather forget every embarrassing memory or keep every memory—good and awkward—as lessons?"
+        "level": "beginner",
+        "text": "Would you rather keep a promise or say sorry quickly?"
     },
     {
         "id": "wy-078",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather have dinner with a famous historical thinker or your great-great-grandparents?"
+        "level": "beginner",
+        "text": "Would you rather have more free time or have more money?"
     },
     {
         "id": "wy-079",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather be remembered as the funniest person in people's lives or the kindest?"
+        "level": "beginner",
+        "text": "Would you rather live near your family or see the world?"
     },
     {
         "id": "wy-080",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather know how much time any goal will take or never fear starting something new?"
+        "level": "beginner",
+        "text": "Would you rather be a good listener or a good speaker?"
     },
     {
         "id": "wy-081",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather eliminate one global problem—like clean water shortage—or double human empathy?"
+        "level": "beginner",
+        "text": "Would you rather learn from books or learn from people?"
     },
     {
         "id": "wy-082",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather live without music for a year or live without books and films for a year?"
+        "level": "beginner",
+        "text": "Would you rather save every photo or remember every happy song?"
     },
     {
         "id": "wy-083",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather have total clarity about your next five years or keep life full of surprises?"
+        "level": "beginner",
+        "text": "Would you rather make someone laugh or make someone feel calm?"
     },
     {
         "id": "wy-084",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather mend one broken relationship from your past or meet a future lifelong friend today?"
+        "level": "intermediate",
+        "text": "Would you rather speak every language in the world or play every musical instrument well?"
     },
     {
         "id": "wy-085",
         "category": "wouldyourather",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Would you rather explore the deepest ocean floor or walk on the moon?"
+        "text": "Would you rather always know how to cheer up a friend or always know the right advice?"
     },
     {
         "id": "wy-086",
         "category": "wouldyourather",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Would you rather be fluent in sign language or fluent in Braille?"
+        "text": "Would you rather spend your birthday with a big party or with just two loved ones?"
     },
     {
         "id": "wy-087",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather always speak your mind bravely or always listen so deeply people feel healed?"
+        "level": "intermediate",
+        "text": "Would you rather give a gift you made by hand or pay for a fun trip together?"
     },
     {
         "id": "wy-088",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather live a long, quiet, peaceful life or a shorter life packed with wild adventures?"
+        "level": "intermediate",
+        "text": "Would you rather have a job you love with simple pay or a boring job with high pay?"
     },
     {
         "id": "wy-089",
         "category": "wouldyourather",
         "mood": "deep",
         "level": "intermediate",
-        "text": "Would you rather give up smartphones forever or give up air travel forever?"
+        "text": "Would you rather meet a wise teacher or talk with your older self for an hour?"
     },
     {
         "id": "wy-090",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather know every answer about space or every answer about human history?"
+        "level": "intermediate",
+        "text": "Would you rather live in one happy town all your life or try living in three different countries?"
     },
     {
         "id": "wy-091",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather inherit a thriving family business or build something tiny from scratch?"
+        "level": "intermediate",
+        "text": "Would you rather forgive quickly to feel peaceful or talk everything out slowly first?"
     },
     {
         "id": "wy-092",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather always forgive easily or never hold a grudge in the first place?"
+        "level": "intermediate",
+        "text": "Would you rather keep a childhood home forever or build a new family home from zero?"
     },
     {
         "id": "wy-093",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather teach a skill to 1,000 strangers or mentor one person who changes a community?"
+        "level": "intermediate",
+        "text": "Would you rather be remembered for being really funny or for being really helpful and kind?"
     },
     {
         "id": "wy-094",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather live in a world with total honesty (even when it stings) or gentle diplomacy?"
+        "level": "intermediate",
+        "text": "Would you rather have ten extra days with old friends or make ten great new friends this year?"
     },
     {
         "id": "wy-095",
         "category": "wouldyourather",
         "mood": "deep",
-        "level": "advanced",
-        "text": "Would you rather relive one favorite day of your life or preview one joyful day ten years ahead?"
+        "level": "intermediate",
+        "text": "Would you rather read people's happy thoughts for a day or never feel shy meeting strangers again?"
     },
     {
         "id": "wy-096",
         "category": "wouldyourather",
         "mood": "deep",
         "level": "advanced",
-        "text": "Would you rather master your emotions in hard moments or never procrastinate again?"
+        "text": "Would you rather relive one wonderful childhood summer or skip ahead to see your happiest day next year?"
     },
     {
         "id": "wy-097",
         "category": "wouldyourather",
         "mood": "deep",
         "level": "advanced",
-        "text": "Would you rather solve an unsolved historical mystery or discover a peaceful new species?"
+        "text": "Would you rather help a local school for a year or travel to learn new ways of life?"
     },
     {
         "id": "wy-098",
         "category": "wouldyourather",
         "mood": "deep",
         "level": "advanced",
-        "text": "Would you rather build something physical that lasts 100 years or inspire one person who passes it on?"
+        "text": "Would you rather be very brave when trying new things or very calm when plans suddenly change?"
     },
     {
         "id": "wy-099",
         "category": "wouldyourather",
         "mood": "deep",
         "level": "advanced",
-        "text": "Would you rather have unlimited time with the people you love or unlimited resources to help them?"
+        "text": "Would you rather give kids free books or build a bright safe park for families?"
     },
     {
         "id": "wy-100",
         "category": "wouldyourather",
         "mood": "deep",
         "level": "advanced",
-        "text": "Would you rather start over at age 18 knowing what you know now, or keep moving forward from today?"
+        "text": "Would you rather know what makes loved ones smile or always have extra time with them?"
     },
     {
         "id": "dr-001",
         "category": "dreams",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you won a tiny eccentric million-dollar prize that could ONLY fund a fun project, what do you build?"
+        "level": "beginner",
+        "text": "If you had 1,000 dollars today, what would you buy?"
     },
     {
         "id": "dr-002",
         "category": "dreams",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could open a quirky little cafe, bookstore, or studio with zero risk, what is its fun theme?"
+        "level": "beginner",
+        "text": "Big city or quiet island for your dream home?"
     },
     {
         "id": "dr-003",
         "category": "dreams",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a slightly wild bucket-list item—like riding a hot air balloon or learning circus trapeze—you want to try?"
+        "level": "beginner",
+        "text": "What superpower do you want to have?"
     },
     {
         "id": "dr-004",
         "category": "dreams",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could spend one summer working at a lighthouse, bakery, or national park just for the story, which?"
+        "level": "beginner",
+        "text": "Would you rather visit space or visit the deep ocean?"
     },
     {
         "id": "dr-005",
         "category": "dreams",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could invent a brand-new world holiday everyone celebrates, what do we do on that day?"
+        "level": "beginner",
+        "text": "From 1 to 10, how much do you want a robot helper?"
     },
     {
         "id": "dr-006",
         "category": "dreams",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a fun, random skill—like latte art, juggling, or moonwalking—you still want to check off?"
+        "level": "beginner",
+        "text": "If you could fly, where would you eat lunch today?"
     },
     {
         "id": "dr-007",
         "category": "dreams",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could safely float in zero gravity for ten minutes, are you doing backflips or eating floating snacks?"
+        "level": "beginner",
+        "text": "What country is first on your travel wish list?"
     },
     {
         "id": "dr-008",
         "category": "dreams",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could build an epic treehouse or secret cabin with friends, where does it sit?"
+        "level": "beginner",
+        "text": "Do you want to learn to cook a famous dish?"
     },
     {
         "id": "dr-009",
         "category": "dreams",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a festival—like lantern festivals, carnival, or tomato throwing—you want to dance at once?"
+        "level": "beginner",
+        "text": "What crazy job did you dream of as a kid?"
     },
     {
         "id": "dr-010",
         "category": "dreams",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could live in two completely opposite cities six months each every year, which two?"
+        "level": "beginner",
+        "text": "Pool in the yard or a home movie room?"
     },
     {
         "id": "dr-011",
         "category": "dreams",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a childhood dream job—like pirate, ice-cream tester, or astronaut—that still sounds pretty cool?"
+        "level": "beginner",
+        "text": "If you opened a cute shop, what would you sell?"
     },
     {
         "id": "dr-012",
         "category": "dreams",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could throw a giant surprise party or dream dinner for everyone you love, what is the theme?"
+        "level": "beginner",
+        "text": "From 1 to 10, how badly do you want a magic door?"
     },
     {
         "id": "dr-013",
         "category": "dreams",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a ridiculous Guinness World Record you jokingly think you could train for?"
+        "level": "beginner",
+        "text": "What fun skill do you want to learn for parties?"
     },
     {
         "id": "dr-014",
         "category": "dreams",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could swap lives with any cool profession for one fun month—wildlife diver or film set designer—which?"
+        "level": "beginner",
+        "text": "Would you rather ride in a balloon or drive a fast boat?"
     },
     {
         "id": "dr-015",
         "category": "dreams",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a bucket-list road trip vehicle—vintage campervan, sleeper train, or sailboat?"
+        "level": "beginner",
+        "text": "Do people in your country dream of buying a house early?"
     },
     {
         "id": "dr-016",
         "category": "dreams",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could add one fun, impossible room to your dream home—like an indoor slide or bowling lane—what?"
+        "level": "beginner",
+        "text": "What funny pet would live in your dream house?"
     },
     {
         "id": "dr-017",
         "category": "dreams",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a food tour dream—like eating pasta in ten Italian towns—you would love to do?"
+        "level": "beginner",
+        "text": "If your dream came true tonight, who would you call first?"
     },
     {
         "id": "dr-018",
         "category": "dreams",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could attend any live concert, comedy special, or sports final with front-row seats, which?"
+        "text": "If you won 1,000 dollars for fun this weekend, what would you do?"
     },
     {
         "id": "dr-019",
         "category": "dreams",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a silly talent show act you wish you had the confidence to perform once?"
+        "text": "What funny room would you add inside your dream house just for laughs?"
     },
     {
         "id": "dr-020",
         "category": "dreams",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could take one fictional adventure—like riding a dragon or exploring Hogwarts—for real, which?"
+        "level": "intermediate",
+        "text": "Do you have a small dream you talk about a lot but never start?"
     },
     {
         "id": "dr-021",
         "category": "dreams",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a hobby you are saving for 'someday' that sounds ridiculously entertaining?"
+        "text": "Would you rather own a funny talking car or a self-packing bag?"
     },
     {
         "id": "dr-022",
         "category": "dreams",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could host a huge potluck with friends from five different countries, what chaos happens in the kitchen?"
+        "level": "intermediate",
+        "text": "What fun adventure do you hope to try on a trip someday?"
     },
     {
         "id": "dr-023",
         "category": "dreams",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a goofy goal on your bucket list that always makes people smile when you say it?"
+        "text": "If you could play one musical instrument tomorrow, which would you pick?"
     },
     {
         "id": "dr-024",
         "category": "dreams",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could learn one dance style to stun everyone at a wedding, which style?"
+        "text": "What dream trip do you and your friends always joke about taking together one day?"
     },
     {
         "id": "dr-025",
         "category": "dreams",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a dream weekend getaway with zero alarms and unlimited pastries?"
+        "text": "From 1 to 10, would you enjoy sleeping in a warm snow cabin?"
     },
     {
         "id": "dr-026",
         "category": "dreams",
         "mood": "fun",
         "level": "intermediate",
-        "text": "If you could design a board game or app with friends purely for laughs, what is it about?"
+        "text": "What funny superpower would make your daily morning routine ten times easier?"
     },
     {
         "id": "dr-027",
         "category": "dreams",
         "mood": "fun",
         "level": "intermediate",
-        "text": "What is a cool museum, theme park, or natural wonder you want to visit like a kid again?"
+        "text": "If you won a big prize, would you tell your friends or stay quiet?"
     },
     {
         "id": "dr-028",
         "category": "dreams",
         "mood": "fun",
-        "level": "advanced",
-        "text": "If you could instantly play one instrument around a campfire tonight, which instrument?"
+        "level": "intermediate",
+        "text": "What famous movie place do you wish you could actually visit for a weekend?"
     },
     {
         "id": "dr-029",
         "category": "dreams",
         "mood": "fun",
-        "level": "advanced",
-        "text": "What is a movie-scene moment—like driving along coastal cliffs at sunset—you want to recreate?"
+        "level": "intermediate",
+        "text": "Do young people in your country mostly dream about traveling or starting a small business?"
     },
     {
         "id": "dr-030",
         "category": "dreams",
         "mood": "fun",
         "level": "advanced",
-        "text": "If you had a magic passport with unlimited free train rides for a year, where do you ride first?"
+        "text": "If you had 10,000 dollars for one day to make friends smile, what would you do?"
     },
     {
         "id": "dr-031",
         "category": "dreams",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "What is a fun 30-day challenge—like trying a new fruit daily—you would actually enjoy?"
+        "level": "advanced",
+        "text": "What funny dream from when you were ten still makes you laugh today?"
     },
     {
         "id": "dr-032",
         "category": "dreams",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could spend a day behind the scenes at any studio, zoo, or bakery, where?"
+        "level": "advanced",
+        "text": "If you opened a fun cafe with a silly theme, what would it look like?"
     },
     {
         "id": "dr-033",
         "category": "dreams",
         "mood": "fun",
-        "level": "beginner",
-        "text": "What is a dream birthday trip you would love to plan?"
+        "level": "advanced",
+        "text": "What simple everyday superpower like never dropping your phone would you secretly love to have?"
     },
     {
         "id": "dr-034",
         "category": "dreams",
         "mood": "fun",
-        "level": "intermediate",
-        "text": "If you could make one harmless fun wish for everyone in this room right now, what happens?"
+        "level": "advanced",
+        "text": "If you could visit any city for dinner every Friday, where would you go first?"
     },
     {
         "id": "dr-035",
         "category": "dreams",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a peaceful place in the world you feel almost certain you will visit one day?"
+        "level": "beginner",
+        "text": "What does your dream bedroom look like?"
     },
     {
         "id": "dr-036",
         "category": "dreams",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What kind of home—city loft, countryside cottage, coastal house—do you picture yourself relaxing in?"
+        "level": "beginner",
+        "text": "What quiet place do you want to visit someday?"
     },
     {
         "id": "dr-037",
         "category": "dreams",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a language you would love to speak comfortably five years from now?"
+        "level": "beginner",
+        "text": "Do you write your dreams down in a notebook?"
     },
     {
         "id": "dr-038",
         "category": "dreams",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "If you could design a quiet reading nook or creative corner in your future home, what is inside?"
+        "level": "beginner",
+        "text": "Small cozy house or big modern house? Why?"
     },
     {
         "id": "dr-039",
         "category": "dreams",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a peaceful retirement hobby you already look forward to having?"
+        "text": "What new language do you want to speak nicely?"
     },
     {
         "id": "dr-040",
         "category": "dreams",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a scenic train journey across a continent you would love to ride slowly?"
+        "level": "beginner",
+        "text": "From 1 to 10, how much do you like daydreaming?"
     },
     {
         "id": "dr-041",
         "category": "dreams",
         "mood": "chill",
-        "level": "advanced",
-        "text": "If you could take a gentle three-month sabbatical just to read, walk, and cook, how does a day look?"
+        "level": "beginner",
+        "text": "If you could live in any country, where would you go?"
     },
     {
         "id": "dr-042",
         "category": "dreams",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a cooking or baking milestone—like sourdough bread or handmade pasta—you want to master?"
+        "level": "beginner",
+        "text": "Do you want a garden at your future home?"
     },
     {
         "id": "dr-043",
         "category": "dreams",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "If you could plant a small orchard or flower garden, what three things would you plant first?"
+        "level": "beginner",
+        "text": "What gentle hobby do you want to try soon?"
     },
     {
         "id": "dr-044",
         "category": "dreams",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a country whose everyday cafe and neighborhood life you want to experience for a month?"
+        "level": "beginner",
+        "text": "Seaside town or snowy village for a long trip?"
     },
     {
         "id": "dr-045",
         "category": "dreams",
         "mood": "chill",
         "level": "beginner",
-        "text": "What is a calm morning routine you hope to build for yourself?"
+        "text": "Would you rather live near friends or near the beach?"
     },
     {
         "id": "dr-046",
         "category": "dreams",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a skill on your bucket list—like photography, gardening, or swimming—you want to learn slowly?"
+        "level": "beginner",
+        "text": "How do you imagine a peaceful morning in five years?"
     },
     {
         "id": "dr-047",
         "category": "dreams",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a sunrise or sunset you want to watch from a specific place in the world?"
+        "level": "beginner",
+        "text": "What food from another country do you dream of tasting?"
     },
     {
         "id": "dr-048",
         "category": "dreams",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "If you could have a tiny second cabin somewhere quiet, where would it be?"
+        "level": "beginner",
+        "text": "Would you rather have a big kitchen or a sunny porch?"
     },
     {
         "id": "dr-049",
         "category": "dreams",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a small personal luxury you hope to treat yourself to after reaching a goal?"
+        "level": "beginner",
+        "text": "What simple wish do you have for next weekend?"
     },
     {
         "id": "dr-050",
         "category": "dreams",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a book or journal project—like filling a travel sketchbook—you want to start?"
+        "level": "beginner",
+        "text": "Do you like to plan trips early or decide later?"
     },
     {
         "id": "dr-051",
         "category": "dreams",
         "mood": "chill",
-        "level": "advanced",
-        "text": "What is an outdoor skill—stargazing, kayaking, identifying birds—you want to get comfortable with?"
+        "level": "beginner",
+        "text": "From 1 to 10, how excited are you for next year?"
     },
     {
         "id": "dr-052",
         "category": "dreams",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a milestone you want to celebrate before your next birthday?"
+        "level": "intermediate",
+        "text": "What simple skill like baking or painting do you want to learn?"
     },
     {
         "id": "dr-053",
         "category": "dreams",
         "mood": "chill",
         "level": "intermediate",
-        "text": "If you could take any university class purely for fun with zero exams, what subject?"
+        "text": "If you could take one slow month off work, how would you spend your days?"
     },
     {
         "id": "dr-054",
         "category": "dreams",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a friend you met online or abroad whom you hope to visit in person one day?"
+        "text": "What three small things would definitely be inside your dream living room?"
     },
     {
         "id": "dr-055",
         "category": "dreams",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a cozy neighborhood tradition—like a weekend book swap—you would love to start?"
+        "text": "Where in your own country do you still hope to travel for a quiet holiday?"
     },
     {
         "id": "dr-056",
         "category": "dreams",
         "mood": "chill",
-        "level": "beginner",
-        "text": "What is a museum exhibition, play, or symphony you hope to see someday?"
+        "level": "intermediate",
+        "text": "Do you think your dreams right now are bigger or simpler than five years ago?"
     },
     {
         "id": "dr-057",
         "category": "dreams",
         "mood": "chill",
         "level": "intermediate",
-        "text": "If you could spend a winter somewhere snowy or a year somewhere sunny, which calls to you?"
+        "text": "What is one calm thing you want to do in life before you turn sixty?"
     },
     {
         "id": "dr-058",
         "category": "dreams",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a habit you hope feels completely natural to you a year from now?"
+        "text": "Would you rather take a long pretty train ride or sail between islands?"
     },
     {
         "id": "dr-059",
         "category": "dreams",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a small, realistic dream you could actually begin this very weekend?"
+        "text": "How do you usually spend quiet time when you imagine your future life?"
     },
     {
         "id": "dr-060",
         "category": "dreams",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a dream meal—cooked by someone special or in a peaceful spot—you want to enjoy?"
+        "text": "What handmade art from your country do you wish you could make?"
     },
     {
         "id": "dr-061",
         "category": "dreams",
         "mood": "chill",
         "level": "intermediate",
-        "text": "If you could keep a travel journal filled with stamps and notes, where is page one?"
+        "text": "If you had 500 dollars only for learning something relaxing, what class would you pick?"
     },
     {
         "id": "dr-062",
         "category": "dreams",
         "mood": "chill",
         "level": "intermediate",
-        "text": "What is a daily lifestyle shift—like living near water or walking to shops—you dream about?"
+        "text": "From 1 to 10, how close are you to the daily routine you dream about?"
     },
     {
         "id": "dr-063",
         "category": "dreams",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a subject you want to explore deeply just out of pure curiosity?"
+        "level": "advanced",
+        "text": "When you picture a happy normal Tuesday ten years from now, what does your day look like?"
     },
     {
         "id": "dr-064",
         "category": "dreams",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "If you could collect experiences instead of things, what experience is next?"
+        "level": "advanced",
+        "text": "What place have you only seen in photos or videos that you keep hoping to walk through someday?"
     },
     {
         "id": "dr-065",
         "category": "dreams",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a peaceful personal goal that matters to you even if it sounds simple?"
+        "level": "advanced",
+        "text": "How do you balance working toward a big future plan while still enjoying your calm life right now?"
     },
     {
         "id": "dr-066",
         "category": "dreams",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "What is a small step toward one of your dreams that you can take this week?"
+        "level": "advanced",
+        "text": "If you could live in another country for six months to learn daily life, where?"
     },
     {
         "id": "dr-067",
         "category": "dreams",
         "mood": "chill",
-        "level": "intermediate",
-        "text": "If you could check off three realistic bucket-list items in the next two years, which three?"
+        "level": "advanced",
+        "text": "What small comfort at home would make you feel like your dream life had already started?"
     },
     {
         "id": "dr-068",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is one big dream you have carried since you were young that still feels true to who you are?"
+        "level": "beginner",
+        "text": "What is one kind wish you have for your family?"
     },
     {
         "id": "dr-069",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you had zero fear of failing or looking foolish, what meaningful project would you start tomorrow?"
+        "level": "beginner",
+        "text": "What dream from your childhood already came true?"
     },
     {
         "id": "dr-070",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you imagine an ideal ordinary day in your life ten years from now?"
+        "level": "beginner",
+        "text": "Do you like to tell friends about your big goals?"
     },
     {
         "id": "dr-071",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What does 'living a rich, meaningful life' mean to you beyond money or titles?"
+        "level": "beginner",
+        "text": "Who always believes in you and your dreams?"
     },
     {
         "id": "dr-072",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you could write a letter to yourself five years in the future, what do you hope is true?"
+        "level": "beginner",
+        "text": "What is one thing you really want to do in life?"
     },
     {
         "id": "dr-073",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you could create or fund something that helps thousands of strangers, what would it be?"
+        "level": "beginner",
+        "text": "From 1 to 10, how hopeful are you about tomorrow?"
     },
     {
         "id": "dr-074",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What kind of legacy—big or quiet—would make you feel proud to leave behind?"
+        "level": "beginner",
+        "text": "If you could help one group of people, who?"
     },
     {
         "id": "dr-075",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you want people to feel after spending an hour talking with you?"
+        "level": "beginner",
+        "text": "Would you rather have a simple happy life or a rich life?"
     },
     {
         "id": "dr-076",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you could take the people you love most on one unforgettable trip, where and why?"
+        "level": "beginner",
+        "text": "Where do you want to take your parents someday?"
     },
     {
         "id": "dr-077",
         "category": "dreams",
         "mood": "deep",
-        "level": "intermediate",
-        "text": "What is a dream you gave yourself permission to chase only recently?"
+        "level": "beginner",
+        "text": "What good wish do you have for your hometown?"
     },
     {
         "id": "dr-078",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is something you want to look back on at age 80 and say 'I am so glad I tried that'?"
+        "level": "beginner",
+        "text": "Do you think it is ever too late to learn?"
     },
     {
         "id": "dr-079",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you could witness one major positive breakthrough for humanity in your lifetime, what?"
+        "level": "beginner",
+        "text": "What kind of person do you hope to become?"
     },
     {
         "id": "dr-080",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a fear you hope to look back on a few years from now and smile about overcoming?"
+        "level": "beginner",
+        "text": "What is one small step toward your dream today?"
     },
     {
         "id": "dr-081",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a milestone you never thought you would reach—that you have already passed?"
+        "level": "beginner",
+        "text": "Did a teacher ever give you a big dream?"
     },
     {
         "id": "dr-082",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you could mentor younger students or beginners one day, what life lesson do you pass on?"
+        "level": "beginner",
+        "text": "Would you rather build a school or plant a forest?"
     },
     {
         "id": "dr-083",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a bold career or creative leap you have quietly thought about taking?"
+        "level": "beginner",
+        "text": "From 1 to 10, how proud are you of your growth?"
     },
     {
         "id": "dr-084",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you tell the difference between a dream that is truly yours and one borrowed from others?"
+        "level": "intermediate",
+        "text": "What dream do you want to reach to thank your family?"
     },
     {
         "id": "dr-085",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a childhood dream that evolved into something wiser as you grew up?"
+        "level": "intermediate",
+        "text": "How do you stay hopeful when a big plan takes a long time?"
     },
     {
         "id": "dr-086",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you could volunteer a whole year for one cause you care deeply about, which cause?"
+        "level": "intermediate",
+        "text": "If you could build one free place for your town, what would it be?"
     },
     {
         "id": "dr-087",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is one thing you want to be braver about in the next twelve months?"
+        "level": "intermediate",
+        "text": "What goal are you quietly proud of reaching in the last two or three years?"
     },
     {
         "id": "dr-088",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a family or community tradition you want to start for future generations?"
+        "level": "intermediate",
+        "text": "Do you think parents in your country let kids follow their own dreams more now?"
     },
     {
         "id": "dr-089",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you could help solve one everyday struggle in your hometown, what would you fix?"
+        "level": "intermediate",
+        "text": "What do you want to do in life that feels a bit scary?"
     },
     {
         "id": "dr-090",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a quiet dream you worked toward when nobody else even knew you were trying?"
+        "level": "intermediate",
+        "text": "If you won lots of money, how would you help people near you?"
     },
     {
         "id": "dr-091",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How do you keep big dreams alive when everyday responsibilities take most of your energy?"
+        "level": "intermediate",
+        "text": "Who is someone in your life whose kind words helped you believe in yourself more?"
     },
     {
         "id": "dr-092",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is one quality inside yourself you hope never fades no matter how old you get?"
+        "level": "intermediate",
+        "text": "From 1 to 10, how brave do you feel when trying something totally new?"
     },
     {
         "id": "dr-093",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "If you could restore one threatened natural habitat or endangered species completely, which?"
+        "level": "intermediate",
+        "text": "What advice would you give to your sixteen-year-old self about dreams and patience?"
     },
     {
         "id": "dr-094",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "What is a dream conversation you would love to have with someone you deeply admire?"
+        "level": "intermediate",
+        "text": "What meaningful skill do you hope to pass on to younger people someday?"
     },
     {
         "id": "dr-095",
         "category": "dreams",
         "mood": "deep",
-        "level": "advanced",
-        "text": "How has meeting people from other countries expanded what you believe is possible for your life?"
+        "level": "intermediate",
+        "text": "When you imagine your older self smiling, what made that life good?"
     },
     {
         "id": "dr-096",
         "category": "dreams",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is a skill or value you hope to pass down to younger family or friends?"
+        "text": "How have the things you want to do in life changed since you finished school?"
     },
     {
         "id": "dr-097",
         "category": "dreams",
         "mood": "deep",
         "level": "advanced",
-        "text": "If you could wake up tomorrow knowing you had plenty of time, what would you stop rushing?"
+        "text": "If you could send one warm promise to yourself five years from now, what would it say?"
     },
     {
         "id": "dr-098",
         "category": "dreams",
         "mood": "deep",
         "level": "advanced",
-        "text": "What is a dream project you would still work on even if nobody ever applauded it?"
+        "text": "Why do you think sharing your dreams with kind friends makes them feel closer and easier to reach?"
     },
     {
         "id": "dr-099",
         "category": "dreams",
         "mood": "deep",
         "level": "advanced",
-        "text": "What gives you the deepest sense of hope when you look toward the future?"
+        "text": "What kind thing do you hope to do for your town when you have time?"
     },
     {
         "id": "dr-100",
         "category": "dreams",
         "mood": "deep",
         "level": "advanced",
-        "text": "If one heartfelt wish came true for everyone listening in this room today, what would you wish for them?"
+        "text": "What makes a dream worth working for, even if it takes many small steps?"
     }
 ];
 
