@@ -24,6 +24,7 @@
       <span id="min-topic-text" class="min-topic">Topic Roulette: Ready to spin</span>
     </div>
     <div class="min-right">
+      <span id="min-turn-pill" class="min-turn-pill" hidden>Your turn</span>
       <span id="min-timer" class="timer-pill" hidden>00:00</span>
       <span class="min-muted-tag">Muted</span>
       <button id="min-next-btn" class="primary-btn" type="button" hidden>Next</button>
@@ -183,6 +184,8 @@
       <div class="reaction-stage" aria-hidden="true">
         <div id="reaction-toast-list" class="reaction-toast-list"></div>
       </div>
+
+      <div id="turn-indicator" class="turn-indicator" role="status" aria-live="polite" hidden></div>
 
       <!-- Wheel View -->
       <div id="wheel-view" class="stage-view">

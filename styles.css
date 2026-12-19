@@ -711,6 +711,107 @@ input:disabled {
   display: none;
 }
 
+/* Active Turn Indicator */
+.turn-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  max-width: min(100%, 280px);
+  min-height: 28px;
+  margin-bottom: 18px;
+  padding: 4px 12px 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  font-size: 12.5px;
+  line-height: 1.2;
+  color: var(--text-primary);
+}
+
+.turn-indicator.is-self {
+  padding: 5px 12px;
+}
+
+.turn-indicator.has-avatar {
+  padding: 3px 11px 3px 9px;
+}
+
+.turn-indicator-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-text);
+  flex-shrink: 0;
+}
+
+.turn-indicator.is-spinning .turn-indicator-dot {
+  animation: turn-pulse 1s ease-in-out infinite;
+}
+
+@keyframes turn-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.4;
+    transform: scale(0.8);
+  }
+}
+
+.turn-indicator-label {
+  font-weight: 600;
+  color: var(--accent-text);
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.turn-indicator-avatar {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--bg-surface);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.turn-indicator-avatar .avatar-iframe {
+  width: 20px;
+  height: 20px;
+}
+
+.turn-indicator-avatar .avatar-fallback {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--accent-text);
+}
+
+.turn-indicator-name-wrap {
+  height: 20px;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.turn-indicator-name {
+  font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 150px;
+}
+
+.turn-name-iframe {
+  width: 96px;
+  height: 20px;
+  display: block;
+}
+
 /* Precision Watch-Dial Wheel */
 .wheel-wrap {
   position: relative;
@@ -985,7 +1086,8 @@ input:disabled {
 
 .avatar-iframe,
 .name-iframe,
-.inline-name-iframe {
+.inline-name-iframe,
+.turn-name-iframe {
   color-scheme: light;
   background: transparent;
   border: 0;
@@ -1322,6 +1424,17 @@ body[data-display-mode="MINIMIZED"] .minimized-bar {
   background: var(--bg-fill);
 }
 
+.min-turn-pill {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent-text);
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  white-space: nowrap;
+}
+
 .app-footer {
   margin-top: 2px;
   text-align: center;
@@ -1434,6 +1547,9 @@ body[data-display-mode="MINIMIZED"] .minimized-bar {
   .stage-card {
     padding: 24px 18px 48px;
     min-height: 272px;
+  }
+  .turn-indicator {
+    margin-bottom: 14px;
   }
   .wheel-wrap,
   .wheel-svg {

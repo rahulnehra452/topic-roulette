@@ -67,6 +67,7 @@
   const reducedMotionMq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
   let prefersReducedMotion = Boolean(reducedMotionMq && reducedMotionMq.matches);
   let lastRenderedColorScheme = null;
+  let lastTurnRenderKey = null;
   let lastActivity = null;
 
   const colorSchemeMq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
@@ -194,6 +195,7 @@
     timerControl: document.getElementById('timer-control'),
     wheelView: document.getElementById('wheel-view'),
     topicView: document.getElementById('topic-view'),
+    turnIndicator: document.getElementById('turn-indicator'),
     wheelSvg: document.getElementById('wheel-svg'),
     spinBtn: document.getElementById('spin-btn'),
     spinBtnLabel: document.getElementById('spin-btn-label'),
@@ -219,6 +221,7 @@
     reactionToastList: document.getElementById('reaction-toast-list'),
     activityLine: document.getElementById('activity-line'),
     minTopicText: document.getElementById('min-topic-text'),
+    minTurnPill: document.getElementById('min-turn-pill'),
     minTimer: document.getElementById('min-timer'),
     minNextBtn: document.getElementById('min-next-btn')
   };
@@ -1603,7 +1606,115 @@
     }
   }
 
+  function renderTurnIndicator() {
+    if (!el.turnIndicator) return;
+    const speakerId = state.activeSpeakerId;
+    const isSelf = isActiveSpeaker();
+    const speaker = speakerId
+      ? state.participants.find(function (p) { return p.id === speakerId; }) || null
+      : null;
+
+    if (!isSelf && !speaker) {
+      el.turnIndicator.hidden = true;
+      el.turnIndicator.classList.remove('is-self', 'has-avatar', 'is-spinning');
+      if (lastTurnRenderKey !== '') {
+        el.turnIndicator.innerHTML = '';
+        lastTurnRenderKey = '';
+      }
+      return;
+    }
+
+    const scheme = getColorScheme();
+    const displayName = isSelf ? 'You' : (speaker.name || getParticipantLabel(speaker.id));
+    const useEmbedded = !isSelf && isEmbedded && !speaker.name && isValidId(speaker.id);
+    const key = [
+      isSelf ? 'self' : speaker.id,
+      state.isSpinning ? '1' : '0',
+      scheme,
+      useEmbedded ? 'embed' : displayName
+    ].join('|');
+
+    el.turnIndicator.hidden = false;
+    el.turnIndicator.classList.toggle('is-self', isSelf);
+    el.turnIndicator.classList.toggle('has-avatar', !isSelf);
+    el.turnIndicator.classList.toggle('is-spinning', state.isSpinning);
+
+    if (key === lastTurnRenderKey) return;
+    lastTurnRenderKey = key;
+
+    el.turnIndicator.innerHTML = '';
+
+    const dot = document.createElement('span');
+    dot.className = 'turn-indicator-dot';
+    dot.setAttribute('aria-hidden', 'true');
+    el.turnIndicator.appendChild(dot);
+
+    const label = document.createElement('span');
+    label.className = 'turn-indicator-label';
+    if (isSelf) {
+      label.textContent = state.isSpinning ? 'You are up next' : 'Your turn';
+      el.turnIndicator.appendChild(label);
+      return;
+    }
+
+    label.textContent = state.isSpinning ? 'Next' : 'Turn';
+    el.turnIndicator.appendChild(label);
+
+    const avatarWrap = document.createElement('span');
+    avatarWrap.className = 'turn-indicator-avatar';
+    if (isEmbedded && isValidId(speaker.id)) {
+      const avatarIframe = document.createElement('iframe');
+      avatarIframe.className = 'avatar-iframe';
+      avatarIframe.src =
+        CLIENT_URL +
+        '?type=avatar&id=' + encodeURIComponent(speaker.id) +
+        '&width=20px&height=20px';
+      avatarIframe.setAttribute('sandbox', 'allow-scripts allow-same-origin');
+      avatarIframe.setAttribute('allowtransparency', 'true');
+      avatarIframe.setAttribute('loading', 'lazy');
+      avatarIframe.setAttribute('scrolling', 'no');
+      avatarIframe.setAttribute('tabindex', '-1');
+      avatarIframe.title = 'Speaker avatar';
+      avatarWrap.appendChild(avatarIframe);
+    } else {
+      const avatarFallback = document.createElement('span');
+      avatarFallback.className = 'avatar-fallback';
+      avatarFallback.textContent = displayName.slice(0, 1).toUpperCase();
+      avatarWrap.appendChild(avatarFallback);
+    }
+    el.turnIndicator.appendChild(avatarWrap);
+
+    const nameWrap = document.createElement('span');
+    nameWrap.className = 'turn-indicator-name-wrap';
+    if (useEmbedded) {
+      const nameColor = scheme === 'dark' ? '#f5f5f7' : '#1d1d1f';
+      const nameIframe = document.createElement('iframe');
+      nameIframe.className = 'turn-name-iframe';
+      nameIframe.src =
+        CLIENT_URL +
+        '?type=name&id=' + encodeURIComponent(speaker.id) +
+        '&fontFamily=' + encodeURIComponent(CLIENT_FONT) +
+        '&fontSize=12.5px&fontWeight=600&lineHeight=20px&width=96px' +
+        '&color=' + encodeURIComponent(nameColor) +
+        '&textAlign=left&whiteSpace=nowrap&overflow=hidden&textOverflow=ellipsis';
+      nameIframe.setAttribute('sandbox', 'allow-scripts allow-same-origin');
+      nameIframe.setAttribute('allowtransparency', 'true');
+      nameIframe.setAttribute('loading', 'lazy');
+      nameIframe.setAttribute('scrolling', 'no');
+      nameIframe.setAttribute('tabindex', '-1');
+      nameIframe.title = 'Speaker name';
+      nameWrap.appendChild(nameIframe);
+    } else {
+      const nameSpan = document.createElement('span');
+      nameSpan.className = 'turn-indicator-name';
+      nameSpan.textContent = displayName;
+      nameWrap.appendChild(nameSpan);
+    }
+    el.turnIndicator.appendChild(nameWrap);
+  }
+
   function renderStage() {
+    renderTurnIndicator();
     const showTopic = state.viewMode === 'topic' && Boolean(state.currentTopic) && !state.isSpinning;
     el.wheelView.classList.toggle('is-hidden', showTopic);
     el.topicView.classList.toggle('is-hidden', !showTopic);
@@ -1914,6 +2025,13 @@
         : 'Topic Roulette: Ready to spin';
     }
     const canNext = canTriggerNextSpin() && !state.isSpinning;
+    if (el.minTurnPill) {
+      const myTurn = isActiveSpeaker();
+      el.minTurnPill.hidden = !myTurn;
+      if (myTurn) {
+        el.minTurnPill.textContent = state.isSpinning ? 'Up next' : 'Your turn';
+      }
+    }
     el.minNextBtn.hidden = !canNext;
     el.minNextBtn.disabled = !canNext || isNextSpinCoolingDown();
     updateTimerDisplay();
@@ -2455,6 +2573,7 @@
     themeOverride = next;
     saveThemePreference(next);
     applyTheme();
+    renderTurnIndicator();
     renderParticipants();
     renderActivityLine();
   });
@@ -2632,6 +2751,7 @@
   if (colorSchemeMq && colorSchemeMq.addEventListener) {
     colorSchemeMq.addEventListener('change', function () {
       applyTheme();
+      renderTurnIndicator();
       renderParticipants();
       renderActivityLine();
     });
