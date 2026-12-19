@@ -47,7 +47,7 @@
 
       <div class="top-actions">
         <span id="role-badge" class="role-badge" data-role="GUEST">Guest</span>
-        <button id="participants-toggle-btn" class="icon-btn" type="button" aria-pressed="true" aria-label="Hide participants" title="Toggle participants">
+        <button id="participants-toggle-btn" class="icon-btn" type="button" aria-pressed="true" aria-label="Hide participants">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
             <circle cx="9" cy="7" r="4"></circle>
@@ -55,13 +55,13 @@
             <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
           </svg>
         </button>
-        <button id="settings-btn" class="icon-btn" type="button" aria-expanded="false" aria-controls="settings-panel" aria-label="Co-host control settings" title="Co-host settings" hidden>
+        <button id="settings-btn" class="icon-btn" type="button" aria-expanded="false" aria-controls="settings-panel" aria-label="Co-host control settings" hidden>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="3"></circle>
             <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
           </svg>
         </button>
-        <button id="theme-btn" class="icon-btn" type="button" aria-label="Switch to dark appearance" title="Toggle appearance">
+        <button id="theme-btn" class="icon-btn" type="button" aria-label="Switch to dark appearance">
           <svg id="theme-moon-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
           </svg>
@@ -70,7 +70,7 @@
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
           </svg>
         </button>
-        <button id="mute-btn" class="icon-btn" type="button" aria-pressed="false" aria-label="Mute sound" title="Toggle sound">
+        <button id="mute-btn" class="icon-btn" type="button" aria-pressed="false" aria-label="Mute sound">
           <svg id="sound-on-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
             <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
@@ -138,7 +138,7 @@
 
     <section class="controls-bar" aria-label="Topic category and filters">
       <div id="category-control" class="category-strip" role="group" aria-label="Topic category"></div>
-      <button id="filters-btn" class="filters-trigger-btn" type="button" aria-expanded="false" aria-controls="filters-panel" aria-label="Filters and timer" title="Mood, level, and timer">
+      <button id="filters-btn" class="filters-trigger-btn" type="button" aria-expanded="false" aria-controls="filters-panel" aria-label="Filters and timer">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <line x1="4" y1="6" x2="20" y2="6"></line>
           <line x1="7" y1="12" x2="17" y2="12"></line>
@@ -225,10 +225,9 @@
         <div class="section-header-right">
           <span id="participants-hint" class="section-hint" hidden></span>
           <div id="turn-actions" class="turn-actions" hidden>
-            <button id="skip-speaker-btn" class="turn-btn" type="button" title="Skip to next participant">Skip</button>
-            <button id="random-speaker-btn" class="turn-btn" type="button" title="Pick a random speaker">Random</button>
+            <button id="skip-speaker-btn" class="turn-btn" type="button">Skip</button>
+            <button id="random-speaker-btn" class="turn-btn" type="button">Random</button>
           </div>
-          <button id="manage-cohosts-btn" class="turn-btn manage-cohosts-btn" type="button" aria-pressed="false" title="Assign or remove co-hosts" hidden>Co-hosts</button>
         </div>
       </div>
       <div id="participants-strip" class="participants-strip"></div>

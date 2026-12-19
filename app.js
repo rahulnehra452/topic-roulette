@@ -38,6 +38,13 @@
   const MAX_PENDING_MESSAGES = 20;
   const MAX_ID_LEN = 128;
   const COHOST_PERM_KEYS = ['spin', 'topics', 'timer', 'speaker', 'view'];
+  const COHOST_PERM_LABELS = {
+    spin: 'Spin & Next',
+    topics: 'Category, Mood & Level',
+    timer: 'Speaking Timer',
+    speaker: 'Assign Speaker',
+    view: 'Show Wheel & Prompt'
+  };
 
   function createDefaultCoHostPermissions() {
     return {
@@ -106,7 +113,6 @@
         'aria-label',
         isDark ? 'Switch to light appearance' : 'Switch to dark appearance'
       );
-      el.themeBtn.title = isDark ? 'Switch to light appearance' : 'Switch to dark appearance';
     }
   }
 
@@ -151,7 +157,6 @@
     hasSyncedFromHost: false,
     settingsOpen: false,
     filtersOpen: false,
-    managingCoHosts: false,
     participantsVisible: loadParticipantsVisible(),
     timerEndsAt: null,
     timerEndedChimePlayed: false,
@@ -170,7 +175,6 @@
     filtersDot: document.getElementById('filters-dot'),
     participantsToggleBtn: document.getElementById('participants-toggle-btn'),
     participantsSection: document.getElementById('participants-section'),
-    manageCoHostsBtn: document.getElementById('manage-cohosts-btn'),
     settingsBtn: document.getElementById('settings-btn'),
     settingsPanel: document.getElementById('settings-panel'),
     guestSpinCheckbox: document.getElementById('guest-spin-checkbox'),
@@ -850,9 +854,13 @@
     if (!isOwner() || !cleanId || !isParticipantInRoom(cleanId) || isOwnerId(cleanId)) return;
     const targetName = getParticipantLabel(cleanId);
     const removing = state.coHostIds.indexOf(cleanId) !== -1;
+    if (!removing && state.coHostIds.length >= MAX_COHOSTS) {
+      showStatusToast('Maximum ' + MAX_COHOSTS + ' co-hosts reached');
+      return;
+    }
     if (removing) {
       state.coHostIds = state.coHostIds.filter(function (id) { return id !== cleanId; });
-    } else if (state.coHostIds.length < MAX_COHOSTS) {
+    } else {
       state.coHostIds = state.coHostIds.concat([cleanId]);
     }
     renderAll();
@@ -1400,7 +1408,6 @@
     el.settingsPanel.classList.toggle('is-readonly', !owner);
     el.settingsBtn.setAttribute('aria-expanded', String(canViewPanel && state.settingsOpen));
     el.settingsBtn.setAttribute('aria-label', owner ? 'Room and co-host settings' : 'Your co-host access');
-    el.settingsBtn.title = owner ? 'Room settings' : 'Your co-host access';
 
     const titleEl = el.settingsPanel.querySelector('.settings-title');
     if (titleEl) {
@@ -1489,7 +1496,6 @@
       btn.classList.toggle('is-unavailable', !available);
       btn.setAttribute('aria-pressed', String(active));
       btn.disabled = !canTopics || !available;
-      btn.title = available ? '' : 'No prompts in this mood for the selected category';
     });
 
     if (el.levelControl) {
@@ -1501,7 +1507,6 @@
         btn.classList.toggle('is-unavailable', !available);
         btn.setAttribute('aria-pressed', String(active));
         btn.disabled = !canTopics || !available;
-        btn.title = available ? '' : 'No prompts at this level for the selected filters';
       });
     }
 
@@ -1590,7 +1595,6 @@
     if (selectBtn) {
       selectBtn.disabled = !canAssign;
       selectBtn.setAttribute('aria-pressed', String(isSpeaking));
-      selectBtn.title = canAssign ? 'Assign speaking turn' : '';
       const baseLabel = getParticipantLabel(participant.id);
       if (isEmbedded) {
         selectBtn.setAttribute('aria-label', isSpeaking ? baseLabel + ' (active speaker)' : baseLabel);
@@ -1610,7 +1614,7 @@
     let toggleBtn = pill.querySelector('.cohost-toggle-btn');
     let badgeTag = pill.querySelector('.cohost-tag');
 
-    if (owner && !isTargetOwner && !isTargetNativeCoHost) {
+    if (owner && !isTargetOwner && !isTargetNativeCoHost && (!state.me || participant.id !== state.me.id)) {
       if (badgeTag) badgeTag.remove();
       if (!toggleBtn) {
         toggleBtn = document.createElement('button');
@@ -1625,7 +1629,6 @@
       toggleBtn.classList.toggle('is-active', isTargetCoHost);
       toggleBtn.setAttribute('aria-pressed', String(isTargetCoHost));
       toggleBtn.textContent = isTargetCoHost ? 'Co-host' : '+ Co-host';
-      toggleBtn.title = isTargetCoHost ? 'Remove co-host controls' : 'Give controls (make co-host)';
     } else {
       if (toggleBtn) toggleBtn.remove();
       if (isTargetCoHost) {
@@ -1639,6 +1642,7 @@
         badgeTag.remove();
       }
     }
+    pill.classList.toggle('has-cohost-control', Boolean(pill.querySelector('.cohost-toggle-btn, .cohost-tag')));
   }
 
   function createParticipantPill(participant) {
@@ -1802,20 +1806,6 @@
       el.turnActions.hidden = !showTurnActions;
       if (el.skipSpeakerBtn) el.skipSpeakerBtn.disabled = !showTurnActions || state.isSpinning;
       if (el.randomSpeakerBtn) el.randomSpeakerBtn.disabled = !showTurnActions || state.isSpinning;
-    }
-
-    if (el.manageCoHostsBtn) {
-      const hasAssignableGuest = state.participants.some(function (p) {
-        return (!state.me || p.id !== state.me.id) && p.role !== 'OWNER' && p.role !== 'COHOST';
-      });
-      const canManage = isOwner() && hasAssignableGuest;
-      el.manageCoHostsBtn.hidden = !canManage;
-      if (!canManage && state.managingCoHosts) {
-        state.managingCoHosts = false;
-      }
-      el.manageCoHostsBtn.setAttribute('aria-pressed', String(state.managingCoHosts));
-      el.manageCoHostsBtn.textContent = state.managingCoHosts ? 'Done' : 'Co-hosts';
-      el.participantsSection.classList.toggle('is-editing-roles', Boolean(canManage && state.managingCoHosts));
     }
 
     el.participantsHint.textContent = '';
@@ -2075,13 +2065,27 @@
       const nowCoHost = isCoHost();
       renderAll();
       if (!wasCoHost && nowCoHost) {
-        showStatusToast('You are now a co-host');
+        showStatusToast('You are now a co-host — open the gear icon to view your access');
       } else if (wasCoHost && !nowCoHost) {
         showStatusToast('Co-host access removed');
       }
     } else if (data.type === 'SET_COHOST_PERMISSIONS') {
-      state.coHostPermissions = sanitizeCoHostPermissions(data.coHostPermissions);
+      const prevPerms = state.coHostPermissions;
+      const nextPerms = sanitizeCoHostPermissions(data.coHostPermissions);
+      state.coHostPermissions = nextPerms;
       renderAll();
+      if (isCoHost()) {
+        const changedKeys = COHOST_PERM_KEYS.filter(function (key) {
+          return Boolean(prevPerms[key]) !== Boolean(nextPerms[key]);
+        });
+        if (changedKeys.length === 1) {
+          const key = changedKeys[0];
+          const label = COHOST_PERM_LABELS[key] || key;
+          showStatusToast(label + (nextPerms[key] ? ' enabled' : ' disabled'));
+        } else if (changedKeys.length > 1) {
+          showStatusToast('Host updated your co-host access');
+        }
+      }
     } else if (data.type === 'SET_GUEST_SPIN' && typeof data.allowGuestSpin === 'boolean') {
       const prev = state.allowGuestSpin;
       state.allowGuestSpin = data.allowGuestSpin;
@@ -2291,14 +2295,6 @@
     el.filtersBtn.addEventListener('click', function (e) {
       e.stopPropagation();
       setFiltersOpen(!state.filtersOpen);
-    });
-  }
-
-  if (el.manageCoHostsBtn) {
-    el.manageCoHostsBtn.addEventListener('click', function () {
-      if (!isOwner()) return;
-      state.managingCoHosts = !state.managingCoHosts;
-      renderParticipants();
     });
   }
 

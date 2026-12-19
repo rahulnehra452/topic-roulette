@@ -1060,12 +1060,18 @@ input:disabled {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  padding: 4px 6px 4px 4px;
+  padding: 4px 10px 4px 4px;
   border-radius: var(--radius-pill);
   background: var(--bg-surface);
   border: 1px solid var(--border-hairline);
   flex-shrink: 0;
   transition: border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.participant-pill.has-cohost-control,
+.participant-pill:has(.cohost-toggle-btn),
+.participant-pill:has(.cohost-tag) {
+  padding-right: 5px;
 }
 
 .participant-pill.is-clickable:hover {
@@ -1097,6 +1103,7 @@ input:disabled {
   line-height: 1;
   padding: 4px 8px;
   border-radius: var(--radius-pill);
+  border: 1px solid transparent;
   white-space: nowrap;
   flex-shrink: 0;
 }
@@ -1104,7 +1111,7 @@ input:disabled {
 .cohost-toggle-btn {
   background: var(--bg-fill);
   color: var(--text-secondary);
-  transition: background-color 0.15s ease, color 0.15s ease;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
 
 .cohost-toggle-btn:hover {
@@ -1121,6 +1128,23 @@ input:disabled {
 
 .cohost-toggle-btn.is-active:hover {
   background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.participant-pill.is-speaking .cohost-toggle-btn:not(.is-active) {
+  background: var(--bg-surface);
+}
+
+.participant-pill.is-speaking .cohost-toggle-btn.is-active,
+.participant-pill.is-speaking .cohost-tag {
+  background: var(--bg-surface);
+  border-color: var(--accent-border);
+}
+
+.participant-pill.is-speaking .cohost-toggle-btn.is-active:hover {
+  background: var(--accent);
+  border-color: var(--accent);
   color: #ffffff;
 }
 
@@ -1350,39 +1374,8 @@ body[data-display-mode="MINIMIZED"] .minimized-bar {
   font-weight: 600;
 }
 
-.manage-cohosts-btn {
-  background: var(--bg-fill);
-  color: var(--text-primary);
-  font-weight: 500;
-  padding: 4px 10px;
-}
-
-.manage-cohosts-btn:hover:not(:disabled) {
-  background: var(--bg-fill-hover);
-}
-
-.manage-cohosts-btn[aria-pressed="true"] {
-  background: var(--accent-soft);
-  color: var(--accent-text);
-  font-weight: 600;
-}
-
 .turn-btn:disabled {
   opacity: 0.4;
-}
-
-/* Show + Co-host toggle only when Roles editing is on (keep active co-hosts visible) */
-.participants-section:not(.is-editing-roles) .cohost-toggle-btn:not(.is-active) {
-  display: none;
-}
-
-.participants-section:not(.is-editing-roles) .participant-pill {
-  padding-right: 10px;
-}
-
-.participants-section:not(.is-editing-roles) .participant-pill:has(.cohost-toggle-btn.is-active),
-.participants-section:not(.is-editing-roles) .participant-pill:has(.cohost-tag) {
-  padding-right: 5px;
 }
 
 .topic-level-pill {
@@ -1451,6 +1444,9 @@ body[data-display-mode="MINIMIZED"] .minimized-bar {
   .secondary-btn,
   .turn-btn {
     min-height: 32px;
+  }
+  .cohost-toggle-btn {
+    padding: 5px 9px;
   }
   .section-header {
     flex-direction: row;
